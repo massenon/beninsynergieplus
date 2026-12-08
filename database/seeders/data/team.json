@@ -1,0 +1,72 @@
+[
+    {
+        "source_key": "team.adm-6",
+        "display_name": "Tossou Fidèl",
+        "role_title": "Directeur exécutif",
+        "photo_media": "img/adm-6",
+        "caption_in_image": false,
+        "position": 1,
+        "is_low": false,
+        "is_visible": true
+    },
+    {
+        "source_key": "team.adm-1",
+        "display_name": null,
+        "role_title": "Responsable chargé du plaidoyer, de l’inclusion, du genre et de la politique",
+        "photo_media": "img/adm-1",
+        "caption_in_image": false,
+        "position": 2,
+        "is_low": true,
+        "is_visible": true
+    },
+    {
+        "source_key": "team.adm-2",
+        "display_name": "Zohoun K. Oswaldo",
+        "role_title": "Responsable chargé de la communication et de la capitalisation",
+        "photo_media": "img/adm-2",
+        "caption_in_image": false,
+        "position": 3,
+        "is_low": false,
+        "is_visible": true
+    },
+    {
+        "source_key": "team.adm-3",
+        "display_name": "Kpakpo Gaetan",
+        "role_title": "Responsable suivi et évaluation",
+        "photo_media": "img/adm-3",
+        "caption_in_image": false,
+        "position": 4,
+        "is_low": true,
+        "is_visible": true
+    },
+    {
+        "source_key": "team.adm-4",
+        "display_name": "Ouessou Jeannot",
+        "role_title": "Responsable projets et programmes",
+        "photo_media": "img/adm-4",
+        "caption_in_image": false,
+        "position": 5,
+        "is_low": false,
+        "is_visible": true
+    },
+    {
+        "source_key": "team.adm-5",
+        "display_name": "Aguessy Abel",
+        "role_title": "Responsable administratif et financier",
+        "photo_media": "img/adm-5",
+        "caption_in_image": false,
+        "position": 6,
+        "is_low": true,
+        "is_visible": true
+    },
+    {
+        "source_key": "team.adm-7",
+        "display_name": "Achimi Sélime",
+        "role_title": "Assistant financier",
+        "photo_media": "img/adm-7",
+        "caption_in_image": false,
+        "position": 7,
+        "is_low": false,
+        "is_visible": true
+    }
+]

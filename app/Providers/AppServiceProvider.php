@@ -6,6 +6,7 @@ use App\Http\Middleware\EnsureAdministrator;
 use App\Http\Middleware\EnsureTwoFactor;
 use App\Http\Middleware\NoIndex;
 use App\Http\Middleware\SessionPolicy;
+use App\Services\Import\ContentImporter;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
@@ -19,7 +20,7 @@ class AppServiceProvider extends ServiceProvider
 {
     public function register(): void
     {
-        //
+        $this->app->singleton(ContentImporter::class);
     }
 
     public function boot(): void

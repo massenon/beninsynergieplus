@@ -1,0 +1,149 @@
+[
+    {
+        "source_key": "redirect.wordpress.nos-domaines-dinterventions",
+        "from_path": "/nos-domaines-dinterventions",
+        "to_path": "/actions-programmes",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.wordpress.page-devenir-membre",
+        "from_path": "/page-devenir-membre",
+        "to_path": "/devenir-membre",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.wordpress.page-faire-un-don",
+        "from_path": "/page-faire-un-don",
+        "to_path": "/faire-un-don",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.wordpress.event-1er-decembre-journee-internationale-de-lutte-contre-le-vih-sida",
+        "from_path": "/event/1er-decembre-journee-internationale-de-lutte-contre-le-vih-sida",
+        "to_path": "/evenements/1er-decembre-vih-sida",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.wordpress.event-1er-mars-journee-mondiale-zero-discrimination",
+        "from_path": "/event/1er-mars-journee-mondiale-zero-discrimination",
+        "to_path": "/evenements/1er-mars-zero-discrimination",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.wordpress.event-festival-des-identites-et-cultures-msg",
+        "from_path": "/event/festival-des-identites-et-cultures-msg",
+        "to_path": "/evenements/festival-identites-cultures",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.index-html",
+        "from_path": "/index.html",
+        "to_path": "/",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.qui-sommes-nous-html",
+        "from_path": "/qui-sommes-nous.html",
+        "to_path": "/qui-sommes-nous",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.actions-programmes-html",
+        "from_path": "/actions-programmes.html",
+        "to_path": "/actions-programmes",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.evenements-html",
+        "from_path": "/evenements.html",
+        "to_path": "/evenements",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.devenir-membre-html",
+        "from_path": "/devenir-membre.html",
+        "to_path": "/devenir-membre",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.faire-un-don-html",
+        "from_path": "/faire-un-don.html",
+        "to_path": "/faire-un-don",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.1er-mars-zero-discrimination-html",
+        "from_path": "/1er-mars-zero-discrimination.html",
+        "to_path": "/evenements/1er-mars-zero-discrimination",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.festival-identites-cultures-html",
+        "from_path": "/festival-identites-cultures.html",
+        "to_path": "/evenements/festival-identites-cultures",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.1er-decembre-vih-sida-html",
+        "from_path": "/1er-decembre-vih-sida.html",
+        "to_path": "/evenements/1er-decembre-vih-sida",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.mentions-legales-html",
+        "from_path": "/mentions-legales.html",
+        "to_path": "/mentions-legales",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.politique-de-confidentialite-html",
+        "from_path": "/politique-de-confidentialite.html",
+        "to_path": "/politique-de-confidentialite",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.html.politique-de-cookies-html",
+        "from_path": "/politique-de-cookies.html",
+        "to_path": "/politique-de-cookies",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.wordpress.article.leaders-religieux-et-sante-ensemble-contre-la-stigmatisation",
+        "from_path": "/leaders-religieux-et-sante-ensemble-contre-la-stigmatisation",
+        "to_path": "/actualites/leaders-religieux-et-sante-ensemble-contre-la-stigmatisation",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.wordpress.article.droits-humains-et-vih-former-pour-mieux-proteger",
+        "from_path": "/droits-humains-et-vih-former-pour-mieux-proteger",
+        "to_path": "/actualites/droits-humains-et-vih-former-pour-mieux-proteger",
+        "status_code": 301,
+        "is_active": true
+    },
+    {
+        "source_key": "redirect.wordpress.article.diner-de-plaidoyer-telethon-2024-un-elan-national",
+        "from_path": "/diner-de-plaidoyer-telethon-2024-un-elan-national",
+        "to_path": "/actualites/diner-de-plaidoyer-telethon-2024-un-elan-national",
+        "status_code": 301,
+        "is_active": true
+    }
+]

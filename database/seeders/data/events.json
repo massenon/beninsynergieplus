@@ -1,0 +1,140 @@
+[
+    {
+        "source_key": "event.1er-mars-zero-discrimination",
+        "slug": "1er-mars-zero-discrimination",
+        "title": "1er mars : Journée mondiale Zéro Discrimination",
+        "category": "advocacy",
+        "tag_label": "Plaidoyer et droits",
+        "summary": "Une campagne nationale de sensibilisation et de plaidoyer menée avec les 20 associations membres du réseau.",
+        "lead": "Une campagne nationale pour rappeler qu’aucune personne ne devrait être stigmatisée.",
+        "body": "<h2 id=\"titre-evenement\">Un moment charnière pour le réseau BESYP</h2><p class=\"mt-5 text-lg text-muted\">Célébrée chaque année, la Journée Zéro Discrimination est un moment charnière pour le réseau BESYP et ses 20 associations membres. Lors de cette édition marquante, nous avons déployé une campagne nationale de sensibilisation et de plaidoyer pour rappeler à l’opinion publique et aux décideurs qu’aucun individu ne devrait être stigmatisé en raison de son orientation sexuelle, de son identité de genre ou de son statut sérologique.</p><!--agenda--><p class=\"mt-8 text-lg text-muted\">Nous avons ainsi réaffirmé notre vision : bâtir un Bénin où chaque citoyen, dans toute sa diversité, jouit pleinement de ses droits humains, sans crainte ni rejet.</p>",
+        "agenda_items": {
+            "title": "Une mobilisation sur tous les fronts",
+            "items": [
+                "Des causeries éducatives.",
+                "Des descentes sur le terrain.",
+                "Une forte mobilisation numérique."
+            ]
+        },
+        "closing_quote": "Nous sommes solidaires.",
+        "cta": [
+            {
+                "label": "Nos actions d’inclusion et de plaidoyer",
+                "url": "/actions-programmes#inclusion",
+                "style": "ink"
+            },
+            {
+                "label": "Devenir membre",
+                "url": "/devenir-membre",
+                "style": "violet"
+            },
+            {
+                "label": "Faire un don",
+                "url": "/faire-un-don",
+                "style": "line-ink"
+            }
+        ],
+        "date_precision": "none",
+        "card_media": "site/event-zero-discrimination",
+        "hero_media": "site/event-zero-discrimination",
+        "poster_media": "site/event-zero-discrimination",
+        "is_featured": true,
+        "position": 1,
+        "status": "published",
+        "seo_title": "1er mars : Journée mondiale Zéro Discrimination | BESYP",
+        "seo_description": "Journée Zéro Discrimination : campagne nationale de sensibilisation et de plaidoyer du réseau BESYP et de ses 20 associations membres.",
+        "og_image_media": "site/og-event-zero-discrimination"
+    },
+    {
+        "source_key": "event.festival-identites-cultures",
+        "slug": "festival-identites-cultures",
+        "title": "Festival des Identités et Cultures MSG",
+        "category": "culture",
+        "tag_label": "Événement culturel",
+        "summary": "Un rendez-vous inédit au Bénin : expositions, performances scéniques et échanges autour de la fierté et de la solidarité.",
+        "lead": "Un espace de respiration, de célébration et de résilience pour notre communauté.",
+        "body": "<h2 id=\"titre-evenement\">Un espace de respiration, de célébration et de résilience</h2><p class=\"mt-5 text-lg text-muted\">Le Festival des Identités et Cultures MSG (minorités sexuelles et de genre) a rassemblé notre communauté dans une atmosphère de tolérance absolue et de joie partagée. Cet événement inédit au Bénin a mis en lumière les talents artistiques, l’expression de soi et la richesse culturelle de nos membres.</p><!--agenda--><p class=\"mt-8 text-lg text-muted\">Plus qu’une fête, ce festival est un acte politique fort : exister librement, s’épanouir au grand jour et briser le silence par l’art, la fierté et la solidarité communautaire.</p>",
+        "agenda_items": {
+            "title": "Au programme",
+            "items": [
+                "Des expositions.",
+                "Des performances scéniques.",
+                "Des moments d’échange profond."
+            ]
+        },
+        "closing_quote": null,
+        "cta": [
+            {
+                "label": "Nos actions pour l’inclusion",
+                "url": "/actions-programmes#inclusion",
+                "style": "ink"
+            },
+            {
+                "label": "Devenir membre",
+                "url": "/devenir-membre",
+                "style": "violet"
+            },
+            {
+                "label": "Faire un don",
+                "url": "/faire-un-don",
+                "style": "line-ink"
+            }
+        ],
+        "date_precision": "none",
+        "card_media": "site/event-festival",
+        "hero_media": "site/event-festival",
+        "poster_media": "site/event-festival",
+        "is_featured": true,
+        "position": 2,
+        "status": "published",
+        "seo_title": "Festival des Identités et Cultures MSG | BESYP",
+        "seo_description": "Le Festival des Identités et Cultures MSG, rendez-vous inédit au Bénin : expositions, performances scéniques et échanges autour de la fierté.",
+        "og_image_media": "site/og-event-festival"
+    },
+    {
+        "source_key": "event.1er-decembre-vih-sida",
+        "slug": "1er-decembre-vih-sida",
+        "title": "1er décembre : Journée internationale de lutte contre le VIH/SIDA",
+        "category": "health",
+        "tag_label": "Santé et prévention",
+        "summary": "Dépistage volontaire et démédicalisé, préservatifs et lubrifiants gratuits, orientation vers des centres sans discrimination.",
+        "lead": "Dépistage, information juste et accès aux soins, sans jugement.",
+        "body": "<h2 id=\"titre-evenement\">La lutte contre le VIH/SIDA, inscrite dans l’ADN de BESYP</h2><p class=\"mt-5 text-lg text-muted\">La lutte contre le VIH/SIDA est inscrite dans l’ADN de Bénin Synergies PLUS depuis sa création en 2010. Lors de la Journée mondiale du 1er décembre, nos pairs-éducateurs se sont massivement mobilisés sur le terrain pour des actions de proximité à fort impact.</p><!--agenda--><p class=\"mt-8 text-lg text-muted\">Ensemble, nous continuons le combat pour l’accès aux soins, l’information juste et la fin des préjugés liés au virus.</p>",
+        "agenda_items": {
+            "title": "Au programme de cette journée cruciale",
+            "items": [
+                "Des dizaines de séances de dépistage volontaire et démédicalisé.",
+                "La distribution gratuite de préservatifs et de lubrifiants.",
+                "L’orientation des personnes vivant avec le VIH (PVVIH) vers des centres de prise en charge « Stigma-free », c’est-à-dire sans discrimination."
+            ]
+        },
+        "closing_quote": "Ensemble, nous prévenons et contrôlons le VIH/SIDA.",
+        "cta": [
+            {
+                "label": "Nos actions de santé et de prévention",
+                "url": "/actions-programmes#sante",
+                "style": "ink"
+            },
+            {
+                "label": "Devenir membre",
+                "url": "/devenir-membre",
+                "style": "violet"
+            },
+            {
+                "label": "Faire un don",
+                "url": "/faire-un-don",
+                "style": "line-ink"
+            }
+        ],
+        "date_precision": "none",
+        "card_media": "site/event-vih-sida",
+        "hero_media": "site/event-vih-sida",
+        "poster_media": "site/event-vih-sida",
+        "is_featured": true,
+        "position": 3,
+        "status": "published",
+        "seo_title": "1er décembre : Journée mondiale de lutte contre le VIH/SIDA",
+        "seo_description": "Le 1er décembre, les pairs-éducateurs de BESYP mènent dépistages volontaires, distribution de préservatifs et orientation vers des soins sans jugement.",
+        "og_image_media": "site/og-event-vih-sida"
+    }
+]

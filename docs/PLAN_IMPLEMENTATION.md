@@ -387,3 +387,24 @@ Calendrier indicatif (semaines à partir du démarrage, 2 développeurs) : phase
 | Responsive | Fait | 1440 / 1024 / 768 / 390 px sans débordement ; pied de page (newsletter à 768 px) et en-tête public à 1024 px corrigés dans `site.css` (ADR-19) |
 
 **Non fait en phase 1 (reste au plan)** : inscription ouverte des membres et assistant d'adhésion en 3 étapes (phase 6, nécessite le schéma de la phase 2) ; espace membre (phase 8 bis) ; lecture du journal d'activité (phase 7.8) ; CI et environnement de recette (hors périmètre, comme en phase 0) ; passage de « 2 super-administrateurs » en production (Q-13) ; test Playwright automatisé dans le dépôt (`tests/Parity`, phase 4 : les vérifications navigateur de la phase 1 ont été jouées par script hors dépôt).
+
+## Mise à jour du 8 décembre 2026 : avancement de la phase 2 (schéma et contenu)
+
+**Phase 2 : réalisée** (décisions ADR-20 à ADR-30 dans DECISIONS.md). Elle couvre le schéma (2.1 à 2.8) et l'extraction du statique avec les seeders (une grande partie de la phase 3).
+
+| Tâche | État | Détail |
+|---|---|---|
+| 2.1 Migrations | Fait | 21 migrations (42 tables, dont les 15 de contenu et les 10 de relation/dons/conformité), clés étrangères explicites, index, contraintes CHECK MySQL (migration dédiée, ignorées hors MySQL), `down()` testé (rollback complet puis remontée) |
+| 2.2 Modèles | Fait | 40 modèles, casts (`encrypted`, enums, `array`), scopes `published()` / `visible()` / `readyForPublic()` / `forEmail()`, `SoftDeletes` ; `#[Fillable]` explicite |
+| 2.3 Enums | Fait | 26 enums (statuts, types de section, modes de paiement, centres d'intérêt…) |
+| 2.4 `HasSource` | Fait | Colonnes d'import et observateur `edited_at` |
+| 2.5 `HasPersonalData` | Fait | Empreinte d'e-mail, référence, échéance (NULL par défaut), anonymisation |
+| 2.6 Factories | Fait | Une par modèle (`@example.invalid`). Seeder de démonstration des fiches de relation : **non fait** (non nécessaire avant la phase 6) |
+| 2.7 Policies et journal | Fait | 40 policies sur les permissions existantes ; journal d'activité limité aux clés non personnelles |
+| 2.8 Tests | Fait | `tests/Feature/Phase2` : schéma, relations, policies, données personnelles (chiffrement en base brute, vidage sans clair), extraction, import |
+| 3.1 `besyp:extract-static` | Fait | PHP/DOMDocument, 18 JSON dans `database/seeders/data/`, mode `--check` (déterministe) |
+| 3.3 Seeders et rapport | Fait | 19 seeders, `besyp:import-content` (rapport créés/mis à jour/inchangés/ignorés/orphelins/avertissements) |
+| 3.4 Médias | Fait (partiel) | 123 médias (variantes regroupées) lus dans `assets/img` et `assets/site/img`, copiés sans transformation et sans écraser ; `alt` extrait (50 médias n'en ont pas : liste dans `warnings.json`), `title` proposé, licence `to_check` |
+| Articles | Fait | 10 articles Markdown importés en brouillon (SEO, FAQ, étiquettes, catégorie) |
+
+**Non fait / reporté** : adaptateurs de passerelle KKiaPay, FedaPay et PayPal (le schéma et l'enregistrement en base sont prêts ; aucune interface PHP ni squelette d'adaptateur n'a été écrit, à faire en phase 8) ; liste des 50 associations (table `member_associations` vide, noms à fournir) ; seeder de démonstration des fiches de relation ; relecture humaine des JSON (3.5) ; validation des textes légaux v2 (3.6 : la v2 est un brouillon copie de la v1) ; test de parité Playwright (phase 4).

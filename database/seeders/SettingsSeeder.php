@@ -30,5 +30,22 @@ class SettingsSeeder extends Seeder
                 ['value' => $value, 'group' => explode('.', $key)[0], 'label' => $label, 'is_open_question' => $open],
             );
         }
+
+        $this->importStaticSettings();
+    }
+
+    /** Réglages issus du site statique (JSON extrait) : créés s'ils n'existent pas, jamais écrasés. */
+    private function importStaticSettings(): void
+    {
+        $path = rtrim((string) config('besyp.content_data_path'), '/').'/settings.json';
+        if (! is_file($path)) {
+            return;
+        }
+        foreach ((array) json_decode((string) file_get_contents($path), true) as $row) {
+            Setting::query()->firstOrCreate(
+                ['key' => $row['key']],
+                ['value' => $row['value'], 'group' => $row['group'], 'label' => $row['label'], 'type' => $row['type'], 'is_public' => $row['is_public'], 'is_open_question' => $row['is_open_question']],
+            );
+        }
     }
 }

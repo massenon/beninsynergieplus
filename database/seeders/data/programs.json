@@ -1,0 +1,231 @@
+[
+    {
+        "source_key": "program.domain.1",
+        "kind": "domain",
+        "title": "Droits & Plaidoyer",
+        "summary": "Plaidoyer à grande échelle pour l’amélioration des conditions de vie et l’insertion professionnelle des personnes LGBTIQ.",
+        "media": "img/domaine-droits",
+        "cta_label": "En savoir plus",
+        "cta_url": "/actions-programmes#droits",
+        "cta_style": "line",
+        "position": 1
+    },
+    {
+        "source_key": "program.domain.2",
+        "kind": "domain",
+        "title": "Lutte contre les VBG",
+        "summary": "Documentation, assistance psychologique et juridique pour les victimes de Violences Basées sur le Genre (VBG) et de stigmatisation.",
+        "media": "img/domaine-vbg",
+        "cta_label": "En savoir plus",
+        "cta_url": "/actions-programmes#droits",
+        "cta_style": "line",
+        "position": 2
+    },
+    {
+        "source_key": "program.domain.3",
+        "kind": "domain",
+        "title": "Santé & VIH/SIDA",
+        "summary": "Dépistage, information, et accès aux soins médicaux, à la prise en charge des personnes LGBTIQ victime de VIH/SIDA et autres IST",
+        "media": "img/domaine-sante",
+        "cta_label": "En savoir plus",
+        "cta_url": "/actions-programmes#sante",
+        "cta_style": "line",
+        "position": 3
+    },
+    {
+        "source_key": "program.mission.1",
+        "kind": "mission",
+        "title": "Prévention IST/VIH & Santé Sexuelle",
+        "items": [
+            "Sensibilisation sur le VIH et les IST (Pair-éducation)",
+            "Dépistage volontaire et démédicalisé",
+            "Référencement vers les Centres de Dépistage (CDV)",
+            "Distribution de matériel de prévention"
+        ],
+        "media": "img/mission-1",
+        "position": 1
+    },
+    {
+        "source_key": "program.mission.2",
+        "kind": "mission",
+        "title": "Lutte contre les VBG & Sécurité",
+        "items": [
+            "Signalement via l’application GANXO / EYA",
+            "Documentation et suivi des cas de violences (VBG)",
+            "Assistance juridique et défense des victimes",
+            "Prise en charge psychologique d’urgence",
+            "Ligne d’écoute anonyme et sécurisée"
+        ],
+        "media": "img/mission-2",
+        "position": 2
+    },
+    {
+        "source_key": "program.mission.3",
+        "kind": "mission",
+        "title": "Plaidoyer & Droits Humains",
+        "items": [
+            "Programme « Right Here Right Now 2 »",
+            "Plaidoyer politique pour l’inclusion des minorités",
+            "Campagnes de déconstruction des stéréotypes",
+            "Insertion professionnelle des personnes LGBTIQ"
+        ],
+        "media": "img/mission-3",
+        "position": 3
+    },
+    {
+        "source_key": "program.mission.4",
+        "kind": "mission",
+        "title": "Accompagnement Communautaire",
+        "items": [
+            "Animation de groupes de parole et de soutien",
+            "Entretiens individuels et causeries éducatives",
+            "Développement des compétences de vie courante",
+            "Événements de mobilisation et de cohésion (Nuit des Stars, etc.)"
+        ],
+        "media": "img/mission-4",
+        "position": 4
+    },
+    {
+        "source_key": "program.mission.5",
+        "kind": "mission",
+        "title": "Prise en Charge Médicale",
+        "items": [
+            "Référencement pour la Prise en Charge (PEC) médicale",
+            "Suivi médical des Personnes Vivant avec le VIH (PVVIH)",
+            "Accompagnement dans les parcours de soins",
+            "Partenariats avec des centres de santé"
+        ],
+        "media": "img/mission-5",
+        "position": 5
+    },
+    {
+        "source_key": "program.mission.6",
+        "kind": "mission",
+        "title": "Autonomisation & Formation",
+        "items": [
+            "Formation continue des acteurs communautaires",
+            "Ateliers sur les Droits en Santé Sexuelle (DSSR)",
+            "Renforcement des 20 associations membres du réseau",
+            "Développement du leadership des jeunes activistes"
+        ],
+        "media": "img/mission-6",
+        "position": 6
+    },
+    {
+        "source_key": "program.axis.sante",
+        "kind": "axis",
+        "anchor": "sante",
+        "title": "Santé, prévention et lutte contre le VIH",
+        "subtitle": "Garantir l’accès aux soins pour tous, sans jugement",
+        "items": [
+            "Informer et sensibiliser massivement les populations sur le VIH/SIDA et les infections sexuellement transmissibles (IST) grâce à nos pairs-éducateurs.",
+            "Faciliter le dépistage volontaire et démédicalisé au plus près des communautés.",
+            "Garantir le référencement vers des centres de santé partenaires et assurer la prise en charge médicale et psychologique des personnes vivant avec le VIH (PVVIH)."
+        ],
+        "media": "site/domaine-sante",
+        "position": 1
+    },
+    {
+        "source_key": "program.axis.droits",
+        "kind": "axis",
+        "anchor": "droits",
+        "title": "Droits humains et lutte contre les VBG",
+        "subtitle": "Protéger les victimes et défendre la dignité humaine",
+        "items": [
+            "Défendre les droits en santé sexuelle et reproductive (DSSR) des minorités sexuelles et des groupes marginalisés.",
+            "Documenter et suivre les cas de violences basées sur le genre (VBG) grâce à notre dispositif d’alerte sécurisé (application GANXÔ / EYA).",
+            "Fournir une assistance juridique et un soutien psychologique d’urgence aux victimes de violences, de cyberharcèlement ou de rejet familial."
+        ],
+        "media": "site/domaine-vbg",
+        "position": 2
+    },
+    {
+        "source_key": "program.axis.inclusion",
+        "kind": "axis",
+        "anchor": "inclusion",
+        "title": "Inclusion, équité et justice sociale",
+        "subtitle": "Bâtir un Bénin respectueux de toutes les diversités",
+        "items": [
+            "Mener des plaidoyers à grande échelle auprès des décideurs pour créer un environnement politique et juridique plus inclusif.",
+            "Déconstruire les stéréotypes et lutter activement contre la stigmatisation et la discrimination quotidienne des personnes LGBTQ+.",
+            "S’engager sans compromis pour le respect, l’intégrité et l’équité, indépendamment de l’orientation ou de l’identité sexuelle."
+        ],
+        "media": "site/domaine-droits",
+        "position": 3
+    },
+    {
+        "source_key": "program.axis.autonomisation",
+        "kind": "axis",
+        "anchor": "autonomisation",
+        "title": "Autonomisation et insertion professionnelle",
+        "subtitle": "Accompagner notre jeunesse vers l’indépendance",
+        "items": [
+            "Lutter contre la précarité en favorisant l’entrepreneuriat et l’insertion socio-professionnelle des jeunes LGBTQ+.",
+            "Développer le leadership et les compétences de vie courante de nos membres et jeunes activistes pour une meilleure implication citoyenne.",
+            "Renforcer les capacités techniques, stratégiques et organisationnelles des 20 associations locales membres de notre réseau national."
+        ],
+        "media": "site/prog-formation",
+        "position": 4
+    },
+    {
+        "source_key": "program.flagship.rhrn2",
+        "kind": "flagship",
+        "anchor": "rhrn2",
+        "title": "Right Here Right Now 2 (RHRN 2)",
+        "subtitle": "Programme phare",
+        "summary": "Promouvoir la participation significative et inclusive des jeunes, sans aucune distinction.\n\nLe programme Right Here Right Now 2 a pour ambition de parvenir à un monde dans lequel tous les jeunes peuvent accéder à des services de santé de qualité, adaptés à leurs besoins, sans crainte d’exprimer ouvertement leur identité et leurs aspirations.\n\nActif dans 10 pays, il intervient dans le domaine des droits en santé sexuelle et reproductive (DSSR). Il se concentre sur les jeunes marginalisés et vulnérables, dans toutes leurs diversités, y compris les personnes en situation de handicap et les victimes de violences basées sur le genre (VBG).",
+        "position": 1,
+        "pillars": [
+            {
+                "source_key": "program.flagship.rhrn2.pillar.1",
+                "position": 1,
+                "title": "Information et éducation pour une prise de conscience collective"
+            },
+            {
+                "source_key": "program.flagship.rhrn2.pillar.2",
+                "position": 2,
+                "title": "Soutien public pour déconstruire les stéréotypes"
+            },
+            {
+                "source_key": "program.flagship.rhrn2.pillar.3",
+                "position": 3,
+                "title": "Plaidoyer politique pour la défense des droits"
+            },
+            {
+                "source_key": "program.flagship.rhrn2.pillar.4",
+                "position": 4,
+                "title": "Renforcement de la société civile et de nos organisations membres"
+            }
+        ]
+    },
+    {
+        "source_key": "program.tool.1",
+        "kind": "tool",
+        "title": "GANHO Alerte VBG",
+        "summary": "Victime ou témoin de violences basées sur le genre ou de rejet ? Libérez la parole en toute sécurité. Notre plateforme permet de signaler un cas anonymement, de consulter la FAQ et de trouver une assistance psychologique et juridique immédiate.",
+        "cta_label": "Signaler un cas en ligne",
+        "cta_url": "https://ganho.app",
+        "cta_style": "alert",
+        "position": 1
+    },
+    {
+        "source_key": "program.tool.2",
+        "kind": "tool",
+        "title": "Forum GANHO",
+        "summary": "Trouvez une communauté de soutien bienveillante. Rejoignez notre espace LGBT+ sécurisé pour échanger, partager vos expériences, obtenir des conseils et lire des témoignages inspirants. Vous n’êtes plus seul(e).",
+        "cta_label": "Accéder au forum",
+        "cta_url": "https://forum.ganho.app",
+        "cta_style": "sun",
+        "position": 2
+    },
+    {
+        "source_key": "program.tool.3",
+        "kind": "tool",
+        "title": "BESYP Observatoire",
+        "summary": "L’outil dédié à nos pairs-éducateurs sur le terrain : il permet de documenter, recenser et suivre précisément les cas de VBG afin de mieux protéger notre communauté, informer le public et renforcer notre plaidoyer national.",
+        "cta_label": "Espace pairs-éducateurs",
+        "cta_url": "https://besypobservatoire.com/",
+        "cta_style": "ink",
+        "position": 3
+    }
+]

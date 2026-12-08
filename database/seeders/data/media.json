@@ -1,0 +1,2385 @@
+[
+    {
+        "source_key": "img/actu-1",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "actu-1",
+        "extension": "webp",
+        "widths": [
+            640
+        ],
+        "width": 640,
+        "height": 427,
+        "mime": "image/webp",
+        "size": 36306,
+        "checksum": "cb0a6e82771ee9d6dc5cdf3f582e74e927d6b0ce9b1d3ea87e5b285e2d060327",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/actu-2",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "actu-2",
+        "extension": "webp",
+        "widths": [
+            640
+        ],
+        "width": 640,
+        "height": 427,
+        "mime": "image/webp",
+        "size": 44266,
+        "checksum": "6f3ea751ba16ace8fd29eaed70ddba01ab925a5950bab98dae158e2ce0300b56",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/actu-3",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "actu-3",
+        "extension": "webp",
+        "widths": [
+            640
+        ],
+        "width": 640,
+        "height": 427,
+        "mime": "image/webp",
+        "size": 42320,
+        "checksum": "bbb471af1b23809da81ffcad7cc9fa0dc130792a7336f07d854526fd7dac3d73",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/adm-1",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "adm-1",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 653,
+        "mime": "image/webp",
+        "size": 18778,
+        "checksum": "f039d6468aa4853c88bbd6189ac081031f9033ba35e1d4e906e8cfef4c004e15",
+        "alt": "Portrait de le responsable chargé du plaidoyer, de l’inclusion, du genre et de la politique de BESYP",
+        "title": "Portrait de le responsable chargé du plaidoyer",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/adm-2",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "adm-2",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 658,
+        "mime": "image/webp",
+        "size": 19156,
+        "checksum": "a32db2be4334439bdd837da12f1ccf71b6276de4c96193bf2ac29f5896d98092",
+        "alt": "Portrait de Zohoun K. Oswaldo, responsable chargé de la communication et de la capitalisation de BESYP",
+        "title": "Portrait de Zohoun K. Oswaldo",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/adm-3",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "adm-3",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 660,
+        "mime": "image/webp",
+        "size": 17060,
+        "checksum": "4d15c4de4f015aaefd312b0b7dc11786b37b6ce8fe39f66b8b84d0f89394131d",
+        "alt": "Portrait de Kpakpo Gaetan, responsable suivi et évaluation de BESYP",
+        "title": "Portrait de Kpakpo Gaetan",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/adm-4",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "adm-4",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 671,
+        "mime": "image/webp",
+        "size": 18446,
+        "checksum": "6905ac82efa8625504ce4d85522e5f0399cf8bae0cf92f73aea06832d3b90cd3",
+        "alt": "Portrait de Ouessou Jeannot, responsable projets et programmes de BESYP",
+        "title": "Portrait de Ouessou Jeannot",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/adm-5",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "adm-5",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 673,
+        "mime": "image/webp",
+        "size": 21144,
+        "checksum": "e8a65e0277b9fbbc79165bba1943647edd7488e034dbc0c49382790a627fa006",
+        "alt": "Portrait de Aguessy Abel, responsable administratif et financier de BESYP",
+        "title": "Portrait de Aguessy Abel",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/adm-6",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "adm-6",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 620,
+        "mime": "image/webp",
+        "size": 20962,
+        "checksum": "0d3d076d319ff02c88566f31ac0e72b39341aa1ae6bf80817f85a2be05c395d9",
+        "alt": "Portrait de Tossou Fidèl, Directeur exécutif de BESYP",
+        "title": "Portrait de Tossou Fidèl",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/adm-7",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "adm-7",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 666,
+        "mime": "image/webp",
+        "size": 22388,
+        "checksum": "9ea4dff5b498e4c39b838568b0bc8d5dfdd1b47f55e1ed6aebb8da985cdd7f67",
+        "alt": "Portrait de Achimi Sélime, assistant financier de BESYP",
+        "title": "Portrait de Achimi Sélime",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-01",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-01",
+        "extension": "webp",
+        "widths": [
+            422
+        ],
+        "width": 422,
+        "height": 423,
+        "mime": "image/webp",
+        "size": 27864,
+        "checksum": "bea80fe1ad8d8df88f7904896ece69707735678f02b0aec88ee53d97b7188f8e",
+        "alt": "Affiche « Les classes de l’activisme » du projet RHRN2, les 16 et 17 juin à Abomey-Calavi, avec les facilitateurs et les invitées",
+        "title": "Affiche « Les classes de l’activisme » du projet RHRN2",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-02",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-02",
+        "extension": "webp",
+        "widths": [
+            435
+        ],
+        "width": 435,
+        "height": 422,
+        "mime": "image/webp",
+        "size": 34328,
+        "checksum": "e03020fb7cbe09c951b0a9a3221af49889be99a078c22607e0a7c53d83541604",
+        "alt": "Affiche du webinaire Google Meet du mardi 16 mai à 21 h sur le rôle des activistes du Nord du Bénin dans la lutte contre l’homophobie",
+        "title": "Affiche du webinaire Google Meet du mardi 16 mai à 21 h sur le rôle des activistes du N…",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-03",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-03",
+        "extension": "webp",
+        "widths": [
+            427
+        ],
+        "width": 427,
+        "height": 428,
+        "mime": "image/webp",
+        "size": 27354,
+        "checksum": "c61194dac99314bcbce3c4725b1b69a36a0932c43376ee35b1bbcdbdaedf4f8b",
+        "alt": "Visuel du mois des Fiertés (Pride Month) : deux mains aux couleurs arc-en-ciel brisant des chaînes, avec le mot Liberté",
+        "title": "Visuel du mois des Fiertés (Pride Month)",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-04",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-04",
+        "extension": "webp",
+        "widths": [
+            417
+        ],
+        "width": 417,
+        "height": 427,
+        "mime": "image/webp",
+        "size": 28170,
+        "checksum": "518dfb45fbabd639042c6eb1ce23e8ae6585047c9d51822c4940ab963c25ef87",
+        "alt": "Affiche de la Journée internationale de lutte contre l’homophobie 2023 : poings levés et drapeau arc-en-ciel",
+        "title": "Affiche de la Journée internationale de lutte contre l’homophobie 2023",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-05",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-05",
+        "extension": "webp",
+        "widths": [
+            322
+        ],
+        "width": 322,
+        "height": 322,
+        "mime": "image/webp",
+        "size": 10854,
+        "checksum": "746ec2283446a81fdfc3dcf8b7d32acdce810710ccddb1ff2922801b2984dda1",
+        "alt": "Visuel de santé sexuelle masculine : limiter l’alcool, qui peut réduire la capacité d’avoir ou de maintenir une érection",
+        "title": "Visuel de santé sexuelle masculine",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-06",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-06",
+        "extension": "webp",
+        "widths": [
+            326
+        ],
+        "width": 326,
+        "height": 327,
+        "mime": "image/webp",
+        "size": 13016,
+        "checksum": "01aa39bd336173609e3452bdc749b65339469b14174920fd4658e7bc3f61663d",
+        "alt": "Visuel de février : se protéger pendant un rapport sexuel et adopter une méthode contraceptive adaptée",
+        "title": "Visuel de février",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-07",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-07",
+        "extension": "webp",
+        "widths": [
+            326
+        ],
+        "width": 326,
+        "height": 327,
+        "mime": "image/webp",
+        "size": 12580,
+        "checksum": "2970f3de929a5f9115109217a9ec571ca94ddc22c6de7ddcf5cbc1e78aefe86d",
+        "alt": "Affiche de l’initiative Portrait SDSR : où sont les champions et championnes de la promotion des droits sexuels et reproductifs ?",
+        "title": "Affiche de l’initiative Portrait SDSR",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-08",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-08",
+        "extension": "webp",
+        "widths": [
+            317
+        ],
+        "width": 317,
+        "height": 313,
+        "mime": "image/webp",
+        "size": 12224,
+        "checksum": "8f5cf3640b43ce8f85776ed9d12e9fc66f5352544bc8b3a37e31959b2fb98dcf",
+        "alt": "Visuel de conseils d’hygiène intime : éviter les produits sans prescription, choisir des sous-vêtements en coton",
+        "title": "Visuel de conseils d’hygiène intime",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-09",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-09",
+        "extension": "webp",
+        "widths": [
+            316
+        ],
+        "width": 316,
+        "height": 310,
+        "mime": "image/webp",
+        "size": 12040,
+        "checksum": "20d15b2c73aca00eb737b9ac9895d89bfa5332021bbc9790977320f14f336319",
+        "alt": "Visuel du 1er avril sur l’évolution positive des droits sexuels des jeunes",
+        "title": "Visuel du 1er avril sur l’évolution positive des droits sexuels des jeunes",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-10",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-10",
+        "extension": "webp",
+        "widths": [
+            317
+        ],
+        "width": 317,
+        "height": 320,
+        "mime": "image/webp",
+        "size": 7782,
+        "checksum": "bb44ae05bac7bd119e31b2dc5ab347d5e2b86e9e1bb61dc285a101d42edf0e13",
+        "alt": "Visuel « Égalité » sur fond doré, aux couleurs de la campagne BESYP",
+        "title": "Visuel « Égalité » sur fond doré",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-11",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-11",
+        "extension": "webp",
+        "widths": [
+            322
+        ],
+        "width": 322,
+        "height": 323,
+        "mime": "image/webp",
+        "size": 14104,
+        "checksum": "124e9211dec2a671bfd5dadfdda0786799e0d228953e21c19564dfb624fc01ab",
+        "alt": "Visuel de campagne sur la santé et les droits sexuels et reproductifs des adolescent·es : « Ton avis compte »",
+        "title": "Visuel de campagne sur la santé et les droits sexuels et reproductifs des adolescent·es",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-12",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-12",
+        "extension": "webp",
+        "widths": [
+            317
+        ],
+        "width": 317,
+        "height": 327,
+        "mime": "image/webp",
+        "size": 12066,
+        "checksum": "584aa1e9e5935c11c6bda6a2369a0924801ae55d1ede2ea01db240aeddf440f6",
+        "alt": "Visuel de la campagne cross média RHRN2 sur la déconstruction des stéréotypes liés aux DSSRAJ",
+        "title": "Visuel de la campagne cross média RHRN2 sur la déconstruction des stéréotypes liés aux…",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-13",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-13",
+        "extension": "webp",
+        "widths": [
+            316
+        ],
+        "width": 316,
+        "height": 316,
+        "mime": "image/webp",
+        "size": 10828,
+        "checksum": "18c9f471c91b44ab7a206b213bef93f2b0b164fb896998df154beecfad88b200",
+        "alt": "Affiche de l’Association des Fiertés pour la Journée internationale de la visibilité trans",
+        "title": "Affiche de l’Association des Fiertés pour la Journée internationale de la visibilité trans",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/affiche-14",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "affiche-14",
+        "extension": "webp",
+        "widths": [
+            306
+        ],
+        "width": 306,
+        "height": 307,
+        "mime": "image/webp",
+        "size": 17868,
+        "checksum": "2802e10b01855e232fdb5c8921ec07943ca1fe5867528e79429e8304265073a3",
+        "alt": "Affiche du 31 mars : « Je suis Béninoise, je suis une personne transgenre, j’ai le droit à la santé »",
+        "title": "Affiche du 31 mars",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/apropos",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "apropos",
+        "extension": "webp",
+        "widths": [
+            640,
+            1200
+        ],
+        "width": 1200,
+        "height": 960,
+        "mime": "image/webp",
+        "size": 69876,
+        "checksum": "7915c3dacce661b05f503e2d636446ac8f23d39d49e91122842e4f6c8baa060c",
+        "alt": "Militantes et militants de BESYP posent avec les drapeaux trans et arc-en-ciel",
+        "title": "Militantes et militants de BESYP posent avec les drapeaux trans et arc-en-ciel",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-1",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-1",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 130154,
+        "checksum": "f19ab6145b262b896681d26821711b58bc7f55297dd4f95af1e6f792ce19177d",
+        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau",
+        "title": "Atelier de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-10",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-10",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 69588,
+        "checksum": "0baa5b740b6756e950a4b862ca99a9531278372327d4b68d595548a150373d6e",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-11",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-11",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 80336,
+        "checksum": "2abd21abfca8af372c9416ed8ec34b3e7b80e7d385ee22bd40b32de9ccfa2e16",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-12",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-12",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 80704,
+        "checksum": "be23f4fd2096a827e569322a7751889b9d64803da081573774c64fd2e988f0f5",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-2",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-2",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 78670,
+        "checksum": "39d8c6fdb86c61a22d2d6c18f136b23cfc0391b108c02c4c0862274340cfa8e1",
+        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau",
+        "title": "Atelier de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-3",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-3",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 69464,
+        "checksum": "2209a996694a5d1a11c614e2a0de7963a33ca23b6ac3adaaadedd54be07b3cf4",
+        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau",
+        "title": "Atelier de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-4",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-4",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 58570,
+        "checksum": "1f6a4f15a5d1242513b9f7ecd95bee5384be4d640539256485b9b30d7447cba2",
+        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau",
+        "title": "Atelier de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-5",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-5",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 719,
+        "mime": "image/webp",
+        "size": 53144,
+        "checksum": "f1b1ec7f1fd035b7da0122f0b56b0ee4f5c1315fe89ddda346ceb998ba19b32e",
+        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau",
+        "title": "Atelier de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-6",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-6",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 64916,
+        "checksum": "fd8634f540fb390f5ea5e5a137d07518fadf51738f3dfe777b449511e915dda5",
+        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau",
+        "title": "Atelier de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-7",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-7",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 67274,
+        "checksum": "c5c6f07cfed804844746c532dc3d4d388489b255f3790012d3c168560138a941",
+        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau",
+        "title": "Atelier de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-8",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-8",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 719,
+        "mime": "image/webp",
+        "size": 54986,
+        "checksum": "0df9c63ecd1798a8668dcf41ecdff432090a6bd2f28d4f5d04f42bb6ba585ef0",
+        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau",
+        "title": "Atelier de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/atelier-9",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "atelier-9",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 78670,
+        "checksum": "39d8c6fdb86c61a22d2d6c18f136b23cfc0391b108c02c4c0862274340cfa8e1",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/domaine-droits",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "domaine-droits",
+        "extension": "webp",
+        "widths": [
+            360
+        ],
+        "width": 360,
+        "height": 360,
+        "mime": "image/webp",
+        "size": 6188,
+        "checksum": "a7d0ac55228514ec1bf1b552bdf28894be32daeb8dae32aedd1b9fa2e0f321e6",
+        "alt": "Illustration : personnes de la communauté avec un drapeau arc-en-ciel",
+        "title": "Illustration",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/domaine-sante",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "domaine-sante",
+        "extension": "webp",
+        "widths": [
+            360
+        ],
+        "width": 360,
+        "height": 360,
+        "mime": "image/webp",
+        "size": 8336,
+        "checksum": "06a729242ef10f43f0b2c25450d51336106e5827beccd197a21bf31a41ac1577",
+        "alt": "Illustration : ruban rouge de la lutte contre le VIH avec un arc-en-ciel",
+        "title": "Illustration",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/domaine-vbg",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "domaine-vbg",
+        "extension": "webp",
+        "widths": [
+            360
+        ],
+        "width": 360,
+        "height": 360,
+        "mime": "image/webp",
+        "size": 6542,
+        "checksum": "66c4611fbc43dd2037169c81b2111e752f4e49ad92199926ef21ac886c0c7236",
+        "alt": "Illustration : mains protectrices autour d’un cœur arc-en-ciel",
+        "title": "Illustration",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/drapeau-mains",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "drapeau-mains",
+        "extension": "webp",
+        "widths": [
+            428
+        ],
+        "width": 428,
+        "height": 626,
+        "mime": "image/webp",
+        "size": 15760,
+        "checksum": "ec73751dacbc8c6eb4ed5f86081f47fffdce33172b7b6854b1424f772a7add57",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/equipe-1",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "equipe-1",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 653,
+        "mime": "image/webp",
+        "size": 19144,
+        "checksum": "ab272b01695ea7daa3e667988f58bb2490263b053e1a3b10e0e38e1dd03fbf03",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/equipe-2",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "equipe-2",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 658,
+        "mime": "image/webp",
+        "size": 19698,
+        "checksum": "4f7aae30827ad2650840a3a4836e90fca35e88733d0b3e6a5c2cb2e32828ab8b",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/equipe-3",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "equipe-3",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 660,
+        "mime": "image/webp",
+        "size": 17444,
+        "checksum": "bac9e6b79923a6d497014069f833dbbe69a56638b5d35148a34bf1a3a117b376",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/equipe-4",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "equipe-4",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 671,
+        "mime": "image/webp",
+        "size": 18848,
+        "checksum": "ca21a68bf066830a8c2b049ac3bcf9fa19bdfd7927ade1565e119fc977a5b5dd",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/equipe-5",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "equipe-5",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 673,
+        "mime": "image/webp",
+        "size": 21620,
+        "checksum": "8d5b72e6e57de097470038ee884050ec90cf2f910f645b6150b9f3f828d954f8",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/equipe-6",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "equipe-6",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 620,
+        "mime": "image/webp",
+        "size": 21314,
+        "checksum": "b20fa5c816307fd1922f14a75a97ea2d33b9aac91d3cb5c66f1cabb67a316d9d",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/equipe-7",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "equipe-7",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 666,
+        "mime": "image/webp",
+        "size": 22810,
+        "checksum": "9436ae5a57dcba01a8a8d854a8f21140229b51a6c29778d803d2c0b046e41aaf",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/event-decembre",
+        "collection": "event",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "event-decembre",
+        "extension": "webp",
+        "widths": [
+            480
+        ],
+        "width": 480,
+        "height": 480,
+        "mime": "image/webp",
+        "size": 21262,
+        "checksum": "0eda3231bfba8384c5b8e860c40e5d668cb8477d835409717f3bdfa5301bd7f6",
+        "alt": "Affiche du 1er décembre : ruban rouge de la lutte contre le VIH/SIDA",
+        "title": "Affiche du 1er décembre",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/event-festival",
+        "collection": "event",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "event-festival",
+        "extension": "webp",
+        "widths": [
+            480
+        ],
+        "width": 480,
+        "height": 480,
+        "mime": "image/webp",
+        "size": 13304,
+        "checksum": "9b041399211f522bc1428d9bd949c2d2c91d0f160ff037dfa45e33c38629acf9",
+        "alt": "Visuel Merci du Festival des Identités et Cultures MSG 2025",
+        "title": "Visuel Merci du Festival des Identités et Cultures MSG 2025",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/event-mars",
+        "collection": "event",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "event-mars",
+        "extension": "webp",
+        "widths": [
+            480
+        ],
+        "width": 480,
+        "height": 479,
+        "mime": "image/webp",
+        "size": 13946,
+        "checksum": "2d502c90e66807a5968bfae922c4ed6bbbba07abeb5c23f5e74e1dd968b02979",
+        "alt": "Affiche du 1er mars : ruban rouge et mot Zéro Discrimination",
+        "title": "Affiche du 1er mars",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/fierte-1",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "fierte-1",
+        "extension": "webp",
+        "widths": [
+            480
+        ],
+        "width": 480,
+        "height": 320,
+        "mime": "image/webp",
+        "size": 8802,
+        "checksum": "178de7ec75c33205f5fd1b7e3b0641ab51427fc85bf81ef675d183ce2c226f30",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/fierte-2",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "fierte-2",
+        "extension": "webp",
+        "widths": [
+            480
+        ],
+        "width": 480,
+        "height": 320,
+        "mime": "image/webp",
+        "size": 9584,
+        "checksum": "dc8259256e8e815aa03a5c344670be0fdc0a67d0cb4c02eed99041b217439b1b",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/fierte-3",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "fierte-3",
+        "extension": "webp",
+        "widths": [
+            480
+        ],
+        "width": 480,
+        "height": 320,
+        "mime": "image/webp",
+        "size": 9328,
+        "checksum": "cb8f975bf3c038841f10c15c08c7753a80f0dab4b29694658e6aa1e4d98be56b",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/logo",
+        "collection": "logo",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "logo",
+        "extension": "webp",
+        "widths": [
+            320,
+            640
+        ],
+        "width": 640,
+        "height": 346,
+        "mime": "image/webp",
+        "size": 17680,
+        "checksum": "18617f11e08a102c6de95dba738a0c4ab0b759b66f5213c069212f9335ecce87",
+        "alt": "Logo BESYP",
+        "title": "Logo BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/mission-1",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "mission-1",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 417,
+        "mime": "image/webp",
+        "size": 14090,
+        "checksum": "e6567403330a52aebf38fa802fc11d41f69affcdb9cc73937b47f4acc39b541a",
+        "alt": "Deux mains tiennent un ruban arc-en-ciel en forme de cœur",
+        "title": "Deux mains tiennent un ruban arc-en-ciel en forme de cœur",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/mission-2",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "mission-2",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 417,
+        "mime": "image/webp",
+        "size": 7710,
+        "checksum": "06fe6e7ba4444a01407e7a1e5a5b411f79e2b6bcf034423a7de9d1eb4f40833a",
+        "alt": "Poing levé dans le symbole féminin aux couleurs arc-en-ciel",
+        "title": "Poing levé dans le symbole féminin aux couleurs arc-en-ciel",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/mission-3",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "mission-3",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 417,
+        "mime": "image/webp",
+        "size": 13054,
+        "checksum": "4974f54d74593e52018d2e2f7b42f8f974c8fe65beb4c7176b97b01c17463d9c",
+        "alt": "Un militant parle dans un mégaphone devant un drapeau arc-en-ciel",
+        "title": "Un militant parle dans un mégaphone devant un drapeau arc-en-ciel",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/mission-4",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "mission-4",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 418,
+        "mime": "image/webp",
+        "size": 15918,
+        "checksum": "e02d83d481e1d84e4e4b2addcaf8d9afdff61e475c6747096a9a6c7d64e32101",
+        "alt": "Deux personnes s’enlacent devant un drapeau arc-en-ciel",
+        "title": "Deux personnes s’enlacent devant un drapeau arc-en-ciel",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/mission-5",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "mission-5",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 470,
+        "mime": "image/webp",
+        "size": 14818,
+        "checksum": "c38573d7087fe2be11c1b750d519f262c5c3bf46c54eb2cb7e2da61c06a085f1",
+        "alt": "Stéthoscope et badge arc-en-ciel sur une blouse blanche",
+        "title": "Stéthoscope et badge arc-en-ciel sur une blouse blanche",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/mission-6",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "mission-6",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 417,
+        "mime": "image/webp",
+        "size": 13446,
+        "checksum": "6829e9bb1978225cb5bd9ef1ba2c9b2533dd8c30cb85efbcb79ea1f9a23569db",
+        "alt": "Un jeune souriant tient un petit drapeau arc-en-ciel",
+        "title": "Un jeune souriant tient un petit drapeau arc-en-ciel",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/og-default",
+        "collection": "og",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "og-default",
+        "extension": "jpg",
+        "widths": [],
+        "width": 1200,
+        "height": 630,
+        "mime": "image/jpeg",
+        "size": 53266,
+        "checksum": "e7db2cb543ec391e84a3ba0dbe78e9a9c5f40a11d6a6b3cd913b9ceb6320deb5",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/part-1",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "part-1",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 9208,
+        "checksum": "4cf9514ea883a33602de163c96574d28c98c287dc08e4e197f69f8f71dbfc248",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/part-2",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "part-2",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 7198,
+        "checksum": "778721a20cbd0326b6a10feccf706046f74c42a0149e621109c1cc9845d1fc77",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/part-3",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "part-3",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 2916,
+        "checksum": "d05f8b68859c46f28ef5760c11e2e8ed13658f9499002f03e5780e73099ee1cd",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/part-4",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "part-4",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 3444,
+        "checksum": "8d10475fd7908ee709b9f0d1aaca07f65514b3ad72696cadc2053103a2ab035a",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/part-5",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "part-5",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 2482,
+        "checksum": "452c722f7413e721e9cd1c380e743ae32fa57f851e6e99a8569a2e5a6b977dac",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/part-6",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "part-6",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 3022,
+        "checksum": "01865be851c7dd9b6f46d91cf4e5b8aa19a86d8685d6b6ad8219550d698d82f8",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/part-7",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "part-7",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 13510,
+        "checksum": "326a389f34201d24253efeaae27834d6900d2647895acd12b5239dcfa96643d5",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/rhrn-alerte",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "rhrn-alerte",
+        "extension": "webp",
+        "widths": [
+            417
+        ],
+        "width": 417,
+        "height": 625,
+        "mime": "image/webp",
+        "size": 32782,
+        "checksum": "ce622570f50c510229e26453d35271dc1d73c9f5df31109613712f85f23f8a38",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/rhrn-alerte-anim",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "rhrn-alerte-anim",
+        "extension": "webp",
+        "widths": [],
+        "width": 354,
+        "height": 684,
+        "mime": "image/webp",
+        "size": 105958,
+        "checksum": "6a09d48d7b2475f39111cb3db58ae84384addc6ceaaed89cdd435dcd32bff758",
+        "alt": "Animation de l’application mobile GANXÔ : une personne écrit « Je suis en danger », l’assistant répond avec la marche à suivre et propose de créer une alerte ou d’utiliser le bouton SOS",
+        "title": "Animation de l’application mobile GANXÔ",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/rhrn-alerte-poster",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "rhrn-alerte-poster",
+        "extension": "webp",
+        "widths": [],
+        "width": 354,
+        "height": 684,
+        "mime": "image/webp",
+        "size": 29354,
+        "checksum": "a91061c2037ee8fbc667b62cf7e9206856239ea24978fe6ad8f9df42471f07c0",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/rhrn-forum",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "rhrn-forum",
+        "extension": "webp",
+        "widths": [
+            417
+        ],
+        "width": 417,
+        "height": 626,
+        "mime": "image/webp",
+        "size": 34586,
+        "checksum": "85dae12754e4eac12fad8f2c6d6ba99de481f00181b2224ed0bdeeb53590a8be",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/rhrn-observatoire",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "rhrn-observatoire",
+        "extension": "webp",
+        "widths": [
+            417
+        ],
+        "width": 417,
+        "height": 625,
+        "mime": "image/webp",
+        "size": 7082,
+        "checksum": "e637950a1b76850b6a86d92c7f1d1e185fde5ef1a9f9551c7a8595815dc81a88",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/slide-1",
+        "collection": "hero",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "slide-1",
+        "extension": "webp",
+        "widths": [
+            800,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 66634,
+        "checksum": "b97a69dc51e724a777e3890155f7ed0ac8a2a615cf03ea9ccafe92343500a76c",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/slide-2",
+        "collection": "hero",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "slide-2",
+        "extension": "webp",
+        "widths": [
+            800,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 65858,
+        "checksum": "da2c5f10f08aeb91b00d26223a9cb80a0ddb7896a73783c483c693841f964b11",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/slide-3",
+        "collection": "hero",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "slide-3",
+        "extension": "webp",
+        "widths": [
+            800,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 89956,
+        "checksum": "84faa3d9001617148d6f9e0cb707cbe0da3caff4ec7bce2d15d4a9777e0796d3",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "img/slide-4",
+        "collection": "hero",
+        "disk": "public",
+        "directory": "media/img",
+        "base_name": "slide-4",
+        "extension": "webp",
+        "widths": [
+            800,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 78844,
+        "checksum": "59fd7c69dc25e00a6ee16d1e53698f582012e3b9dee952c9e907dec9f8e8ea52",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/affiche-acceptation",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "affiche-acceptation",
+        "extension": "webp",
+        "widths": [
+            480,
+            960
+        ],
+        "width": 960,
+        "height": 960,
+        "mime": "image/webp",
+        "size": 54688,
+        "checksum": "dc6868b031666d831d695e837a667be10b814861b3dec289abdcc54b8456c00b",
+        "alt": "Affiche BESYP « Heureux mois de juillet » : acceptation, diversité, amour du prochain, inclusion, avec une personne portant un parapluie arc-en-ciel",
+        "title": "Affiche BESYP « Heureux mois de juillet » : acceptation, diversité, amour du prochain, inclusion, avec une personne portant un parapluie arc-en-ciel",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/affiche-classes-activisme",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "affiche-classes-activisme",
+        "extension": "webp",
+        "widths": [
+            480,
+            960
+        ],
+        "width": 960,
+        "height": 1362,
+        "mime": "image/webp",
+        "size": 99512,
+        "checksum": "d279983ca8eee325fdfb3b19d48c12dbf66bcd0a56769e9c45dbcfce7a2dc73c",
+        "alt": "Affiche « Les classes de l’activisme à Parakou », 3e année, avec les critères de sélection et la date limite d’inscription",
+        "title": "Affiche « Les classes de l’activisme à Parakou », 3e année, avec les critères de sélection et la date limite d’inscription",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/affiche-droits-homme",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "affiche-droits-homme",
+        "extension": "webp",
+        "widths": [
+            480,
+            960
+        ],
+        "width": 960,
+        "height": 960,
+        "mime": "image/webp",
+        "size": 39470,
+        "checksum": "223183f327539050a35d8f6147d351df85a5ab1b245efd8cd29118e31516bdd0",
+        "alt": "Affiche de la Journée internationale des droits de l’Homme avec une foule derrière une banderole",
+        "title": "Affiche de la Journée internationale des droits de l’Homme avec une foule derrière une banderole",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/affiche-histoire-changement",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "affiche-histoire-changement",
+        "extension": "webp",
+        "widths": [
+            480,
+            960
+        ],
+        "width": 960,
+        "height": 1344,
+        "mime": "image/webp",
+        "size": 87808,
+        "checksum": "d86d7dd3395527b3ced830f8dd517ed843b7aaada18f136d2fc504956cabea7c",
+        "alt": "Affiche du concours d’histoire de changement organisé par Bénin Synergie Plus, avec les critères de participation",
+        "title": "Affiche du concours d’histoire de changement organisé par Bénin Synergie Plus, avec les critères de participation",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/affiche-podcast-stb",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "affiche-podcast-stb",
+        "extension": "webp",
+        "widths": [
+            480,
+            960
+        ],
+        "width": 960,
+        "height": 960,
+        "mime": "image/webp",
+        "size": 47280,
+        "checksum": "3d7788149c4bc8e0495522c8770204faf74cf1e5a136d0188eb5f30e88a1af50",
+        "alt": "Affiche du podcast STB, épisode 1 : la vie d’une personne transgenre au Bénin",
+        "title": "Affiche du podcast STB, épisode 1 : la vie d’une personne transgenre au Bénin",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/affiche-webinaire-rhrn2",
+        "collection": "poster",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "affiche-webinaire-rhrn2",
+        "extension": "webp",
+        "widths": [
+            480,
+            960
+        ],
+        "width": 960,
+        "height": 960,
+        "mime": "image/webp",
+        "size": 62134,
+        "checksum": "54ba50197706669390adb34a88cffbc68cac18690156d780654195777aff0297",
+        "alt": "Affiche du webinaire RHRN2 du vendredi 5 juillet 2024 à 20 h : discriminations multiples dans l’accès aux soins de santé pour les groupes vulnérables",
+        "title": "Affiche du webinaire RHRN2 du vendredi 5 juillet 2024 à 20 h : discriminations multiples dans l’accès aux soins de santé pour les groupes vulnérables",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/atelier-2",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "atelier-2",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 78670,
+        "checksum": "39d8c6fdb86c61a22d2d6c18f136b23cfc0391b108c02c4c0862274340cfa8e1",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/atelier-3",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "atelier-3",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 69464,
+        "checksum": "2209a996694a5d1a11c614e2a0de7963a33ca23b6ac3adaaadedd54be07b3cf4",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/atelier-6",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "atelier-6",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 64916,
+        "checksum": "fd8634f540fb390f5ea5e5a137d07518fadf51738f3dfe777b449511e915dda5",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/atelier-8",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "atelier-8",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 719,
+        "mime": "image/webp",
+        "size": 54986,
+        "checksum": "0df9c63ecd1798a8668dcf41ecdff432090a6bd2f28d4f5d04f42bb6ba585ef0",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/atelier-diner",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "atelier-diner",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 80704,
+        "checksum": "be23f4fd2096a827e569322a7751889b9d64803da081573774c64fd2e988f0f5",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/atelier-rhrn2",
+        "collection": "gallery",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "atelier-rhrn2",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 80336,
+        "checksum": "2abd21abfca8af372c9416ed8ec34b3e7b80e7d385ee22bd40b32de9ccfa2e16",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/domaine-droits",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "domaine-droits",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 640,
+        "mime": "image/webp",
+        "size": 11594,
+        "checksum": "ddedfb5326db2d193d9756e0a8f3950fd2fe3f72f3a45bfa13fa2f9e57f0ed9e",
+        "alt": "Illustration d’un porte-voix arc-en-ciel et de personnes solidaires dont l’une tient un drapeau arc-en-ciel",
+        "title": "Illustration d’un porte-voix arc-en-ciel et de personnes solidaires dont l’une tient un drapeau arc-en-ciel",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/domaine-sante",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "domaine-sante",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 640,
+        "mime": "image/webp",
+        "size": 14886,
+        "checksum": "26d1d17b6a49e99cc93c5cde1def61302c1dd561f1f5534073bc4c62974c67ee",
+        "alt": "Illustration d’un ruban rouge du VIH croisé avec un arc-en-ciel et une croix médicale, entouré d’une ronde de personnes",
+        "title": "Illustration d’un ruban rouge du VIH croisé avec un arc-en-ciel et une croix médicale, entouré d’une ronde de personnes",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/domaine-vbg",
+        "collection": "program",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "domaine-vbg",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 640,
+        "mime": "image/webp",
+        "size": 12256,
+        "checksum": "25591dc3d470ee4da830ca96e14fba868fc9a50d0074d26ced8f4317e53d1eb7",
+        "alt": "Illustration de mains protectrices tenant un cœur arc-en-ciel, entourées d’une ronde solidaire",
+        "title": "Illustration de mains protectrices tenant un cœur arc-en-ciel, entourées d’une ronde solidaire",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/equipe-1",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "equipe-1",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 653,
+        "mime": "image/webp",
+        "size": 18778,
+        "checksum": "f039d6468aa4853c88bbd6189ac081031f9033ba35e1d4e906e8cfef4c004e15",
+        "alt": "Portrait du responsable chargé du plaidoyer, de l’inclusion, du genre et de la politique de BESYP",
+        "title": "Portrait du responsable chargé du plaidoyer, de l’inclusion, du genre et de la politique de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/equipe-2",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "equipe-2",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 658,
+        "mime": "image/webp",
+        "size": 19156,
+        "checksum": "a32db2be4334439bdd837da12f1ccf71b6276de4c96193bf2ac29f5896d98092",
+        "alt": "Portrait de Zohoun K. Oswaldo, responsable chargé de la communication et de la capitalisation de BESYP",
+        "title": "Portrait de Zohoun K. Oswaldo, responsable chargé de la communication et de la capitalisation de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/equipe-3",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "equipe-3",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 660,
+        "mime": "image/webp",
+        "size": 17060,
+        "checksum": "4d15c4de4f015aaefd312b0b7dc11786b37b6ce8fe39f66b8b84d0f89394131d",
+        "alt": "Portrait de Kpakpo Gaetan, responsable suivi et évaluation de BESYP",
+        "title": "Portrait de Kpakpo Gaetan, responsable suivi et évaluation de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/equipe-4",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "equipe-4",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 671,
+        "mime": "image/webp",
+        "size": 18446,
+        "checksum": "6905ac82efa8625504ce4d85522e5f0399cf8bae0cf92f73aea06832d3b90cd3",
+        "alt": "Portrait de Ouessou Jeannot, responsable projets et programmes de BESYP",
+        "title": "Portrait de Ouessou Jeannot, responsable projets et programmes de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/equipe-5",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "equipe-5",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 673,
+        "mime": "image/webp",
+        "size": 21144,
+        "checksum": "e8a65e0277b9fbbc79165bba1943647edd7488e034dbc0c49382790a627fa006",
+        "alt": "Portrait d’Aguessy Abel, responsable administratif et financier de BESYP",
+        "title": "Portrait d’Aguessy Abel, responsable administratif et financier de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/equipe-6",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "equipe-6",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 620,
+        "mime": "image/webp",
+        "size": 20962,
+        "checksum": "0d3d076d319ff02c88566f31ac0e72b39341aa1ae6bf80817f85a2be05c395d9",
+        "alt": "Portrait de Tossou Fidèl, Directeur exécutif de BESYP",
+        "title": "Portrait de Tossou Fidèl, Directeur exécutif de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/equipe-7",
+        "collection": "team",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "equipe-7",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 666,
+        "mime": "image/webp",
+        "size": 22388,
+        "checksum": "9ea4dff5b498e4c39b838568b0bc8d5dfdd1b47f55e1ed6aebb8da985cdd7f67",
+        "alt": "Portrait d’Achimi Sélime, assistant financier de BESYP",
+        "title": "Portrait d’Achimi Sélime, assistant financier de BESYP",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/event-festival",
+        "collection": "event",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "event-festival",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 640,
+        "mime": "image/webp",
+        "size": 19250,
+        "checksum": "04dc8c4c9aa65183403bb3cb9fee9a272a40e09c04a2306b5c572916c66c9894",
+        "alt": "Affiche « Merci FIC-MSG 2025 » du Festival des Identités et Cultures MSG",
+        "title": "Affiche « Merci FIC-MSG 2025 » du Festival des Identités et Cultures MSG",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/event-vih-sida",
+        "collection": "event",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "event-vih-sida",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 640,
+        "mime": "image/webp",
+        "size": 31864,
+        "checksum": "9bd87a5ab1e42de7ab20e43318e735e239469093906ee019ee74308c97b08997",
+        "alt": "Affiche BESYP du 1er décembre, Journée internationale de lutte contre le VIH/SIDA : « Ensemble, nous prévenons et contrôlons le VIH/SIDA »",
+        "title": "Affiche BESYP du 1er décembre, Journée internationale de lutte contre le VIH/SIDA : « Ensemble, nous prévenons et contrôlons le VIH/SIDA »",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/event-zero-discrimination",
+        "collection": "event",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "event-zero-discrimination",
+        "extension": "webp",
+        "widths": [
+            360,
+            640
+        ],
+        "width": 640,
+        "height": 639,
+        "mime": "image/webp",
+        "size": 19278,
+        "checksum": "f6b9923d1ee4f00680440118ecf1b8b9f66a7aaf6b9006980d65d532fe42fe0f",
+        "alt": "Affiche BESYP du 1er mars, Journée Zéro Discrimination : « Nous sommes solidaires », avec un ruban rouge",
+        "title": "Affiche BESYP du 1er mars, Journée Zéro Discrimination : « Nous sommes solidaires », avec un ruban rouge",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/hero-atelier",
+        "collection": "hero",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "hero-atelier",
+        "extension": "webp",
+        "widths": [
+            640,
+            1080
+        ],
+        "width": 1080,
+        "height": 720,
+        "mime": "image/webp",
+        "size": 69102,
+        "checksum": "25a9f403e6302490673aba7a160ee29e355a1bd6a8dae54185ed872404088857",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/hero-reseau",
+        "collection": "hero",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "hero-reseau",
+        "extension": "webp",
+        "widths": [
+            640,
+            1200
+        ],
+        "width": 1200,
+        "height": 960,
+        "mime": "image/webp",
+        "size": 68642,
+        "checksum": "08d9bd2d41143f9855acc5b438e2bf4723503f5918dae0a5151d1e73ef90a9bd",
+        "alt": "Membres du réseau BESYP posant devant le drapeau trans et le drapeau arc-en-ciel",
+        "title": "Membres du réseau BESYP posant devant le drapeau trans et le drapeau arc-en-ciel",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/logo-besyp",
+        "collection": "logo",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "logo-besyp",
+        "extension": "webp",
+        "widths": [
+            320,
+            640
+        ],
+        "width": 640,
+        "height": 346,
+        "mime": "image/webp",
+        "size": 16682,
+        "checksum": "398a66b00c61e9e8f41a7cbe4c136b5049befc09adeb653d5272dbf1da8dce8d",
+        "alt": "Logo BESYP – Bénin Synergies PLUS",
+        "title": "Logo BESYP – Bénin Synergies PLUS",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/og-default",
+        "collection": "og",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "og-default",
+        "extension": "jpg",
+        "widths": [],
+        "width": 1200,
+        "height": 630,
+        "mime": "image/jpeg",
+        "size": 62651,
+        "checksum": "a1d53008554af14c45795c4e20ca2737ff5c1b9be4092724c4b9b821cb1e5c92",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/og-event-festival",
+        "collection": "og",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "og-event-festival",
+        "extension": "jpg",
+        "widths": [],
+        "width": 1200,
+        "height": 630,
+        "mime": "image/jpeg",
+        "size": 73560,
+        "checksum": "e4a9204bf3f958773abbdd25a3f7d1a8e30a743d4e585bd1b54801c1b0c9ec87",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/og-event-vih-sida",
+        "collection": "og",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "og-event-vih-sida",
+        "extension": "jpg",
+        "widths": [],
+        "width": 1200,
+        "height": 630,
+        "mime": "image/jpeg",
+        "size": 91972,
+        "checksum": "bd86d94bfb16361052aeebde8be32456207649e2b63907375e847e065e091f31",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/og-event-zero-discrimination",
+        "collection": "og",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "og-event-zero-discrimination",
+        "extension": "jpg",
+        "widths": [],
+        "width": 1200,
+        "height": 630,
+        "mime": "image/jpeg",
+        "size": 77415,
+        "checksum": "bf8539ca7190dc44c697ba14d4b304da4978e49ec2e88375bb3c2c777709d658",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/part-1",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "part-1",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 8610,
+        "checksum": "4e55fc955ba918672a1d6184849d87747f080dfffb7167d0f8644f991296f5bc",
+        "alt": "Logo du ROAJELF Bénin, Réseau ouest-africain des jeunes femmes leaders",
+        "title": "Logo du ROAJELF Bénin, Réseau ouest-africain des jeunes femmes leaders",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/part-2",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "part-2",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 6682,
+        "checksum": "06feabe5a7d344ead3d6c5dad7f4099f4fe140938a32ba1e14307357018bc0fb",
+        "alt": "Logo de Plan International, partenaire du projet de prévention du VIH/SIDA",
+        "title": "Logo de Plan International, partenaire du projet de prévention du VIH/SIDA",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/part-3",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "part-3",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 2738,
+        "checksum": "705b03ec9596a9be531bda32b9dd12bdcc26ac6d593c862a4a3d761ba97306ac",
+        "alt": "Logo du Pouvoir des Fiertés",
+        "title": "Logo du Pouvoir des Fiertés",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/part-4",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "part-4",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 3190,
+        "checksum": "2be19f7715e03c35b21df3a8e30d73d136f183e83bb87c899a2f338cb3164f73",
+        "alt": "Logo de l’Association des blogueurs du Bénin (ABBénin)",
+        "title": "Logo de l’Association des blogueurs du Bénin (ABBénin)",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/part-5",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "part-5",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 2350,
+        "checksum": "7b03e4684be162a6a17d814c90e266de81124d0b92bd81c30ecae17a7fbc63ec",
+        "alt": "Logos du programme Right Here Right Now et de Rutgers",
+        "title": "Logos du programme Right Here Right Now et de Rutgers",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/part-6",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "part-6",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 2842,
+        "checksum": "32c7bb21b86e667373893c2d01abdfc213a880d3be62e06de1f5a8ac95f14d6d",
+        "alt": "Logo du programme Right Here Right Now",
+        "title": "Logo du programme Right Here Right Now",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/part-7",
+        "collection": "partner",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "part-7",
+        "extension": "webp",
+        "widths": [
+            256
+        ],
+        "width": 256,
+        "height": 256,
+        "mime": "image/webp",
+        "size": 12862,
+        "checksum": "67432d401d0efe51488352e603dd15997b7791b97dc110c9c621de9a35bfa4b1",
+        "alt": "Logo de l’Association béninoise pour la promotion de la famille (ABPF)",
+        "title": "Logo de l’Association béninoise pour la promotion de la famille (ABPF)",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/prog-communaute",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "prog-communaute",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 418,
+        "mime": "image/webp",
+        "size": 15572,
+        "checksum": "f5dfc0f966f10989de0e0bfbbc37ae05be4f90bdda08244735272491d26e55c2",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/prog-formation",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "prog-formation",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 417,
+        "mime": "image/webp",
+        "size": 12960,
+        "checksum": "5f23688b7d4cb7e40eaa18f40c3d6ae065cf2dcc036f672dcd53b54ccf4827e4",
+        "alt": "Une personne souriante tenant un petit drapeau arc-en-ciel et une pancarte lors d’une mobilisation",
+        "title": "Une personne souriante tenant un petit drapeau arc-en-ciel et une pancarte lors d’une mobilisation",
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/prog-plaidoyer",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "prog-plaidoyer",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 417,
+        "mime": "image/webp",
+        "size": 12782,
+        "checksum": "777bfd83f0b996c4ead39650452551cab77a697dfc180a6ac9eeef810ccd6579",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/prog-prevention",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "prog-prevention",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 417,
+        "mime": "image/webp",
+        "size": 13816,
+        "checksum": "fa107caad19809ed56528abcd4d84169daadc4ecf1863c61e331cdef507b6061",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/prog-soins",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "prog-soins",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 470,
+        "mime": "image/webp",
+        "size": 14444,
+        "checksum": "dd585afb65e612efd802370aa600f2bd31a703d757e26bdf0de2d081cbe6ef62",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    },
+    {
+        "source_key": "site/prog-vbg",
+        "collection": "misc",
+        "disk": "public",
+        "directory": "media/site/img",
+        "base_name": "prog-vbg",
+        "extension": "webp",
+        "widths": [
+            626
+        ],
+        "width": 626,
+        "height": 417,
+        "mime": "image/webp",
+        "size": 7592,
+        "checksum": "2868c0acf20140771d30046284035113075a11c4547926272bb665831ec36a4e",
+        "alt": null,
+        "title": null,
+        "license_status": "to_check"
+    }
+]

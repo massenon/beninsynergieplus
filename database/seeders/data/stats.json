@@ -1,0 +1,90 @@
+[
+    {
+        "source_key": "stat.home.members",
+        "key": "members",
+        "scope": "home",
+        "label": "Membres Engagés",
+        "value": 18952,
+        "suffix": "+",
+        "displayed": "18,952+",
+        "position": 1,
+        "is_visible": true
+    },
+    {
+        "source_key": "stat.home.associations",
+        "key": "associations",
+        "scope": "home",
+        "label": "Associations Affiliées",
+        "value": 50,
+        "suffix": "+",
+        "displayed": "50+",
+        "position": 2,
+        "is_visible": true
+    },
+    {
+        "source_key": "stat.home.years",
+        "key": "years",
+        "scope": "home",
+        "label": "Années d'Actions",
+        "value": 14,
+        "suffix": "+",
+        "displayed": "14+",
+        "position": 3,
+        "is_visible": true
+    },
+    {
+        "source_key": "stat.home.partners",
+        "key": "partners",
+        "scope": "home",
+        "label": "Partenaires Stratégiques",
+        "value": 20,
+        "suffix": "+",
+        "displayed": "20+",
+        "position": 4,
+        "is_visible": true
+    },
+    {
+        "source_key": "stat.about.members",
+        "key": "members",
+        "scope": "about",
+        "label": "Membres engagés",
+        "value": 18952,
+        "suffix": null,
+        "displayed": "18 952",
+        "position": 1,
+        "is_visible": true
+    },
+    {
+        "source_key": "stat.about.associations",
+        "key": "associations",
+        "scope": "about",
+        "label": "Associations affiliées",
+        "value": 20,
+        "suffix": null,
+        "displayed": "20",
+        "position": 2,
+        "is_visible": true
+    },
+    {
+        "source_key": "stat.about.partners",
+        "key": "partners",
+        "scope": "about",
+        "label": "Partenaires stratégiques",
+        "value": 20,
+        "suffix": "+",
+        "displayed": "20+",
+        "position": 3,
+        "is_visible": true
+    },
+    {
+        "source_key": "stat.about.founded",
+        "key": "founded",
+        "scope": "about",
+        "label": "Année de création du réseau",
+        "value": 2010,
+        "suffix": null,
+        "displayed": "2010",
+        "position": 4,
+        "is_visible": true
+    }
+]

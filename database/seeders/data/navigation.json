@@ -1,0 +1,167 @@
+[
+    {
+        "source_key": "nav.header.1",
+        "menu": "header",
+        "label": "Qui sommes-nous ?",
+        "url": "/qui-sommes-nous",
+        "anchor": null,
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 1,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.header.2",
+        "menu": "header",
+        "label": "Actions et programmes",
+        "url": "/actions-programmes",
+        "anchor": null,
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 2,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.header.3",
+        "menu": "header",
+        "label": "Événements",
+        "url": "/evenements",
+        "anchor": null,
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 3,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.header.4",
+        "menu": "header",
+        "label": "Devenir membre",
+        "url": "/devenir-membre",
+        "anchor": null,
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 4,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.header.5",
+        "menu": "header",
+        "label": "Forum GANXÔ",
+        "url": "https://forum.ganho.app",
+        "anchor": null,
+        "style": "leaf",
+        "opens_new_tab": true,
+        "position": 5,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.header_actions.1",
+        "menu": "header_actions",
+        "label": "Faire un don",
+        "url": "/faire-un-don",
+        "anchor": null,
+        "style": "sun",
+        "opens_new_tab": false,
+        "position": 1,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.footer_actions.1",
+        "menu": "footer_actions",
+        "label": "Renforcements de Capacités",
+        "url": "/actions-programmes",
+        "anchor": "autonomisation",
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 1,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.footer_actions.2",
+        "menu": "footer_actions",
+        "label": "Lutte Contre IST/VIH SIDA",
+        "url": "/actions-programmes",
+        "anchor": "sante",
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 2,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.footer_actions.3",
+        "menu": "footer_actions",
+        "label": "Lutte contre Stigmatisations et discriminations et VBG",
+        "url": "/actions-programmes",
+        "anchor": "droits",
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 3,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.footer_actions.4",
+        "menu": "footer_actions",
+        "label": "Protection des minorités sexuelles",
+        "url": "/actions-programmes",
+        "anchor": "inclusion",
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 4,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.footer_actions.5",
+        "menu": "footer_actions",
+        "label": "Promotion et Défense des Droits Humains",
+        "url": "/actions-programmes",
+        "anchor": "droits",
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 5,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.footer_actions.6",
+        "menu": "footer_actions",
+        "label": "Plaidoyer et PEC",
+        "url": "/actions-programmes",
+        "anchor": "programme",
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 6,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.footer_legal.1",
+        "menu": "footer_legal",
+        "label": "Mentions légales",
+        "url": "/mentions-legales",
+        "anchor": null,
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 1,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.footer_legal.2",
+        "menu": "footer_legal",
+        "label": "Politique de confidentialité",
+        "url": "/politique-de-confidentialite",
+        "anchor": null,
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 2,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.footer_legal.3",
+        "menu": "footer_legal",
+        "label": "Politique de cookies",
+        "url": "/politique-de-cookies",
+        "anchor": null,
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 3,
+        "is_visible": true
+    }
+]

@@ -1,0 +1,231 @@
+[
+    {
+        "key": "site.name",
+        "value": "Bénin Synergies PLUS",
+        "group": "site",
+        "label": "Nom du réseau",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "site.short_name",
+        "value": "BESYP",
+        "group": "site",
+        "label": "Nom court",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "site.url",
+        "value": "https://beninsynergieplus.org",
+        "group": "site",
+        "label": "Adresse du site public",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "site.forum_url",
+        "value": "https://forum.ganho.app",
+        "group": "site",
+        "label": "Adresse du forum GANXÔ",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "site.alert_url",
+        "value": "https://ganho.app",
+        "group": "site",
+        "label": "Adresse de l'application d'alerte GANHO",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "team.org_chart_url",
+        "value": "https://beninsynergieplus.org/wp-content/uploads/2026/03/Organnigramme-BESYP.pdf",
+        "group": "team",
+        "label": "Organigramme (PDF encore sur l'ancien domaine)",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": true
+    },
+    {
+        "key": "contact.address",
+        "value": "Abomey-Calavi au Quartier DJADJO, dans la troisième Rue à gauche après le Bar MAESTRO. Le Bar MAESTRO est à 300m du Bar chez Arès",
+        "group": "contact",
+        "label": "Adresse du siège",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "contact.whatsapp",
+        "value": "+229 01 97 89 42 20",
+        "group": "contact",
+        "label": "Numéro WhatsApp (le second numéro est indiqué « WhatsApp » sur le site)",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": true
+    },
+    {
+        "key": "org.registration_text",
+        "value": "Créée en octobre 2010 Bénin Synergies Plus (BESYP) s’est fait enregistré sous le numero N° D’En.2011/0491/DEP-ALT.-LITT/SG/SAG-ASSOC Du 11 Nov 2011 et N° de modification 2019/2561/DEP-LITT/SG/SAG-ASSOC. Du 25 JAN 2019 à la préfecture de Cotonou le 11 Novembre 2011 et a fait sa parution dans le journal officiel le 1er Août 2012.",
+        "group": "org",
+        "label": "Texte de présentation : création et enregistrement",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "footer.tagline",
+        "value": "1er Réseau National des Associations de Personnes LGBTIQ au Bénin. Ensemble pour un monde sans différence, dans le respect absolu de la santé et des droits humains.",
+        "group": "footer",
+        "label": "Phrase de présentation du pied de page",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "footer.copyright",
+        "value": "Tous droits réservés © {year} BESYP BENIN",
+        "group": "footer",
+        "label": "Mention de droits ({year} = année courante)",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "forms.membership_interests",
+        "value": [
+            {
+                "key": "health",
+                "label": "Santé, bien-être et prévention VIH"
+            },
+            {
+                "key": "advocacy",
+                "label": "Plaidoyer et droits humains"
+            },
+            {
+                "key": "protection",
+                "label": "Protection et lutte contre les VBG"
+            },
+            {
+                "key": "leadership",
+                "label": "Leadership, formation et autonomisation"
+            }
+        ],
+        "group": "forms",
+        "label": "Centres d'intérêt proposés (4 valeurs)",
+        "type": "json",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "forms.donation_methods",
+        "value": [
+            {
+                "key": "mobile_money",
+                "label": "Mobile Money"
+            },
+            {
+                "key": "bank_transfer",
+                "label": "Virement bancaire"
+            },
+            {
+                "key": "paypal",
+                "label": "PayPal"
+            },
+            {
+                "key": "cash",
+                "label": "Espèces (cash)"
+            }
+        ],
+        "group": "forms",
+        "label": "Modes de paiement proposés",
+        "type": "json",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "forms.donation_static_amounts_usd",
+        "value": [
+            20,
+            30,
+            50,
+            70,
+            100
+        ],
+        "group": "forms",
+        "label": "Montants du site statique (en USD, pour mémoire uniquement)",
+        "type": "json",
+        "is_public": false,
+        "is_open_question": true
+    },
+    {
+        "key": "forms.donation_suggested_amounts",
+        "value": null,
+        "group": "forms",
+        "label": "Montants suggérés en XOF (à définir par BESYP : le site statique propose des USD)",
+        "type": "json",
+        "is_public": true,
+        "is_open_question": true
+    },
+    {
+        "key": "forms.donation_currency",
+        "value": "XOF",
+        "group": "forms",
+        "label": "Devise des dons (D-06)",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "cookie.banner.key",
+        "value": "besyp-cookies",
+        "group": "cookie",
+        "label": "Clé de stockage du bandeau de cookies",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "cookie.banner.title",
+        "value": "Vos cookies, votre choix",
+        "group": "cookie",
+        "label": "Titre du bandeau de cookies",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "cookie.banner.accept_label",
+        "value": "Tout accepter",
+        "group": "cookie",
+        "label": "Bouton « tout accepter »",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "cookie.banner.refuse_label",
+        "value": "Refuser les optionnels",
+        "group": "cookie",
+        "label": "Bouton « refuser »",
+        "type": "string",
+        "is_public": true,
+        "is_open_question": false
+    },
+    {
+        "key": "cookie.banner.duration_days",
+        "value": 365,
+        "group": "cookie",
+        "label": "Durée de mémorisation du choix (jours)",
+        "type": "integer",
+        "is_public": true,
+        "is_open_question": false
+    }
+]

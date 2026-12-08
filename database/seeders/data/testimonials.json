@@ -1,0 +1,23 @@
+[
+    {
+        "source_key": "testimonial.1",
+        "quote": "“Je pensais tout savoir sur la santé sexuelle, mais l'atelier sur le VIH et l'égalité des genres a changé ma vision. Aujourd'hui, en tant que pair-éducateur, je peux enfin aider mes amis à se dépister sans peur. BESYP m'a donné les outils pour protéger les miens.”",
+        "author_label": "Anonyme",
+        "position": 1,
+        "is_visible": true
+    },
+    {
+        "source_key": "testimonial.2",
+        "quote": "“Quand ma famille m'a rejeté à cause de mon orientation, j'ai perdu tout espoir. Le centre BESYP a été ma seule porte de sortie. Ils ne m'ont pas juste soigné, ils m'ont redonné ma dignité. Ici, on ne nous regarde pas comme des parias, on nous regarde comme des humains.”",
+        "author_label": "Anonyme",
+        "position": 2,
+        "is_visible": true
+    },
+    {
+        "source_key": "testimonial.3",
+        "quote": "“Pendant des mois, j'ai subi le harcèlement en silence. Le jour où j'ai osé utiliser l'application GANHO, j'ai cru que rien ne changerait. Mais quelques heures plus tard, j'étais en ligne avec un psychologue de BESYP. Aujourd'hui, je me sens écouté, soutenu et surtout... je ne suis plus seul.”",
+        "author_label": "Anonyme",
+        "position": 3,
+        "is_visible": true
+    }
+]

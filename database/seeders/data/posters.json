@@ -1,0 +1,128 @@
+[
+    {
+        "source_key": "poster.01",
+        "media": "img/affiche-01",
+        "title": "Les Classes de l’activisme, 16 et 17 juin à Abomey-Calavi",
+        "label": "Formation",
+        "year": null,
+        "position": 1,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.02",
+        "media": "img/affiche-02",
+        "title": "Rôle des activistes du Nord dans la lutte contre l’homophobie",
+        "label": "Webinaire",
+        "year": null,
+        "position": 2,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.03",
+        "media": "img/affiche-03",
+        "title": "Mois des Fiertés : « Liberté »",
+        "label": "Fiertés",
+        "year": null,
+        "position": 3,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.04",
+        "media": "img/affiche-04",
+        "title": "17 mai : toujours ensemble, unis dans la diversité",
+        "label": "17 mai",
+        "year": null,
+        "position": 4,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.05",
+        "media": "img/affiche-05",
+        "title": "Limitez votre consommation d’alcool",
+        "label": "Santé",
+        "year": null,
+        "position": 5,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.06",
+        "media": "img/affiche-06",
+        "title": "Fructueux mois de février",
+        "label": "Santé",
+        "year": null,
+        "position": 6,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.07",
+        "media": "img/affiche-07",
+        "title": "Initiative Portrait SDSR",
+        "label": "SDSR",
+        "year": null,
+        "position": 7,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.08",
+        "media": "img/affiche-08",
+        "title": "3 choses à éviter pour garder un bon équilibre intime",
+        "label": "Santé",
+        "year": null,
+        "position": 8,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.09",
+        "media": "img/affiche-09",
+        "title": "1er avril : droits sexuels des jeunes",
+        "label": "Jeunesse",
+        "year": null,
+        "position": 9,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.10",
+        "media": "img/affiche-10",
+        "title": "Égalité",
+        "label": "Campagne",
+        "year": null,
+        "position": 10,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.11",
+        "media": "img/affiche-11",
+        "title": "DSSR des jeunes : ton avis compte",
+        "label": "Jeunesse",
+        "year": null,
+        "position": 11,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.12",
+        "media": "img/affiche-12",
+        "title": "Campagne cross média RHRN2",
+        "label": "RHRN2",
+        "year": null,
+        "position": 12,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.13",
+        "media": "img/affiche-13",
+        "title": "Journée internationale de la visibilité trans",
+        "label": "Visibilité trans",
+        "year": null,
+        "position": 13,
+        "is_visible": true
+    },
+    {
+        "source_key": "poster.14",
+        "media": "img/affiche-14",
+        "title": "31 mars : visibilité trans",
+        "label": "Visibilité trans",
+        "year": null,
+        "position": 14,
+        "is_visible": true
+    }
+]

@@ -1,0 +1,58 @@
+{
+    "groups": [
+        {
+            "key": "home",
+            "label": "Accueil : vos questions sur BESYP"
+        }
+    ],
+    "items": [
+        {
+            "source_key": "faq.home.1",
+            "group": "home",
+            "question": "Qu’est-ce que BESYP ?",
+            "answer": "<p>Bénin Synergies PLUS (BESYP) est le 1er réseau national des associations de personnes LGBTIQ au Bénin. Créé en octobre 2010, il réunit 20 associations et 18 952 membres sur tout le territoire béninois.</p>",
+            "position": 1,
+            "is_visible": true
+        },
+        {
+            "source_key": "faq.home.2",
+            "group": "home",
+            "question": "Où se trouve le siège de BESYP ?",
+            "answer": "<p>Le siège social est à Abomey-Calavi, au quartier Djadjo, dans la troisième rue à gauche après le bar Maestro (à 300 m du bar « Chez Arès »).</p>",
+            "position": 2,
+            "is_visible": true
+        },
+        {
+            "source_key": "faq.home.3",
+            "group": "home",
+            "question": "Comment signaler un cas de violence ou de discrimination ?",
+            "answer": "<p>Vous pouvez signaler un cas anonymement avec l’application GANXÔ, consulter la FAQ et les guides pratiques, et trouver une assistance psychologique et juridique. Notre ligne d’écoute anonyme et sécurisée permet aussi d’obtenir une réponse personnalisée.</p>",
+            "position": 3,
+            "is_visible": true
+        },
+        {
+            "source_key": "faq.home.4",
+            "group": "home",
+            "question": "Comment devenir membre ?",
+            "answer": "<p>Remplissez le formulaire de la page « Devenir membre ». Votre adhésion renforce notre capacité d’action et vous permet de participer à nos assemblées et à nos décisions.</p>",
+            "position": 4,
+            "is_visible": true
+        },
+        {
+            "source_key": "faq.home.5",
+            "group": "home",
+            "question": "Comment faire un don ?",
+            "answer": "<p>Vous pouvez donner par Mobile Money, virement bancaire, PayPal ou en espèces. Un reçu fiscal vous est délivré pour votre don, et vos coordonnées ne sont jamais partagées.</p>",
+            "position": 5,
+            "is_visible": true
+        },
+        {
+            "source_key": "faq.home.6",
+            "group": "home",
+            "question": "À quoi servent les dons ?",
+            "answer": "<p>Les dons permettent d’offrir une assistance psychologique, juridique et médicale immédiate aux victimes de violences basées sur le genre et de rejet familial, et de fournir des kits de dépistage du VIH. Ils financent aussi nos campagnes, nos descentes sur le terrain et notre plaidoyer.</p>",
+            "position": 6,
+            "is_visible": true
+        }
+    ]
+}

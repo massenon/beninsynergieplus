@@ -1,0 +1,12 @@
+[
+    {
+        "source_key": "cookie.besyp-cookies",
+        "name": "besyp-cookies",
+        "purpose": "Mémoriser votre choix dans le bandeau de cookies",
+        "storage_type": "local_storage",
+        "category": "necessary",
+        "duration": "12 mois",
+        "is_active": true,
+        "position": 1
+    }
+]

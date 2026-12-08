@@ -1,0 +1,1294 @@
+{
+    "home": [
+        {
+            "source_key": "home.section.01",
+            "type": "hero_slider",
+            "anchor": null,
+            "variant": null,
+            "position": 1,
+            "is_visible": true,
+            "data": {
+                "heading": "Face à la Violence, Nous Sommes à Vos Côtés.",
+                "text": "Face à la Violence, Nous Sommes à Vos Côtés.Victime de violences, de rejet ou de discrimination ? Notre ligne d’écoute et notre application GANXO sont là pour vous protéger et vous accompagner en toute confidentialité.Signaler un cas Forum GANHO BESYP, Un Espace Sûr pour Être Écouté.Nous œuvrons pour un environnement socio-culturel, politique et juridique favorable à la jouissance totale des Droits pour tous les jeunes d’ici 2028.Découvrir nos actions Soutenir la cause BESYP, une famille pour un monde sans différence !!!1er Réseau National des Associations de Personnes LGBTIQ au Bénin. Ensemble pour un monde sans différence, dans le respect absolu de la santé et des droits humains.Découvrir notre mission Devenir Membre BESYP, une famille pour un monde sans différence !!!1er Réseau National des Associations de Personnes LGBTIQ au Bénin. Ensemble pour un monde sans différence, dans le respect absolu de la santé et des droits humains.Faire un don Découvrir nos actions",
+                "html": "<div class=\"slides\"><div class=\"slide on\" role=\"group\" aria-roledescription=\"diapositive\" aria-label=\"1 sur 4\"><div class=\"bg\"><img src=\"assets/img/slide-1-1080.webp\" srcset=\"assets/img/slide-1-800.webp 800w, assets/img/slide-1-1080.webp 1080w\" sizes=\"100vw\" width=\"1080\" height=\"720\" alt=\"\" decoding=\"async\" fetchpriority=\"high\"></div><div class=\"container\"><div class=\"txt\"><h1>Face à la Violence, Nous Sommes à Vos Côtés.</h1><p>Victime de violences, de rejet ou de discrimination ? Notre ligne d’écoute et notre application GANXO sont là pour vous protéger et vous accompagner en toute confidentialité.</p><div class=\"cta\"><a class=\"btn btn-red\" href=\"https://ganho.app\" rel=\"noopener\">Signaler un cas <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a><a class=\"btn btn-line-w\" href=\"https://forum.ganho.app\" rel=\"noopener\">Forum GANHO <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a></div></div></div></div><div class=\"slide\" role=\"group\" aria-roledescription=\"diapositive\" aria-label=\"2 sur 4\"><div class=\"bg\"><img src=\"assets/img/slide-2-1080.webp\" srcset=\"assets/img/slide-2-800.webp 800w, assets/img/slide-2-1080.webp 1080w\" sizes=\"100vw\" width=\"1080\" height=\"720\" alt=\"\" decoding=\"async\" loading=\"lazy\"></div><div class=\"container\"><div class=\"txt\"><h2>BESYP, Un Espace Sûr pour Être Écouté.</h2><p>Nous œuvrons pour un environnement socio-culturel, politique et juridique favorable à la jouissance totale des Droits pour tous les jeunes d’ici 2028.</p><div class=\"cta\"><a class=\"btn btn-leaf\" href=\"actions-programmes.html\">Découvrir nos actions <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a><a class=\"btn btn-line-w\" href=\"faire-un-don.html\">Soutenir la cause <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a></div></div></div></div><div class=\"slide\" role=\"group\" aria-roledescription=\"diapositive\" aria-label=\"3 sur 4\"><div class=\"bg\"><img src=\"assets/img/slide-3-1080.webp\" srcset=\"assets/img/slide-3-800.webp 800w, assets/img/slide-3-1080.webp 1080w\" sizes=\"100vw\" width=\"1080\" height=\"720\" alt=\"\" decoding=\"async\" loading=\"lazy\"></div><div class=\"container\"><div class=\"txt\"><h2>BESYP, une famille pour un monde sans différence !!!</h2><p>1er Réseau National des Associations de Personnes LGBTIQ au Bénin. Ensemble pour un monde sans différence, dans le respect absolu de la santé et des droits humains.</p><div class=\"cta\"><a class=\"btn btn-leaf\" href=\"qui-sommes-nous.html\">Découvrir notre mission <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a><a class=\"btn btn-line-w\" href=\"devenir-membre.html\">Devenir Membre <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a></div></div></div></div><div class=\"slide\" role=\"group\" aria-roledescription=\"diapositive\" aria-label=\"4 sur 4\"><div class=\"bg\"><img src=\"assets/img/slide-4-1080.webp\" srcset=\"assets/img/slide-4-800.webp 800w, assets/img/slide-4-1080.webp 1080w\" sizes=\"100vw\" width=\"1080\" height=\"720\" alt=\"\" decoding=\"async\" loading=\"lazy\"></div><div class=\"container\"><div class=\"txt\"><h2>BESYP, une famille pour un monde sans différence !!!</h2><p>1er Réseau National des Associations de Personnes LGBTIQ au Bénin. Ensemble pour un monde sans différence, dans le respect absolu de la santé et des droits humains.</p><div class=\"cta\"><a class=\"btn btn-leaf\" href=\"faire-un-don.html\">Faire un don <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a><a class=\"btn btn-line-w\" href=\"actions-programmes.html\">Découvrir nos actions <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a></div></div></div></div></div> <div class=\"slider-ui\"><button class=\"sl-btn\" type=\"button\" data-prev aria-label=\"Diapositive précédente\"><svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m15 6-6 6 6 6\"></path></svg></button><button class=\"dot\" type=\"button\" aria-label=\"Diapositive 1\" aria-current=\"true\"></button><button class=\"dot\" type=\"button\" aria-label=\"Diapositive 2\" aria-current=\"false\"></button><button class=\"dot\" type=\"button\" aria-label=\"Diapositive 3\" aria-current=\"false\"></button><button class=\"dot\" type=\"button\" aria-label=\"Diapositive 4\" aria-current=\"false\"></button><button class=\"sl-btn\" type=\"button\" data-next aria-label=\"Diapositive suivante\"><svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></button></div> <span class=\"rainbow-end\" aria-hidden=\"true\"></span><span class=\"wave-end\" aria-hidden=\"true\"></span>",
+                "images": [
+                    {
+                        "media": "img/slide-1",
+                        "alt": ""
+                    },
+                    {
+                        "media": "img/slide-2",
+                        "alt": ""
+                    },
+                    {
+                        "media": "img/slide-3",
+                        "alt": ""
+                    },
+                    {
+                        "media": "img/slide-4",
+                        "alt": ""
+                    }
+                ],
+                "links": [
+                    {
+                        "label": "Signaler un cas",
+                        "href": "https://ganho.app"
+                    },
+                    {
+                        "label": "Forum GANHO",
+                        "href": "https://forum.ganho.app"
+                    },
+                    {
+                        "label": "Découvrir nos actions",
+                        "href": "actions-programmes.html"
+                    },
+                    {
+                        "label": "Soutenir la cause",
+                        "href": "faire-un-don.html"
+                    },
+                    {
+                        "label": "Découvrir notre mission",
+                        "href": "qui-sommes-nous.html"
+                    },
+                    {
+                        "label": "Devenir Membre",
+                        "href": "devenir-membre.html"
+                    },
+                    {
+                        "label": "Faire un don",
+                        "href": "faire-un-don.html"
+                    },
+                    {
+                        "label": "Découvrir nos actions",
+                        "href": "actions-programmes.html"
+                    }
+                ],
+                "slides": [
+                    {
+                        "position": 1,
+                        "media": "img/slide-1",
+                        "heading": "Face à la Violence, Nous Sommes à Vos Côtés.",
+                        "text": "Victime de violences, de rejet ou de discrimination ? Notre ligne d’écoute et notre application GANXO sont là pour vous protéger et vous accompagner en toute confidentialité.",
+                        "buttons": [
+                            {
+                                "label": "Signaler un cas",
+                                "url": "https://ganho.app",
+                                "style": "red"
+                            },
+                            {
+                                "label": "Forum GANHO",
+                                "url": "https://forum.ganho.app",
+                                "style": "line-w"
+                            }
+                        ]
+                    },
+                    {
+                        "position": 2,
+                        "media": "img/slide-2",
+                        "heading": "BESYP, Un Espace Sûr pour Être Écouté.",
+                        "text": "Nous œuvrons pour un environnement socio-culturel, politique et juridique favorable à la jouissance totale des Droits pour tous les jeunes d’ici 2028.",
+                        "buttons": [
+                            {
+                                "label": "Découvrir nos actions",
+                                "url": "/actions-programmes",
+                                "style": "leaf"
+                            },
+                            {
+                                "label": "Soutenir la cause",
+                                "url": "/faire-un-don",
+                                "style": "line-w"
+                            }
+                        ]
+                    },
+                    {
+                        "position": 3,
+                        "media": "img/slide-3",
+                        "heading": "BESYP, une famille pour un monde sans différence !!!",
+                        "text": "1er Réseau National des Associations de Personnes LGBTIQ au Bénin. Ensemble pour un monde sans différence, dans le respect absolu de la santé et des droits humains.",
+                        "buttons": [
+                            {
+                                "label": "Découvrir notre mission",
+                                "url": "/qui-sommes-nous",
+                                "style": "leaf"
+                            },
+                            {
+                                "label": "Devenir Membre",
+                                "url": "/devenir-membre",
+                                "style": "line-w"
+                            }
+                        ]
+                    },
+                    {
+                        "position": 4,
+                        "media": "img/slide-4",
+                        "heading": "BESYP, une famille pour un monde sans différence !!!",
+                        "text": "1er Réseau National des Associations de Personnes LGBTIQ au Bénin. Ensemble pour un monde sans différence, dans le respect absolu de la santé et des droits humains.",
+                        "buttons": [
+                            {
+                                "label": "Faire un don",
+                                "url": "/faire-un-don",
+                                "style": "leaf"
+                            },
+                            {
+                                "label": "Découvrir nos actions",
+                                "url": "/actions-programmes",
+                                "style": "line-w"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "home.section.02",
+            "type": "about",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 2,
+            "is_visible": true,
+            "data": {
+                "heading": "A propos",
+                "text": "A propos1er Réseau National des Associations de Personnes LGBTIQ au Bénin pour la santé et les droits Créée en octobre 2010 Bénin Synergies Plus (BESYP) s’est fait enregistré sous le numero N° D’En.2011/0491/DEP-ALT.-LITT/SG/SAG-ASSOC Du 11 Nov 2011 et N° de modification 2019/2561/DEP-LITT/SG/SAG-ASSOC. Du 25 JAN 2019 à la préfecture de Cotonou le 11 Novembre 2011 et a fait sa parution dans le journal officiel le 1er Août 2012. BESYP est le réseau national des Associations de personnes LGBTIQ avec 20 associations et un effectif de 18952 membres répandus sur tout le territoire Béninois. En savoir plus sur BESYP",
+                "html": "<div class=\"container split\"> <div class=\"copy reveal\"><h2 id=\"t-apropos\">A propos</h2><span class=\"brush left\" aria-hidden=\"true\"></span><h3 class=\"serif\">1er Réseau National des Associations de Personnes LGBTIQ au Bénin pour la santé et les droits</h3> <p style=\"margin-top:18px\">Créée en octobre 2010 <strong>Bénin Synergies Plus (BESYP)</strong> s’est fait enregistré sous le numero N° D’En.2011/0491/DEP-ALT.-LITT/SG/SAG-ASSOC Du 11 Nov 2011 et N° de modification 2019/2561/DEP-LITT/SG/SAG-ASSOC. Du 25 JAN 2019 à la préfecture de Cotonou le 11 Novembre 2011 et a fait sa parution dans le journal officiel le 1er Août 2012.</p> <p>BESYP est le <strong>réseau national des Associations de personnes LGBTIQ</strong> avec 20 associations et un effectif de 18952 membres répandus sur tout le territoire Béninois.</p> <p style=\"margin-top:24px\"><a class=\"btn btn-line\" href=\"qui-sommes-nous.html\">En savoir plus sur BESYP <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a></p></div> <div class=\"arch reveal\"><img src=\"assets/img/apropos-640.webp\" srcset=\"assets/img/apropos-640.webp 640w, assets/img/apropos-1200.webp 1200w\" sizes=\"(min-width:900px) 560px, 100vw\" width=\"640\" height=\"512\" alt=\"Militantes et militants de BESYP posent avec les drapeaux trans et arc-en-ciel\" decoding=\"async\" loading=\"lazy\"></div></div>",
+                "images": [
+                    {
+                        "media": "img/apropos",
+                        "alt": "Militantes et militants de BESYP posent avec les drapeaux trans et arc-en-ciel"
+                    }
+                ],
+                "links": [
+                    {
+                        "label": "En savoir plus sur BESYP",
+                        "href": "qui-sommes-nous.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "home.section.03",
+            "type": "domains",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 3,
+            "is_visible": true,
+            "data": {
+                "heading": "Nos Domaines d’interventions",
+                "text": "Nos Domaines d’interventionsDroits & PlaidoyerPlaidoyer à grande échelle pour l’amélioration des conditions de vie et l’insertion professionnelle des personnes LGBTIQ.En savoir plus Lutte contre les VBGDocumentation, assistance psychologique et juridique pour les victimes de Violences Basées sur le Genre (VBG) et de stigmatisation.En savoir plus Santé & VIH/SIDADépistage, information, et accès aux soins médicaux, à la prise en charge des personnes LGBTIQ victime de VIH/SIDA et autres ISTEn savoir plus",
+                "html": "<div class=\"container\"><div class=\"title reveal\"><h2 id=\"t-dom\">Nos Domaines d’interventions</h2><span class=\"brush \" aria-hidden=\"true\"></span></div><div class=\"cols3\" style=\"margin-top:50px\"><div class=\"domain reveal\"><img src=\"assets/img/domaine-droits-360.webp\" srcset=\"assets/img/domaine-droits-360.webp 360w\" sizes=\"150px\" width=\"360\" height=\"360\" alt=\"Illustration : personnes de la communauté avec un drapeau arc-en-ciel\" decoding=\"async\" loading=\"lazy\"><h3>Droits &amp; Plaidoyer</h3><p>Plaidoyer à grande échelle pour l’amélioration des conditions de vie et l’insertion professionnelle des personnes LGBTIQ.</p><a class=\"btn btn-line btn-sm\" href=\"actions-programmes.html#droits\">En savoir plus <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a></div><div class=\"domain reveal\"><img src=\"assets/img/domaine-vbg-360.webp\" srcset=\"assets/img/domaine-vbg-360.webp 360w\" sizes=\"150px\" width=\"360\" height=\"360\" alt=\"Illustration : mains protectrices autour d’un cœur arc-en-ciel\" decoding=\"async\" loading=\"lazy\"><h3>Lutte contre les VBG</h3><p>Documentation, assistance psychologique et juridique pour les victimes de Violences Basées sur le Genre (VBG) et de stigmatisation.</p><a class=\"btn btn-line btn-sm\" href=\"actions-programmes.html#droits\">En savoir plus <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a></div><div class=\"domain reveal\"><img src=\"assets/img/domaine-sante-360.webp\" srcset=\"assets/img/domaine-sante-360.webp 360w\" sizes=\"150px\" width=\"360\" height=\"360\" alt=\"Illustration : ruban rouge de la lutte contre le VIH avec un arc-en-ciel\" decoding=\"async\" loading=\"lazy\"><h3>Santé &amp; VIH/SIDA</h3><p>Dépistage, information, et accès aux soins médicaux, à la prise en charge des personnes LGBTIQ victime de VIH/SIDA et autres IST</p><a class=\"btn btn-line btn-sm\" href=\"actions-programmes.html#sante\">En savoir plus <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a></div></div></div>",
+                "images": [
+                    {
+                        "media": "img/domaine-droits",
+                        "alt": "Illustration : personnes de la communauté avec un drapeau arc-en-ciel"
+                    },
+                    {
+                        "media": "img/domaine-vbg",
+                        "alt": "Illustration : mains protectrices autour d’un cœur arc-en-ciel"
+                    },
+                    {
+                        "media": "img/domaine-sante",
+                        "alt": "Illustration : ruban rouge de la lutte contre le VIH avec un arc-en-ciel"
+                    }
+                ],
+                "links": [
+                    {
+                        "label": "En savoir plus",
+                        "href": "actions-programmes.html#droits"
+                    },
+                    {
+                        "label": "En savoir plus",
+                        "href": "actions-programmes.html#droits"
+                    },
+                    {
+                        "label": "En savoir plus",
+                        "href": "actions-programmes.html#sante"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "home.section.04",
+            "type": "alert_band",
+            "anchor": null,
+            "variant": "band-night",
+            "position": 4,
+            "is_visible": true,
+            "data": {
+                "heading": "Victime de violence, de rejet familial ou de discrimination ?",
+                "text": "Victime de violence, de rejet familial ou de discrimination ? Souhaitez déposer un témoignage anonyme que vous soyez victime ou témoin direct d’un acte lesbophobe, gayphobe, biphobe, transphobe ou intersexophobe, de cyberharcèlement ou d’harcèlement au quotidiens si vous souhaitez avoir une réponse personnalisée à votre témoignage, nous vous invitons à privilégier l’utilisation de notre ligne d’écoute anonyme. Mon témoignageSignaler un casS'informer avec GANHO",
+                "html": "<div class=\"container\"><div class=\"title reveal\"><h2>Victime de violence, de rejet familial ou de discrimination ?</h2><span class=\"brush \" aria-hidden=\"true\"></span> <p class=\"lead\">Souhaitez déposer un témoignage anonyme que vous soyez victime ou témoin direct d’un acte lesbophobe, gayphobe, biphobe, transphobe ou intersexophobe, de cyberharcèlement ou d’harcèlement au quotidiens si vous souhaitez avoir une réponse personnalisée à votre témoignage, nous vous invitons à privilégier l’utilisation de notre ligne d’écoute anonyme.</p></div> <div class=\"cta-row\"><a class=\"btn btn-leaf\" href=\"mailto:contact@beninsynergieplus.org\">Mon témoignage</a><a class=\"btn btn-flame\" href=\"https://ganho.app\" rel=\"noopener\">Signaler un cas</a><a class=\"btn btn-line-w\" href=\"https://forum.ganho.app\" rel=\"noopener\">S'informer avec GANHO</a></div></div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Mon témoignage",
+                        "href": "mailto:contact@beninsynergieplus.org"
+                    },
+                    {
+                        "label": "Signaler un cas",
+                        "href": "https://ganho.app"
+                    },
+                    {
+                        "label": "S'informer avec GANHO",
+                        "href": "https://forum.ganho.app"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "home.section.05",
+            "type": "counters",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 5,
+            "is_visible": true,
+            "data": {
+                "heading": "BESYP en Chiffres",
+                "text": "BESYP en Chiffres Nous croyons en un Bénin où chaque individu, dans toute sa diversité, a le droit de s’épanouir librement, en bonne santé et sans discrimination. Nos actions se concentrent sur l’éducation sanitaire, la défense des droits humains, la lutte contre les VBG et le plaidoyer. Chaque action menée sur le terrain est un pas de plus vers une société plus juste et inclusive, rendue possible grâce à l’engagement de notre grande famille. 18,952+Membres Engagés50+Associations Affiliées14+Années d'Actions20+Partenaires Stratégiques",
+                "html": "<div class=\"container\"><div class=\"title reveal\"><h2 id=\"t-chiffres\">BESYP en Chiffres</h2><span class=\"brush \" aria-hidden=\"true\"></span> <p class=\"lead\">Nous croyons en un Bénin où chaque individu, dans toute sa diversité, a le droit de s’épanouir librement, en bonne santé et sans discrimination. Nos actions se concentrent sur l’éducation sanitaire, la défense des droits humains, la lutte contre les VBG et le plaidoyer. Chaque action menée sur le terrain est un pas de plus vers une société plus juste et inclusive, rendue possible grâce à l’engagement de notre grande famille.</p></div> <div class=\"counters reveal\"><div><strong>18,952+</strong><span>Membres Engagés</span></div><div><strong>50+</strong><span>Associations Affiliées</span></div><div><strong>14+</strong><span>Années d'Actions</span></div><div><strong>20+</strong><span>Partenaires Stratégiques</span></div></div></div>",
+                "images": [],
+                "links": []
+            }
+        },
+        {
+            "source_key": "home.section.06",
+            "type": "mission_grid",
+            "anchor": null,
+            "variant": "band-teal",
+            "position": 6,
+            "is_visible": true,
+            "data": {
+                "heading": "Une Mission : Un Monde sans Différence",
+                "text": "Une Mission : Un Monde sans DifférenceNous développons des actions concrètes et un accompagnement de proximité pour garantir la santé, les droits et l’épanouissement des minorités sexuelles et populations vulnérables au Bénin.Prévention IST/VIH & Santé SexuelleSensibilisation sur le VIH et les IST (Pair-éducation)Dépistage volontaire et démédicaliséRéférencement vers les Centres de Dépistage (CDV)Distribution de matériel de préventionLutte contre les VBG & SécuritéSignalement via l’application GANXO / EYADocumentation et suivi des cas de violences (VBG)Assistance juridique et défense des victimesPrise en charge psychologique d’urgenceLigne d’écoute anonyme et sécuriséePlaidoyer & Droits HumainsProgramme « Right Here Right Now 2 »Plaidoyer politique pour l’inclusion des minoritésCampagnes de déconstruction des stéréotypesInsertion professionnelle des personnes LGBTIQAccompagnement CommunautaireAnimation de groupes de parole et de soutienEntretiens individuels et causeries éducativesDéveloppement des compétences de vie couranteÉvénements de mobilisation et de cohésion (Nuit des Stars, etc.)Prise en Charge MédicaleRéférencement pour la Prise en Charge (PEC) médicaleSuivi médical des Personnes Vivant avec le VIH (PVVIH)Accompagnement dans les parcours de soinsPartenariats avec des centres de santéAutonomisation & FormationFormation continue des acteurs communautairesAteliers sur les Droits en Santé Sexuelle (DSSR)Renforcement des 20 associations membres du réseauDéveloppement du leadership des jeunes activistes",
+                "html": "<div class=\"container\"><div class=\"title reveal\"><h2>Une Mission : Un Monde sans Différence</h2><span class=\"brush \" aria-hidden=\"true\"></span><p class=\"lead\" style=\"font-weight:700\">Nous développons des actions concrètes et un accompagnement de proximité pour garantir la santé, les droits et l’épanouissement des minorités sexuelles et populations vulnérables au Bénin.</p></div><div class=\"cards3\"><article class=\"card reveal\"><div class=\"im\"><img src=\"assets/img/mission-1-626.webp\" srcset=\"assets/img/mission-1-626.webp 626w\" sizes=\"(min-width:1040px) 33vw, (min-width:760px) 50vw, 100vw\" width=\"626\" height=\"417\" alt=\"Deux mains tiennent un ruban arc-en-ciel en forme de cœur\" decoding=\"async\" loading=\"lazy\"></div><div class=\"bd\"><h3>Prévention IST/VIH &amp; Santé Sexuelle</h3><ul><li>Sensibilisation sur le VIH et les IST (Pair-éducation)</li><li>Dépistage volontaire et démédicalisé</li><li>Référencement vers les Centres de Dépistage (CDV)</li><li>Distribution de matériel de prévention</li></ul></div></article><article class=\"card reveal\"><div class=\"im\"><img src=\"assets/img/mission-2-626.webp\" srcset=\"assets/img/mission-2-626.webp 626w\" sizes=\"(min-width:1040px) 33vw, (min-width:760px) 50vw, 100vw\" width=\"626\" height=\"417\" alt=\"Poing levé dans le symbole féminin aux couleurs arc-en-ciel\" decoding=\"async\" loading=\"lazy\"></div><div class=\"bd\"><h3>Lutte contre les VBG &amp; Sécurité</h3><ul><li>Signalement via l’application GANXO / EYA</li><li>Documentation et suivi des cas de violences (VBG)</li><li>Assistance juridique et défense des victimes</li><li>Prise en charge psychologique d’urgence</li><li>Ligne d’écoute anonyme et sécurisée</li></ul></div></article><article class=\"card reveal\"><div class=\"im\"><img src=\"assets/img/mission-3-626.webp\" srcset=\"assets/img/mission-3-626.webp 626w\" sizes=\"(min-width:1040px) 33vw, (min-width:760px) 50vw, 100vw\" width=\"626\" height=\"417\" alt=\"Un militant parle dans un mégaphone devant un drapeau arc-en-ciel\" decoding=\"async\" loading=\"lazy\"></div><div class=\"bd\"><h3>Plaidoyer &amp; Droits Humains</h3><ul><li>Programme « Right Here Right Now 2 »</li><li>Plaidoyer politique pour l’inclusion des minorités</li><li>Campagnes de déconstruction des stéréotypes</li><li>Insertion professionnelle des personnes LGBTIQ</li></ul></div></article><article class=\"card reveal\"><div class=\"im\"><img src=\"assets/img/mission-4-626.webp\" srcset=\"assets/img/mission-4-626.webp 626w\" sizes=\"(min-width:1040px) 33vw, (min-width:760px) 50vw, 100vw\" width=\"626\" height=\"418\" alt=\"Deux personnes s’enlacent devant un drapeau arc-en-ciel\" decoding=\"async\" loading=\"lazy\"></div><div class=\"bd\"><h3>Accompagnement Communautaire</h3><ul><li>Animation de groupes de parole et de soutien</li><li>Entretiens individuels et causeries éducatives</li><li>Développement des compétences de vie courante</li><li>Événements de mobilisation et de cohésion (Nuit des Stars, etc.)</li></ul></div></article><article class=\"card reveal\"><div class=\"im\"><img src=\"assets/img/mission-5-626.webp\" srcset=\"assets/img/mission-5-626.webp 626w\" sizes=\"(min-width:1040px) 33vw, (min-width:760px) 50vw, 100vw\" width=\"626\" height=\"470\" alt=\"Stéthoscope et badge arc-en-ciel sur une blouse blanche\" decoding=\"async\" loading=\"lazy\"></div><div class=\"bd\"><h3>Prise en Charge Médicale</h3><ul><li>Référencement pour la Prise en Charge (PEC) médicale</li><li>Suivi médical des Personnes Vivant avec le VIH (PVVIH)</li><li>Accompagnement dans les parcours de soins</li><li>Partenariats avec des centres de santé</li></ul></div></article><article class=\"card reveal\"><div class=\"im\"><img src=\"assets/img/mission-6-626.webp\" srcset=\"assets/img/mission-6-626.webp 626w\" sizes=\"(min-width:1040px) 33vw, (min-width:760px) 50vw, 100vw\" width=\"626\" height=\"417\" alt=\"Un jeune souriant tient un petit drapeau arc-en-ciel\" decoding=\"async\" loading=\"lazy\"></div><div class=\"bd\"><h3>Autonomisation &amp; Formation</h3><ul><li>Formation continue des acteurs communautaires</li><li>Ateliers sur les Droits en Santé Sexuelle (DSSR)</li><li>Renforcement des 20 associations membres du réseau</li><li>Développement du leadership des jeunes activistes</li></ul></div></article></div></div>",
+                "images": [
+                    {
+                        "media": "img/mission-1",
+                        "alt": "Deux mains tiennent un ruban arc-en-ciel en forme de cœur"
+                    },
+                    {
+                        "media": "img/mission-2",
+                        "alt": "Poing levé dans le symbole féminin aux couleurs arc-en-ciel"
+                    },
+                    {
+                        "media": "img/mission-3",
+                        "alt": "Un militant parle dans un mégaphone devant un drapeau arc-en-ciel"
+                    },
+                    {
+                        "media": "img/mission-4",
+                        "alt": "Deux personnes s’enlacent devant un drapeau arc-en-ciel"
+                    },
+                    {
+                        "media": "img/mission-5",
+                        "alt": "Stéthoscope et badge arc-en-ciel sur une blouse blanche"
+                    },
+                    {
+                        "media": "img/mission-6",
+                        "alt": "Un jeune souriant tient un petit drapeau arc-en-ciel"
+                    }
+                ],
+                "links": []
+            }
+        },
+        {
+            "source_key": "home.section.07",
+            "type": "ganho_alert",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 7,
+            "is_visible": true,
+            "data": {
+                "heading": "GANHO Alerte VBG",
+                "text": "GANHO Alerte VBGTrouver une communauté de soutien et d'assistance Victime ou témoin de Violences Basées sur le Genre ou de rejet ? Libérez la parole en toute sécurité. Notre plateforme vous permet : Signaler un cas anonymement et trouver une écoute bienveillante.Bénéficier d’une assistance psychologique et juridique immédiate.Trouver des contacts fiables (associations, psychologues, avocats médécins).Consulter notre FAQ et nos guides pratiques pour réagir face aux violences ou à la dépression. Signaler un cas en ligne",
+                "html": "<div class=\"container\"><div class=\"alert-card reveal\"><div><h2 id=\"t-alerte\">GANHO Alerte VBG</h2><h3>Trouver une communauté de soutien et d'assistance</h3><span class=\"brush left\" aria-hidden=\"true\"></span> <p style=\"margin-top:20px\">Victime ou témoin de Violences Basées sur le Genre ou de rejet ? Libérez la parole en toute sécurité. Notre plateforme vous permet :</p> <ul><li><strong>Signaler un cas</strong> anonymement et trouver une écoute bienveillante.</li><li><strong>Bénéficier d’une assistance</strong> psychologique et juridique immédiate.</li><li><strong>Trouver des contacts fiables</strong> (associations, psychologues, avocats médécins).</li><li><strong>Consulter notre FAQ</strong> et nos guides pratiques pour réagir face aux violences ou à la dépression.</li></ul> <a class=\"btn btn-red\" href=\"https://ganho.app\" rel=\"noopener\">Signaler un cas en ligne <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a></div><div class=\"art phone\"><picture><source media=\"(prefers-reduced-motion: reduce)\" srcset=\"assets/img/rhrn-alerte-poster.webp\"><img src=\"assets/img/rhrn-alerte-anim.webp\" width=\"354\" height=\"684\" loading=\"lazy\" decoding=\"async\" alt=\"Animation de l’application mobile GANXÔ : une personne écrit « Je suis en danger », l’assistant répond avec la marche à suivre et propose de créer une alerte ou d’utiliser le bouton SOS\"></source></picture></div></div></div>",
+                "images": [
+                    {
+                        "media": "img/rhrn-alerte-anim",
+                        "alt": "Animation de l’application mobile GANXÔ : une personne écrit « Je suis en danger », l’assistant répond avec la marche à suivre et propose de créer une alerte ou d’utiliser le bouton SOS"
+                    }
+                ],
+                "links": [
+                    {
+                        "label": "Signaler un cas en ligne",
+                        "href": "https://ganho.app"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "home.section.08",
+            "type": "events_cards",
+            "anchor": "evenements",
+            "variant": "band-teal",
+            "position": 8,
+            "is_visible": true,
+            "data": {
+                "heading": "Événements à venir",
+                "text": "Événements à venirPlaidoyer & Droits1er Mars : Journée Mondiale Zéro DiscriminationEn savoir plusÉvénement CulturelFestival des Identités et Cultures MSGEn savoir plusSanté & Prévention1er Décembre : Journée Internationale de Lutte contre le VIH/SIDAEn savoir plus",
+                "html": "<div class=\"container\"><div class=\"title reveal\"><h2>Événements à venir</h2><span class=\"brush \" aria-hidden=\"true\"></span></div><div class=\"events\"><article class=\"event reveal\"><img src=\"assets/img/event-mars-480.webp\" srcset=\"assets/img/event-mars-480.webp 480w\" sizes=\"210px\" width=\"480\" height=\"479\" alt=\"Affiche du 1er mars : ruban rouge et mot Zéro Discrimination\" decoding=\"async\" loading=\"lazy\"><p class=\"kind\">Plaidoyer &amp; Droits</p><h3>1er Mars : Journée Mondiale Zéro Discrimination</h3><a class=\"btn btn-leaf btn-sm\" href=\"1er-mars-zero-discrimination.html\">En savoir plus</a></article><article class=\"event reveal\"><img src=\"assets/img/event-festival-480.webp\" srcset=\"assets/img/event-festival-480.webp 480w\" sizes=\"210px\" width=\"480\" height=\"480\" alt=\"Visuel Merci du Festival des Identités et Cultures MSG 2025\" decoding=\"async\" loading=\"lazy\"><p class=\"kind\">Événement Culturel</p><h3>Festival des Identités et Cultures MSG</h3><a class=\"btn btn-leaf btn-sm\" href=\"festival-identites-cultures.html\">En savoir plus</a></article><article class=\"event reveal\"><img src=\"assets/img/event-decembre-480.webp\" srcset=\"assets/img/event-decembre-480.webp 480w\" sizes=\"210px\" width=\"480\" height=\"480\" alt=\"Affiche du 1er décembre : ruban rouge de la lutte contre le VIH/SIDA\" decoding=\"async\" loading=\"lazy\"><p class=\"kind\">Santé &amp; Prévention</p><h3>1er Décembre : Journée Internationale de Lutte contre le VIH/SIDA</h3><a class=\"btn btn-leaf btn-sm\" href=\"1er-decembre-vih-sida.html\">En savoir plus</a></article></div></div>",
+                "images": [
+                    {
+                        "media": "img/event-mars",
+                        "alt": "Affiche du 1er mars : ruban rouge et mot Zéro Discrimination"
+                    },
+                    {
+                        "media": "img/event-festival",
+                        "alt": "Visuel Merci du Festival des Identités et Cultures MSG 2025"
+                    },
+                    {
+                        "media": "img/event-decembre",
+                        "alt": "Affiche du 1er décembre : ruban rouge de la lutte contre le VIH/SIDA"
+                    }
+                ],
+                "links": [
+                    {
+                        "label": "En savoir plus",
+                        "href": "1er-mars-zero-discrimination.html"
+                    },
+                    {
+                        "label": "En savoir plus",
+                        "href": "festival-identites-cultures.html"
+                    },
+                    {
+                        "label": "En savoir plus",
+                        "href": "1er-decembre-vih-sida.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "home.section.09",
+            "type": "team",
+            "anchor": "administration",
+            "variant": "band-lilac2",
+            "position": 9,
+            "is_visible": true,
+            "data": {
+                "heading": "Notre administration",
+                "text": "Direction et administrationNotre administrationLes responsables qui animent le réseau au quotidien, tels que présentés par BESYP. Télécharger l’organigramme L’équipe en un coup d’œilRetrouvez les rôles et les liens hiérarchiques dans l’organigramme du réseau.Organigramme",
+                "html": "<div class=\"container\"> <div class=\"adm-head\"><div class=\"reveal\"><p class=\"eyebrow violet\">Direction et administration</p><h2 id=\"titre-admin\">Notre administration</h2><p class=\"muted-l\">Les responsables qui animent le réseau au quotidien, tels que présentés par BESYP.</p></div> <a class=\"btn btn-indigo\" href=\"https://beninsynergieplus.org/wp-content/uploads/2026/03/Organnigramme-BESYP.pdf\" rel=\"noopener\">Télécharger l’organigramme <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M15 3h6v6M10 14 21 3\"></path><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"></path></svg></a></div> <ul class=\"adm-list\" aria-label=\"Équipe de direction\"><li class=\"reveal\"><picture><source type=\"image/webp\" srcset=\"assets/img/adm-6-360.webp 360w, assets/img/adm-6-640.webp 640w\" sizes=\"270px\"><img src=\"assets/img/adm-6-640.webp\" srcset=\"assets/img/adm-6-360.webp 360w, assets/img/adm-6-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"620\" alt=\"Portrait de Tossou Fidèl, Directeur exécutif de BESYP\" decoding=\"async\" loading=\"lazy\"></source></picture></li><li class=\"reveal low\"><picture><source type=\"image/webp\" srcset=\"assets/img/adm-1-360.webp 360w, assets/img/adm-1-640.webp 640w\" sizes=\"270px\"><img src=\"assets/img/adm-1-640.webp\" srcset=\"assets/img/adm-1-360.webp 360w, assets/img/adm-1-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"653\" alt=\"Portrait de le responsable chargé du plaidoyer, de l’inclusion, du genre et de la politique de BESYP\" decoding=\"async\" loading=\"lazy\"></source></picture></li><li class=\"reveal\"><picture><source type=\"image/webp\" srcset=\"assets/img/adm-2-360.webp 360w, assets/img/adm-2-640.webp 640w\" sizes=\"270px\"><img src=\"assets/img/adm-2-640.webp\" srcset=\"assets/img/adm-2-360.webp 360w, assets/img/adm-2-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"658\" alt=\"Portrait de Zohoun K. Oswaldo, responsable chargé de la communication et de la capitalisation de BESYP\" decoding=\"async\" loading=\"lazy\"></source></picture></li><li class=\"reveal low\"><picture><source type=\"image/webp\" srcset=\"assets/img/adm-3-360.webp 360w, assets/img/adm-3-640.webp 640w\" sizes=\"270px\"><img src=\"assets/img/adm-3-640.webp\" srcset=\"assets/img/adm-3-360.webp 360w, assets/img/adm-3-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"660\" alt=\"Portrait de Kpakpo Gaetan, responsable suivi et évaluation de BESYP\" decoding=\"async\" loading=\"lazy\"></source></picture></li><li class=\"reveal\"><picture><source type=\"image/webp\" srcset=\"assets/img/adm-4-360.webp 360w, assets/img/adm-4-640.webp 640w\" sizes=\"270px\"><img src=\"assets/img/adm-4-640.webp\" srcset=\"assets/img/adm-4-360.webp 360w, assets/img/adm-4-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"671\" alt=\"Portrait de Ouessou Jeannot, responsable projets et programmes de BESYP\" decoding=\"async\" loading=\"lazy\"></source></picture></li><li class=\"reveal low\"><picture><source type=\"image/webp\" srcset=\"assets/img/adm-5-360.webp 360w, assets/img/adm-5-640.webp 640w\" sizes=\"270px\"><img src=\"assets/img/adm-5-640.webp\" srcset=\"assets/img/adm-5-360.webp 360w, assets/img/adm-5-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"673\" alt=\"Portrait de Aguessy Abel, responsable administratif et financier de BESYP\" decoding=\"async\" loading=\"lazy\"></source></picture></li><li class=\"reveal\"><picture><source type=\"image/webp\" srcset=\"assets/img/adm-7-360.webp 360w, assets/img/adm-7-640.webp 640w\" sizes=\"270px\"><img src=\"assets/img/adm-7-640.webp\" srcset=\"assets/img/adm-7-360.webp 360w, assets/img/adm-7-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"666\" alt=\"Portrait de Achimi Sélime, assistant financier de BESYP\" decoding=\"async\" loading=\"lazy\"></source></picture></li><li class=\"reveal adm-note low\"><div><h3>L’équipe en un coup d’œil</h3><p>Retrouvez les rôles et les liens hiérarchiques dans l’organigramme du réseau.</p></div><a class=\"btn btn-sun\" href=\"https://beninsynergieplus.org/wp-content/uploads/2026/03/Organnigramme-BESYP.pdf\" rel=\"noopener\">Organigramme <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M15 3h6v6M10 14 21 3\"></path><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"></path></svg></a></li></ul></div>",
+                "images": [
+                    {
+                        "media": "img/adm-6",
+                        "alt": "Portrait de Tossou Fidèl, Directeur exécutif de BESYP"
+                    },
+                    {
+                        "media": "img/adm-1",
+                        "alt": "Portrait de le responsable chargé du plaidoyer, de l’inclusion, du genre et de la politique de BESYP"
+                    },
+                    {
+                        "media": "img/adm-2",
+                        "alt": "Portrait de Zohoun K. Oswaldo, responsable chargé de la communication et de la capitalisation de BESYP"
+                    },
+                    {
+                        "media": "img/adm-3",
+                        "alt": "Portrait de Kpakpo Gaetan, responsable suivi et évaluation de BESYP"
+                    },
+                    {
+                        "media": "img/adm-4",
+                        "alt": "Portrait de Ouessou Jeannot, responsable projets et programmes de BESYP"
+                    },
+                    {
+                        "media": "img/adm-5",
+                        "alt": "Portrait de Aguessy Abel, responsable administratif et financier de BESYP"
+                    },
+                    {
+                        "media": "img/adm-7",
+                        "alt": "Portrait de Achimi Sélime, assistant financier de BESYP"
+                    }
+                ],
+                "links": [
+                    {
+                        "label": "Télécharger l’organigramme",
+                        "href": "https://beninsynergieplus.org/wp-content/uploads/2026/03/Organnigramme-BESYP.pdf"
+                    },
+                    {
+                        "label": "Organigramme",
+                        "href": "https://beninsynergieplus.org/wp-content/uploads/2026/03/Organnigramme-BESYP.pdf"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "home.section.10",
+            "type": "testimonials",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 10,
+            "is_visible": true,
+            "data": {
+                "heading": "Ils/Elles Témoignent",
+                "text": "Ils/Elles Témoignent“Je pensais tout savoir sur la santé sexuelle, mais l'atelier sur le VIH et l'égalité des genres a changé ma vision. Aujourd'hui, en tant que pair-éducateur, je peux enfin aider mes amis à se dépister sans peur. BESYP m'a donné les outils pour protéger les miens.”Anonyme“Quand ma famille m'a rejeté à cause de mon orientation, j'ai perdu tout espoir. Le centre BESYP a été ma seule porte de sortie. Ils ne m'ont pas juste soigné, ils m'ont redonné ma dignité. Ici, on ne nous regarde pas comme des parias, on nous regarde comme des humains.”Anonyme“Pendant des mois, j'ai subi le harcèlement en silence. Le jour où j'ai osé utiliser l'application GANHO, j'ai cru que rien ne changerait. Mais quelques heures plus tard, j'étais en ligne avec un psychologue de BESYP. Aujourd'hui, je me sens écouté, soutenu et surtout... je ne suis plus seul.”Anonyme",
+                "html": "<div class=\"container\"><div class=\"title reveal\"><h2 id=\"t-temo\">Ils/Elles Témoignent</h2><span class=\"brush \" aria-hidden=\"true\"></span></div><div class=\"quotes\"><figure class=\"quote reveal\" style=\"margin:0\"><blockquote style=\"margin:0\"><p>“Je pensais tout savoir sur la santé sexuelle, mais l'atelier sur le VIH et l'égalité des genres a changé ma vision. Aujourd'hui, en tant que pair-éducateur, je peux enfin aider mes amis à se dépister sans peur. BESYP m'a donné les outils pour protéger les miens.”</p></blockquote><cite>Anonyme</cite></figure><figure class=\"quote reveal\" style=\"margin:0\"><blockquote style=\"margin:0\"><p>“Quand ma famille m'a rejeté à cause de mon orientation, j'ai perdu tout espoir. Le centre BESYP a été ma seule porte de sortie. Ils ne m'ont pas juste soigné, ils m'ont redonné ma dignité. Ici, on ne nous regarde pas comme des parias, on nous regarde comme des humains.”</p></blockquote><cite>Anonyme</cite></figure><figure class=\"quote reveal\" style=\"margin:0\"><blockquote style=\"margin:0\"><p>“Pendant des mois, j'ai subi le harcèlement en silence. Le jour où j'ai osé utiliser l'application GANHO, j'ai cru que rien ne changerait. Mais quelques heures plus tard, j'étais en ligne avec un psychologue de BESYP. Aujourd'hui, je me sens écouté, soutenu et surtout... je ne suis plus seul.”</p></blockquote><cite>Anonyme</cite></figure></div></div>",
+                "images": [],
+                "links": []
+            }
+        },
+        {
+            "source_key": "home.section.11",
+            "type": "gallery",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 11,
+            "is_visible": true,
+            "data": {
+                "heading": "Nos Ateliers en Images",
+                "text": "Nos Ateliers en Images",
+                "html": "<div class=\"container\"><div class=\"title reveal\"><h2 id=\"t-ateliers\">Nos Ateliers en Images</h2></div><div class=\"gallery\"><figure class=\"reveal\"><img src=\"assets/img/atelier-1-640.webp\" srcset=\"assets/img/atelier-1-640.webp 640w, assets/img/atelier-1-1080.webp 1080w\" sizes=\"(min-width:1040px) 25vw, (min-width:760px) 33vw, 50vw\" width=\"640\" height=\"427\" alt=\"Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau\" decoding=\"async\" loading=\"lazy\"></figure><figure class=\"reveal\"><img src=\"assets/img/atelier-2-640.webp\" srcset=\"assets/img/atelier-2-640.webp 640w, assets/img/atelier-2-1080.webp 1080w\" sizes=\"(min-width:1040px) 25vw, (min-width:760px) 33vw, 50vw\" width=\"640\" height=\"427\" alt=\"Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau\" decoding=\"async\" loading=\"lazy\"></figure><figure class=\"reveal\"><img src=\"assets/img/atelier-3-640.webp\" srcset=\"assets/img/atelier-3-640.webp 640w, assets/img/atelier-3-1080.webp 1080w\" sizes=\"(min-width:1040px) 25vw, (min-width:760px) 33vw, 50vw\" width=\"640\" height=\"427\" alt=\"Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau\" decoding=\"async\" loading=\"lazy\"></figure><figure class=\"reveal\"><img src=\"assets/img/atelier-4-640.webp\" srcset=\"assets/img/atelier-4-640.webp 640w, assets/img/atelier-4-1080.webp 1080w\" sizes=\"(min-width:1040px) 25vw, (min-width:760px) 33vw, 50vw\" width=\"640\" height=\"427\" alt=\"Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau\" decoding=\"async\" loading=\"lazy\"></figure><figure class=\"reveal\"><img src=\"assets/img/atelier-5-640.webp\" srcset=\"assets/img/atelier-5-640.webp 640w, assets/img/atelier-5-1080.webp 1080w\" sizes=\"(min-width:1040px) 25vw, (min-width:760px) 33vw, 50vw\" width=\"640\" height=\"426\" alt=\"Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau\" decoding=\"async\" loading=\"lazy\"></figure><figure class=\"reveal\"><img src=\"assets/img/atelier-6-640.webp\" srcset=\"assets/img/atelier-6-640.webp 640w, assets/img/atelier-6-1080.webp 1080w\" sizes=\"(min-width:1040px) 25vw, (min-width:760px) 33vw, 50vw\" width=\"640\" height=\"427\" alt=\"Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau\" decoding=\"async\" loading=\"lazy\"></figure><figure class=\"reveal\"><img src=\"assets/img/atelier-7-640.webp\" srcset=\"assets/img/atelier-7-640.webp 640w, assets/img/atelier-7-1080.webp 1080w\" sizes=\"(min-width:1040px) 25vw, (min-width:760px) 33vw, 50vw\" width=\"640\" height=\"427\" alt=\"Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau\" decoding=\"async\" loading=\"lazy\"></figure><figure class=\"reveal\"><img src=\"assets/img/atelier-8-640.webp\" srcset=\"assets/img/atelier-8-640.webp 640w, assets/img/atelier-8-1080.webp 1080w\" sizes=\"(min-width:1040px) 25vw, (min-width:760px) 33vw, 50vw\" width=\"640\" height=\"426\" alt=\"Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau\" decoding=\"async\" loading=\"lazy\"></figure></div></div>",
+                "images": [
+                    {
+                        "media": "img/atelier-1",
+                        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau"
+                    },
+                    {
+                        "media": "img/atelier-2",
+                        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau"
+                    },
+                    {
+                        "media": "img/atelier-3",
+                        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau"
+                    },
+                    {
+                        "media": "img/atelier-4",
+                        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau"
+                    },
+                    {
+                        "media": "img/atelier-5",
+                        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau"
+                    },
+                    {
+                        "media": "img/atelier-6",
+                        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau"
+                    },
+                    {
+                        "media": "img/atelier-7",
+                        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau"
+                    },
+                    {
+                        "media": "img/atelier-8",
+                        "alt": "Atelier de BESYP : participantes et participants réunis lors d'une activité du réseau"
+                    }
+                ],
+                "links": []
+            }
+        },
+        {
+            "source_key": "home.section.12",
+            "type": "faq",
+            "anchor": null,
+            "variant": "band-lilac2",
+            "position": 12,
+            "is_visible": true,
+            "data": {
+                "heading": "Vos questions sur BESYP",
+                "text": "Questions fréquentesVos questions sur BESYP Vous ne trouvez pas la réponse ? Contactez-nous. Qu’est-ce que BESYP ? Bénin Synergies PLUS (BESYP) est le 1er réseau national des associations de personnes LGBTIQ au Bénin. Créé en octobre 2010, il réunit 20 associations et 18 952 membres sur tout le territoire béninois.Où se trouve le siège de BESYP ? Le siège social est à Abomey-Calavi, au quartier Djadjo, dans la troisième rue à gauche après le bar Maestro (à 300 m du bar « Chez Arès »).Comment signaler un cas de violence ou de discrimination ? Vous pouvez signaler un cas anonymement avec l’application GANXÔ, consulter la FAQ et les guides pratiques, et trouver une assistance psychologique et juridique. Notre ligne d’écoute anonyme et sécurisée permet aussi d’obtenir une réponse personnalisée.Comment devenir membre ? Remplissez le formulaire de la page « Devenir membre ». Votre adhésion renforce notre capacité d’action et vous permet de participer à nos assemblées et à nos décisions.Comment faire un don ? Vous pouvez donner par Mobile Money, virement bancaire, PayPal ou en espèces. Un reçu fiscal vous est délivré pour votre don, et vos coordonnées ne sont jamais partagées.À quoi servent les dons ? Les dons permettent d’offrir une assistance psychologique, juridique et médicale immédiate aux victimes de violences basées sur le genre et de rejet familial, et de fournir des kits de dépistage du VIH. Ils financent aussi nos campagnes, nos descentes sur le terrain et notre plaidoyer. {\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Qu’est-ce que BESYP ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Bénin Synergies PLUS (BESYP) est le 1er réseau national des associations de personnes LGBTIQ au Bénin. Créé en octobre 2010, il réunit 20 associations et 18 952 membres sur tout le territoire béninois.\"}}, {\"@type\": \"Question\", \"name\": \"Où se trouve le siège de BESYP ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Le siège social est à Abomey-Calavi, au quartier Djadjo, dans la troisième rue à gauche après le bar Maestro (à 300 m du bar « Chez Arès »).\"}}, {\"@type\": \"Question\", \"name\": \"Comment signaler un cas de violence ou de discrimination ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Vous pouvez signaler un cas anonymement avec l’application GANXÔ, consulter la FAQ et les guides pratiques, et trouver une assistance psychologique et juridique. Notre ligne d’écoute anonyme et sécurisée permet aussi d’obtenir une réponse personnalisée.\"}}, {\"@type\": \"Question\", \"name\": \"Comment devenir membre ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Remplissez le formulaire de la page « Devenir membre ». Votre adhésion renforce notre capacité d’action et vous permet de participer à nos assemblées et à nos décisions.\"}}, {\"@type\": \"Question\", \"name\": \"Comment faire un don ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Vous pouvez donner par Mobile Money, virement bancaire, PayPal ou en espèces. Un reçu fiscal vous est délivré pour votre don, et vos coordonnées ne sont jamais partagées.\"}}, {\"@type\": \"Question\", \"name\": \"À quoi servent les dons ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Les dons permettent d’offrir une assistance psychologique, juridique et médicale immédiate aux victimes de violences basées sur le genre et de rejet familial, et de fournir des kits de dépistage du VIH. Ils financent aussi nos campagnes, nos descentes sur le terrain et notre plaidoyer.\"}}]}",
+                "html": "<div class=\"container grid2 faq-grid\"> <div class=\"reveal\"><p class=\"eyebrow violet\">Questions fréquentes</p><h2 id=\"titre-faq\">Vos questions sur BESYP</h2> <p class=\"muted-l\">Vous ne trouvez pas la réponse ? <a href=\"mailto:contact@beninsynergieplus.org\">Contactez-nous</a>.</p></div> <div class=\"reveal faq-list\"><details class=\"faq\"><summary>Qu’est-ce que BESYP ? <svg class=\"chev\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 9 6 6 6-6\"></path></svg></summary><div class=\"faq-a\"><p>Bénin Synergies PLUS (BESYP) est le 1er réseau national des associations de personnes LGBTIQ au Bénin. Créé en octobre 2010, il réunit 20 associations et 18 952 membres sur tout le territoire béninois.</p></div></details><details class=\"faq\"><summary>Où se trouve le siège de BESYP ? <svg class=\"chev\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 9 6 6 6-6\"></path></svg></summary><div class=\"faq-a\"><p>Le siège social est à Abomey-Calavi, au quartier Djadjo, dans la troisième rue à gauche après le bar Maestro (à 300 m du bar « Chez Arès »).</p></div></details><details class=\"faq\"><summary>Comment signaler un cas de violence ou de discrimination ? <svg class=\"chev\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 9 6 6 6-6\"></path></svg></summary><div class=\"faq-a\"><p>Vous pouvez signaler un cas anonymement avec l’application GANXÔ, consulter la FAQ et les guides pratiques, et trouver une assistance psychologique et juridique. Notre ligne d’écoute anonyme et sécurisée permet aussi d’obtenir une réponse personnalisée.</p></div></details><details class=\"faq\"><summary>Comment devenir membre ? <svg class=\"chev\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 9 6 6 6-6\"></path></svg></summary><div class=\"faq-a\"><p>Remplissez le formulaire de la page « Devenir membre ». Votre adhésion renforce notre capacité d’action et vous permet de participer à nos assemblées et à nos décisions.</p></div></details><details class=\"faq\"><summary>Comment faire un don ? <svg class=\"chev\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 9 6 6 6-6\"></path></svg></summary><div class=\"faq-a\"><p>Vous pouvez donner par Mobile Money, virement bancaire, PayPal ou en espèces. Un reçu fiscal vous est délivré pour votre don, et vos coordonnées ne sont jamais partagées.</p></div></details><details class=\"faq\"><summary>À quoi servent les dons ? <svg class=\"chev\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 9 6 6 6-6\"></path></svg></summary><div class=\"faq-a\"><p>Les dons permettent d’offrir une assistance psychologique, juridique et médicale immédiate aux victimes de violences basées sur le genre et de rejet familial, et de fournir des kits de dépistage du VIH. Ils financent aussi nos campagnes, nos descentes sur le terrain et notre plaidoyer.</p></div></details></div></div> <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Qu’est-ce que BESYP ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Bénin Synergies PLUS (BESYP) est le 1er réseau national des associations de personnes LGBTIQ au Bénin. Créé en octobre 2010, il réunit 20 associations et 18 952 membres sur tout le territoire béninois.\"}}, {\"@type\": \"Question\", \"name\": \"Où se trouve le siège de BESYP ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Le siège social est à Abomey-Calavi, au quartier Djadjo, dans la troisième rue à gauche après le bar Maestro (à 300 m du bar « Chez Arès »).\"}}, {\"@type\": \"Question\", \"name\": \"Comment signaler un cas de violence ou de discrimination ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Vous pouvez signaler un cas anonymement avec l’application GANXÔ, consulter la FAQ et les guides pratiques, et trouver une assistance psychologique et juridique. Notre ligne d’écoute anonyme et sécurisée permet aussi d’obtenir une réponse personnalisée.\"}}, {\"@type\": \"Question\", \"name\": \"Comment devenir membre ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Remplissez le formulaire de la page « Devenir membre ». Votre adhésion renforce notre capacité d’action et vous permet de participer à nos assemblées et à nos décisions.\"}}, {\"@type\": \"Question\", \"name\": \"Comment faire un don ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Vous pouvez donner par Mobile Money, virement bancaire, PayPal ou en espèces. Un reçu fiscal vous est délivré pour votre don, et vos coordonnées ne sont jamais partagées.\"}}, {\"@type\": \"Question\", \"name\": \"À quoi servent les dons ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Les dons permettent d’offrir une assistance psychologique, juridique et médicale immédiate aux victimes de violences basées sur le genre et de rejet familial, et de fournir des kits de dépistage du VIH. Ils financent aussi nos campagnes, nos descentes sur le terrain et notre plaidoyer.\"}}]}</script>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Contactez-nous",
+                        "href": "mailto:contact@beninsynergieplus.org"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "home.section.13",
+            "type": "support",
+            "anchor": null,
+            "variant": "band-mint2",
+            "position": 13,
+            "is_visible": true,
+            "data": {
+                "heading": "Soutenez notre combat",
+                "text": "Passez à l’actionSoutenez notre combat Chaque contribution compte. Votre soutien nous permet de maintenir nos espaces sécurisés, d’offrir une prise en charge médicale sans jugement et de secourir les victimes de violences et de rejet familial. Ensemble, bâtissons un Bénin plus juste et inclusif. Faire un don Devenir membre Soutenir l’urgenceAssistance psychologique, juridique et médicale immédiate, kits de dépistage VIH. Financer nos actionsCampagnes contre les stéréotypes, dépistage démédicalisé, plaidoyer politique. Rejoindre le mouvementPair-éducation, causeries, groupes de parole, espaces sûrs pour la jeunesse.",
+                "html": "<div class=\"container grid2\"> <div class=\"reveal\"><p class=\"eyebrow\">Passez à l’action</p><h2 id=\"titre-soutien\">Soutenez notre combat</h2> <p class=\"lead2\">Chaque contribution compte. Votre soutien nous permet de maintenir nos espaces sécurisés, d’offrir une prise en charge médicale sans jugement et de secourir les victimes de violences et de rejet familial. Ensemble, bâtissons un Bénin plus juste et inclusif.</p> <div class=\"cta-row left\"><a class=\"btn btn-ink\" href=\"faire-un-don.html\"><svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"></path></svg> Faire un don</a><a class=\"btn btn-white\" href=\"devenir-membre.html\"><svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg> Devenir membre</a></div></div> <ul class=\"soutien-cards\"><li class=\"reveal c-white\"><h3>Soutenir l’urgence</h3><p>Assistance psychologique, juridique et médicale immédiate, kits de dépistage VIH.</p></li> <li class=\"reveal c-night\"><h3>Financer nos actions</h3><p>Campagnes contre les stéréotypes, dépistage démédicalisé, plaidoyer politique.</p></li> <li class=\"reveal c-sun\"><h3>Rejoindre le mouvement</h3><p>Pair-éducation, causeries, groupes de parole, espaces sûrs pour la jeunesse.</p></li></ul></div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Faire un don",
+                        "href": "faire-un-don.html"
+                    },
+                    {
+                        "label": "Devenir membre",
+                        "href": "devenir-membre.html"
+                    }
+                ]
+            }
+        }
+    ],
+    "about": [
+        {
+            "source_key": "about.section.01",
+            "type": "page_hero",
+            "anchor": null,
+            "variant": null,
+            "position": 1,
+            "is_visible": true,
+            "data": {
+                "heading": "Qui sommes-nous ?",
+                "text": "Accueil/Qui sommes-nous ? Qui sommes-nous ? Un réseau d’associations identitaires, au service de la santé et des droits de toutes et tous.",
+                "html": "<div class=\"stripes stripes-thin bottom-6 hidden sm:block\" aria-hidden=\"true\"></div> <div class=\"container relative z-10\"> <nav aria-label=\"Fil d’Ariane\" class=\"mb-6 text-muted-night\"><ol class=\"flex flex-wrap items-center gap-x-3 gap-y-1 text-sm\"><li><a class=\"underline decoration-white/30 hover:decoration-white\" href=\"index.html\">Accueil</a></li><li aria-hidden=\"true\">/</li><li aria-current=\"page\" class=\"font-bold text-white\">Qui sommes-nous ?</li></ol></nav> <div class=\"grid items-end gap-10 lg:grid-cols-[1.4fr_1fr]\"> <div> <h1 id=\"titre-page\" class=\"max-w-[18ch] text-white sm:max-w-[22ch]\">Qui sommes-nous ?</h1> <p class=\"mt-5 max-w-[56ch] text-lg text-muted-night sm:text-xl\">Un réseau d’associations identitaires, au service de la santé et des droits de toutes et tous.</p> </div> </div> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Accueil",
+                        "href": "index.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "about.section.02",
+            "type": "text_columns",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 2,
+            "is_visible": true,
+            "data": {
+                "heading": "Un réseau d’associations identitaires",
+                "text": "Notre histoire Un réseau d’associations identitaires Créé en octobre 2010, Bénin Synergies PLUS (BESYP) s’est fait enregistrer à la préfecture de Cotonou le 11 novembre 2011 et a paru au journal officiel le 1er août 2012. BESYP est le réseau national des associations de personnes LGBTIQ : 20 associations et 18 952 membres répartis sur tout le territoire béninois. Références administratives Enregistrement n° En.2011/0491/DEP-ALT.-LITT/SG/SAG-ASSOC du 11 novembre 2011.Modification n° 2019/2561/DEP-LITT/SG/SAG-ASSOC du 25 janvier 2019. Siège social Abomey-Calavi, quartier Djadjo, troisième rue à gauche après le bar Maestro (le bar Maestro est à 300 m du bar « Chez Arès »).",
+                "html": "<div class=\"container grid items-center gap-12 lg:grid-cols-[1.1fr_.9fr]\"> <div class=\"reveal\"> <p class=\"eyebrow text-violet\">Notre histoire</p> <h2 id=\"titre-histoire\" class=\"mt-3\">Un réseau d’associations identitaires</h2> <p class=\"mt-5 text-lg text-muted\">Créé en octobre 2010, Bénin Synergies PLUS (BESYP) s’est fait enregistrer à la préfecture de Cotonou le 11 novembre 2011 et a paru au journal officiel le 1er août 2012.</p> <p class=\"mt-4 text-lg text-muted\">BESYP est le réseau national des associations de personnes LGBTIQ : 20 associations et 18 952 membres répartis sur tout le territoire béninois.</p> <div class=\"mt-8 grid gap-4 sm:grid-cols-2\"> <div class=\"rounded-card bg-lilac p-5\"> <h3 class=\"text-lg\">Références administratives</h3> <p class=\"mt-2 text-sm text-muted\">Enregistrement n° En.2011/0491/DEP-ALT.-LITT/SG/SAG-ASSOC du 11 novembre 2011.<br>Modification n° 2019/2561/DEP-LITT/SG/SAG-ASSOC du 25 janvier 2019.</p> </div> <div class=\"rounded-card bg-rose-50 p-5\"> <h3 class=\"text-lg\">Siège social</h3> <p class=\"mt-2 text-sm text-muted\">Abomey-Calavi, quartier Djadjo, troisième rue à gauche après le bar Maestro (le bar Maestro est à 300 m du bar « Chez Arès »).</p> </div> </div> </div> <div class=\"reveal arch mx-auto w-full max-w-[440px] shadow-lift\" style=\"aspect-ratio:4/5\"> <picture class=\"block h-full\"><source type=\"image/webp\" srcset=\"assets/site/img/hero-reseau-640.webp 640w, assets/site/img/hero-reseau-1200.webp 1200w\" sizes=\"(min-width:1024px) 440px, 90vw\"><img src=\"assets/site/img/hero-reseau-640.webp\" srcset=\"assets/site/img/hero-reseau-640.webp 640w, assets/site/img/hero-reseau-1200.webp 1200w\" sizes=\"(min-width:1024px) 440px, 90vw\" width=\"640\" height=\"512\" alt=\"Membres du réseau BESYP posant devant le drapeau trans et le drapeau arc-en-ciel\" title=\"Membres du réseau BESYP posant devant le drapeau trans et le drapeau arc-en-ciel\" decoding=\"async\" loading=\"lazy\"></source></picture> </div> </div>",
+                "images": [
+                    {
+                        "media": "site/hero-reseau",
+                        "alt": "Membres du réseau BESYP posant devant le drapeau trans et le drapeau arc-en-ciel"
+                    }
+                ],
+                "links": []
+            }
+        },
+        {
+            "source_key": "about.section.03",
+            "type": "counters",
+            "anchor": null,
+            "variant": "band-sky",
+            "position": 3,
+            "is_visible": true,
+            "data": {
+                "heading": "Un réseau présent sur tout le territoire béninois",
+                "text": "BESYP en chiffres Un réseau présent sur tout le territoire béninois Nous croyons en un Bénin où chaque personne, dans toute sa diversité, a le droit de s’épanouir librement, en bonne santé et sans discrimination. Chaque action menée sur le terrain est un pas de plus vers une société plus juste et inclusive, rendue possible par l’engagement de notre grande famille. membres engagés 18 952 associations affiliées 20 partenaires stratégiques 20+ année de création du réseau 2010",
+                "html": "<div class=\"container grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:items-center\"> <div class=\"reveal\"> <p class=\"eyebrow\">BESYP en chiffres</p> <h2 id=\"chiffres\" class=\"mt-3 text-white\">Un réseau présent sur tout le territoire béninois</h2> <p class=\"mt-5 text-lg\">Nous croyons en un Bénin où chaque personne, dans toute sa diversité, a le droit de s’épanouir librement, en bonne santé et sans discrimination. Chaque action menée sur le terrain est un pas de plus vers une société plus juste et inclusive, rendue possible par l’engagement de notre grande famille.</p> </div> <dl class=\"grid grid-cols-2 gap-4 sm:gap-5\"> <div class=\"reveal flex flex-col-reverse justify-between gap-3 rounded-card bg-white p-5 text-night sm:p-7 md:rounded-card-lg\"> <dt class=\"font-semibold text-muted\">membres engagés</dt> <dd class=\"text-[2.5rem] font-extrabold leading-none tabular-nums text-violet sm:text-6xl\"><span data-count=\"18952\">18 952</span></dd> </div> <div class=\"reveal flex flex-col-reverse justify-between gap-3 rounded-card bg-sun p-5 text-night sm:p-7 md:rounded-card-lg\"> <dt class=\"font-semibold\">associations affiliées</dt> <dd class=\"text-[2.5rem] font-extrabold leading-none tabular-nums sm:text-6xl\"><span data-count=\"20\">20</span></dd> </div> <div class=\"reveal flex flex-col-reverse justify-between gap-3 rounded-card bg-night p-5 text-white sm:p-7 md:rounded-card-lg\"> <dt class=\"font-semibold text-muted-night\">partenaires stratégiques</dt> <dd class=\"text-[2.5rem] font-extrabold leading-none tabular-nums sm:text-6xl\"><span data-count=\"20\" data-suffix=\"+\">20+</span></dd> </div> <div class=\"reveal flex flex-col-reverse justify-between gap-3 rounded-card bg-mint p-5 text-night sm:p-7 md:rounded-card-lg\"> <dt class=\"font-semibold\">année de création du réseau</dt> <dd class=\"text-[2.5rem] font-extrabold leading-none tabular-nums sm:text-6xl\">2010</dd> </div> </dl> </div>",
+                "images": [],
+                "links": []
+            }
+        },
+        {
+            "source_key": "about.section.04",
+            "type": "cards_grid",
+            "anchor": "mission",
+            "variant": "band-lilac",
+            "position": 4,
+            "is_visible": true,
+            "data": {
+                "heading": "Mission, vision et valeurs",
+                "text": "Nos convictions fondamentales Mission, vision et valeurs Notre mission Être une alliance entre les principaux acteurs communautaires œuvrant à la planification et à la mise en œuvre de programmes et de services adaptés aux réalités des minorités sexuelles ainsi qu’aux populations qui interagissent avec elles au Bénin. Notre vision Parvenir à une société plus juste, plus égalitaire, respectueuse des droits humains, sans distinction de genre, de sexe, de race et de couche socio-professionnelle. Nos valeurs DynamismeRespectNon-discriminationToléranceTransparence et intégritéSolidarité, entraide, esprit d’équipeIndépendanceBénévolatInclusionÉthique professionnelleÉcoute activeSécurité",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-3xl\"> <p class=\"eyebrow text-violet\">Nos convictions fondamentales</p> <h2 id=\"titre-convictions\" class=\"mt-3\">Mission, vision et valeurs</h2> </div> <div class=\"mt-10 grid gap-5 lg:grid-cols-12\"> <article class=\"reveal rounded-card-lg bg-violet p-7 text-white sm:p-10 lg:col-span-7\"> <h3 class=\"text-white\">Notre mission</h3> <p class=\"mt-4 text-lg\">Être une alliance entre les principaux acteurs communautaires œuvrant à la planification et à la mise en œuvre de programmes et de services adaptés aux réalités des minorités sexuelles ainsi qu’aux populations qui interagissent avec elles au Bénin.</p> </article> <article class=\"reveal rounded-card-lg bg-sun p-7 text-night sm:p-10 lg:col-span-5\"> <h3>Notre vision</h3> <p class=\"mt-4 text-lg\">Parvenir à une société plus juste, plus égalitaire, respectueuse des droits humains, sans distinction de genre, de sexe, de race et de couche socio-professionnelle.</p> </article> <article class=\"reveal rounded-card-lg bg-white p-7 shadow-soft sm:p-10 lg:col-span-12\"> <h3>Nos valeurs</h3> <ul class=\"mt-5 flex flex-wrap gap-2\"> <li class=\"chip bg-violet text-white\">Dynamisme</li><li class=\"chip bg-night text-white\">Respect</li><li class=\"chip bg-sun text-night\">Non-discrimination</li><li class=\"chip bg-indigo text-white\">Tolérance</li><li class=\"chip bg-mint text-night\">Transparence et intégrité</li><li class=\"chip bg-rose-50 text-ink\">Solidarité, entraide, esprit d’équipe</li><li class=\"chip bg-night text-white\">Indépendance</li><li class=\"chip bg-violet text-white\">Bénévolat</li><li class=\"chip bg-sun text-night\">Inclusion</li><li class=\"chip bg-indigo text-white\">Éthique professionnelle</li><li class=\"chip bg-mint text-night\">Écoute active</li><li class=\"chip bg-rose-50 text-ink\">Sécurité</li> </ul> </article> </div> </div>",
+                "images": [],
+                "links": []
+            }
+        },
+        {
+            "source_key": "about.section.05",
+            "type": "cards_grid",
+            "anchor": null,
+            "variant": "band-violet",
+            "position": 5,
+            "is_visible": true,
+            "data": {
+                "heading": "Un réseau national engagé pour la santé et les droits de tous",
+                "text": "Notre engagement Un réseau national engagé pour la santé et les droits de tous Santé, prévention et lutte contre le VIH Garantir l’accès à la santé pour tous Informer et sensibiliser massivement sur le VIH/SIDA et les IST. Contribuer activement à la prise en charge psychologique et médicale des personnes infectées et affectées. Œuvrer pour l’implication participative des populations clés dans la gouvernance des programmes nationaux de santé. Droits humains et lutte contre les VBG Faire entendre la voix des minorités Promouvoir les droits humains et les droits en santé sexuelle et reproductive (DSSR) des groupes sociaux marginalisés. Développer les compétences de nos membres pour une meilleure implication dans le dialogue politique et les prises de décisions. Inclusion, équité et justice sociale Bâtir une société sans stigmatisation S’engager au quotidien pour le respect, la justice, l’équité et l’intégrité, de manière inconditionnelle. Lutter contre toutes les formes de discrimination, indépendamment du genre, de l’orientation ou de l’identité sexuelle. Autonomisation et insertion professionnelle Accompagner vers l’indépendance Combattre la précarité en œuvrant activement pour l’entrepreneuriat des jeunes. Faciliter l’insertion socio-professionnelle des personnes vulnérables, en particulier des membres de la communauté LGBTIQ, pour leur garantir un avenir digne. Découvrir nos actions et programmes",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-3xl\"> <p class=\"eyebrow text-sun\">Notre engagement</p> <h2 id=\"titre-axes\" class=\"mt-3 text-white\">Un réseau national engagé pour la santé et les droits de tous</h2> </div> <div class=\"mt-10 grid gap-5 md:grid-cols-2\"> <article class=\"reveal rounded-card-lg bg-white p-7 text-ink sm:p-9\"> <span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-sky text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M9 3h6v6h6v6h-6v6H9v-6H3V9h6z\"></path></svg></span> <h3>Santé, prévention et lutte contre le VIH</h3> <p class=\"mt-2 font-bold text-violet\">Garantir l’accès à la santé pour tous</p> <ul class=\"tick mt-4 grid gap-2 text-muted\"> <li>Informer et sensibiliser massivement sur le VIH/SIDA et les IST.</li> <li>Contribuer activement à la prise en charge psychologique et médicale des personnes infectées et affectées.</li> <li>Œuvrer pour l’implication participative des populations clés dans la gouvernance des programmes nationaux de santé.</li> </ul> </article> <article class=\"reveal rounded-card-lg bg-sun p-7 text-night sm:p-9\"> <span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-night text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m3 11 18-5v12L3 14v-3z\"></path><path d=\"M11.6 16.8a3 3 0 1 1-5.8-1.6\"></path></svg></span> <h3>Droits humains et lutte contre les VBG</h3> <p class=\"mt-2 font-bold\">Faire entendre la voix des minorités</p> <ul class=\"tick mt-4 grid gap-2\"> <li>Promouvoir les droits humains et les droits en santé sexuelle et reproductive (DSSR) des groupes sociaux marginalisés.</li> <li>Développer les compétences de nos membres pour une meilleure implication dans le dialogue politique et les prises de décisions.</li> </ul> </article> <article class=\"reveal rounded-card-lg bg-night p-7 text-white sm:p-9\"> <span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-mint text-night\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16\"></path><path d=\"m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9\"></path><path d=\"m2 15 6 6\"></path></svg></span> <h3>Inclusion, équité et justice sociale</h3> <p class=\"mt-2 font-bold text-sun\">Bâtir une société sans stigmatisation</p> <ul class=\"tick mt-4 grid gap-2 text-muted-night\"> <li>S’engager au quotidien pour le respect, la justice, l’équité et l’intégrité, de manière inconditionnelle.</li> <li>Lutter contre toutes les formes de discrimination, indépendamment du genre, de l’orientation ou de l’identité sexuelle.</li> </ul> </article> <article class=\"reveal rounded-card-lg bg-mint p-7 text-night sm:p-9\"> <span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-night text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 10v6M2 10l10-5 10 5-10 5z\"></path><path d=\"M6 12v5c3 3 9 3 12 0v-5\"></path></svg></span> <h3>Autonomisation et insertion professionnelle</h3> <p class=\"mt-2 font-bold\">Accompagner vers l’indépendance</p> <ul class=\"tick mt-4 grid gap-2\"> <li>Combattre la précarité en œuvrant activement pour l’entrepreneuriat des jeunes.</li> <li>Faciliter l’insertion socio-professionnelle des personnes vulnérables, en particulier des membres de la communauté LGBTIQ, pour leur garantir un avenir digne.</li> </ul> </article> </div> <p class=\"reveal mt-10\"><a class=\"btn btn-sun\" href=\"actions-programmes.html\">Découvrir nos actions et programmes <svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m12 5 7 7-7 7\"></path></svg></a></p> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Découvrir nos actions et programmes",
+                        "href": "actions-programmes.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "about.section.06",
+            "type": "team",
+            "anchor": "administration",
+            "variant": "band-lilac",
+            "position": 6,
+            "is_visible": true,
+            "data": {
+                "heading": "Notre administration",
+                "text": "Direction et administration Notre administration Les responsables qui animent le réseau au quotidien, tels que présentés par BESYP. Télécharger l’organigramme L’équipe en un coup d’œilRetrouvez les rôles et les liens hiérarchiques dans l’organigramme du réseau.Organigramme",
+                "html": "<div class=\"container\"> <div class=\"flex flex-wrap items-end justify-between gap-6\"> <div class=\"reveal max-w-2xl\"> <p class=\"eyebrow text-violet\">Direction et administration</p> <h2 id=\"titre-admin\" class=\"mt-3\">Notre administration</h2> <p class=\"mt-4 text-lg text-muted\">Les responsables qui animent le réseau au quotidien, tels que présentés par BESYP.</p> </div> <a class=\"btn btn-violet\" href=\"https://beninsynergieplus.org/wp-content/uploads/2026/03/Organnigramme-BESYP.pdf\" rel=\"noopener\">Télécharger l’organigramme <svg class=\"icon !h-4 !w-4\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M15 3h6v6M10 14 21 3\"></path><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"></path></svg></a> </div> <ul class=\"scroller mt-10 lg:grid lg:grid-cols-4 lg:gap-6 lg:overflow-visible lg:items-start lg:pb-10\" aria-label=\"Équipe de direction\"> <li class=\"reveal w-[240px] overflow-hidden rounded-card-lg bg-white shadow-soft sm:w-[270px] lg:w-auto\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/equipe-6-360.webp 360w, assets/site/img/equipe-6-640.webp 640w\" sizes=\"270px\"><img src=\"assets/site/img/equipe-6-640.webp\" srcset=\"assets/site/img/equipe-6-360.webp 360w, assets/site/img/equipe-6-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"620\" alt=\"Portrait de Tossou Fidèl, Directeur exécutif de BESYP\" title=\"Portrait de Tossou Fidèl, Directeur exécutif de BESYP\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal w-[240px] overflow-hidden rounded-card-lg bg-white shadow-soft sm:w-[270px] lg:w-auto lg:mt-10\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/equipe-1-360.webp 360w, assets/site/img/equipe-1-640.webp 640w\" sizes=\"270px\"><img src=\"assets/site/img/equipe-1-640.webp\" srcset=\"assets/site/img/equipe-1-360.webp 360w, assets/site/img/equipe-1-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"653\" alt=\"Portrait du responsable chargé du plaidoyer, de l’inclusion, du genre et de la politique de BESYP\" title=\"Portrait du responsable chargé du plaidoyer, de l’inclusion, du genre et de la politique de BESYP\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal w-[240px] overflow-hidden rounded-card-lg bg-white shadow-soft sm:w-[270px] lg:w-auto\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/equipe-2-360.webp 360w, assets/site/img/equipe-2-640.webp 640w\" sizes=\"270px\"><img src=\"assets/site/img/equipe-2-640.webp\" srcset=\"assets/site/img/equipe-2-360.webp 360w, assets/site/img/equipe-2-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"658\" alt=\"Portrait de Zohoun K. Oswaldo, responsable chargé de la communication et de la capitalisation de BESYP\" title=\"Portrait de Zohoun K. Oswaldo, responsable chargé de la communication et de la capitalisation de BESYP\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal w-[240px] overflow-hidden rounded-card-lg bg-white shadow-soft sm:w-[270px] lg:w-auto lg:mt-10\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/equipe-3-360.webp 360w, assets/site/img/equipe-3-640.webp 640w\" sizes=\"270px\"><img src=\"assets/site/img/equipe-3-640.webp\" srcset=\"assets/site/img/equipe-3-360.webp 360w, assets/site/img/equipe-3-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"660\" alt=\"Portrait de Kpakpo Gaetan, responsable suivi et évaluation de BESYP\" title=\"Portrait de Kpakpo Gaetan, responsable suivi et évaluation de BESYP\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal w-[240px] overflow-hidden rounded-card-lg bg-white shadow-soft sm:w-[270px] lg:w-auto\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/equipe-4-360.webp 360w, assets/site/img/equipe-4-640.webp 640w\" sizes=\"270px\"><img src=\"assets/site/img/equipe-4-640.webp\" srcset=\"assets/site/img/equipe-4-360.webp 360w, assets/site/img/equipe-4-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"671\" alt=\"Portrait de Ouessou Jeannot, responsable projets et programmes de BESYP\" title=\"Portrait de Ouessou Jeannot, responsable projets et programmes de BESYP\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal w-[240px] overflow-hidden rounded-card-lg bg-white shadow-soft sm:w-[270px] lg:w-auto lg:mt-10\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/equipe-5-360.webp 360w, assets/site/img/equipe-5-640.webp 640w\" sizes=\"270px\"><img src=\"assets/site/img/equipe-5-640.webp\" srcset=\"assets/site/img/equipe-5-360.webp 360w, assets/site/img/equipe-5-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"673\" alt=\"Portrait d’Aguessy Abel, responsable administratif et financier de BESYP\" title=\"Portrait d’Aguessy Abel, responsable administratif et financier de BESYP\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal w-[240px] overflow-hidden rounded-card-lg bg-white shadow-soft sm:w-[270px] lg:w-auto\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/equipe-7-360.webp 360w, assets/site/img/equipe-7-640.webp 640w\" sizes=\"270px\"><img src=\"assets/site/img/equipe-7-640.webp\" srcset=\"assets/site/img/equipe-7-360.webp 360w, assets/site/img/equipe-7-640.webp 640w\" sizes=\"270px\" width=\"640\" height=\"666\" alt=\"Portrait d’Achimi Sélime, assistant financier de BESYP\" title=\"Portrait d’Achimi Sélime, assistant financier de BESYP\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal flex w-[240px] flex-col justify-between gap-6 rounded-card-lg bg-violet p-7 text-white sm:w-[270px] lg:mt-10 lg:w-auto\"><div><h3 class=\"text-white\">L’équipe en un coup d’œil</h3><p class=\"mt-3 text-sm\">Retrouvez les rôles et les liens hiérarchiques dans l’organigramme du réseau.</p></div><a class=\"btn btn-sun\" href=\"https://beninsynergieplus.org/wp-content/uploads/2026/03/Organnigramme-BESYP.pdf\" rel=\"noopener\">Organigramme <svg class=\"icon !h-4 !w-4\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M15 3h6v6M10 14 21 3\"></path><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"></path></svg></a></li> </ul> </div>",
+                "images": [
+                    {
+                        "media": "site/equipe-6",
+                        "alt": "Portrait de Tossou Fidèl, Directeur exécutif de BESYP"
+                    },
+                    {
+                        "media": "site/equipe-1",
+                        "alt": "Portrait du responsable chargé du plaidoyer, de l’inclusion, du genre et de la politique de BESYP"
+                    },
+                    {
+                        "media": "site/equipe-2",
+                        "alt": "Portrait de Zohoun K. Oswaldo, responsable chargé de la communication et de la capitalisation de BESYP"
+                    },
+                    {
+                        "media": "site/equipe-3",
+                        "alt": "Portrait de Kpakpo Gaetan, responsable suivi et évaluation de BESYP"
+                    },
+                    {
+                        "media": "site/equipe-4",
+                        "alt": "Portrait de Ouessou Jeannot, responsable projets et programmes de BESYP"
+                    },
+                    {
+                        "media": "site/equipe-5",
+                        "alt": "Portrait d’Aguessy Abel, responsable administratif et financier de BESYP"
+                    },
+                    {
+                        "media": "site/equipe-7",
+                        "alt": "Portrait d’Achimi Sélime, assistant financier de BESYP"
+                    }
+                ],
+                "links": [
+                    {
+                        "label": "Télécharger l’organigramme",
+                        "href": "https://beninsynergieplus.org/wp-content/uploads/2026/03/Organnigramme-BESYP.pdf"
+                    },
+                    {
+                        "label": "Organigramme",
+                        "href": "https://beninsynergieplus.org/wp-content/uploads/2026/03/Organnigramme-BESYP.pdf"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "about.section.07",
+            "type": "partners",
+            "anchor": "partenaires",
+            "variant": "band-white",
+            "position": 7,
+            "is_visible": true,
+            "data": {
+                "heading": "Nos partenaires techniques et financiers",
+                "text": "Ils nous accompagnent Nos partenaires techniques et financiers Nos actions sont rendues possibles grâce à nos partenaires : CNLS-TP, INC, PSLS, Plan International Bénin (PIB), OCAL, ABPF, ABDD, Expertise France, COC, ISDAO, Rutgers, Amnesty International, CBDH, AGCS, Racines, ONUSIDA, USAID, et les ambassades (Pays-Bas, France, États-Unis, RFA, Union européenne).",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-3xl\"> <p class=\"eyebrow text-violet\">Ils nous accompagnent</p> <h2 id=\"titre-partenaires\" class=\"mt-3\">Nos partenaires techniques et financiers</h2> <p class=\"mt-4 text-lg text-muted\">Nos actions sont rendues possibles grâce à nos partenaires : CNLS-TP, INC, PSLS, Plan International Bénin (PIB), OCAL, ABPF, ABDD, Expertise France, COC, ISDAO, Rutgers, Amnesty International, CBDH, AGCS, Racines, ONUSIDA, USAID, et les ambassades (Pays-Bas, France, États-Unis, RFA, Union européenne).</p> </div> <ul class=\"mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7\"> <li class=\"reveal overflow-hidden rounded-card border-2 border-line bg-white\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/part-1-256.webp 256w\" sizes=\"160px\"><img src=\"assets/site/img/part-1-256.webp\" srcset=\"assets/site/img/part-1-256.webp 256w\" sizes=\"160px\" width=\"256\" height=\"256\" alt=\"Logo du ROAJELF Bénin, Réseau ouest-africain des jeunes femmes leaders\" title=\"Logo du ROAJELF Bénin, Réseau ouest-africain des jeunes femmes leaders\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal overflow-hidden rounded-card border-2 border-line bg-white\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/part-2-256.webp 256w\" sizes=\"160px\"><img src=\"assets/site/img/part-2-256.webp\" srcset=\"assets/site/img/part-2-256.webp 256w\" sizes=\"160px\" width=\"256\" height=\"256\" alt=\"Logo de Plan International, partenaire du projet de prévention du VIH/SIDA\" title=\"Logo de Plan International, partenaire du projet de prévention du VIH/SIDA\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal overflow-hidden rounded-card border-2 border-line bg-white\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/part-3-256.webp 256w\" sizes=\"160px\"><img src=\"assets/site/img/part-3-256.webp\" srcset=\"assets/site/img/part-3-256.webp 256w\" sizes=\"160px\" width=\"256\" height=\"256\" alt=\"Logo du Pouvoir des Fiertés\" title=\"Logo du Pouvoir des Fiertés\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal overflow-hidden rounded-card border-2 border-line bg-white\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/part-4-256.webp 256w\" sizes=\"160px\"><img src=\"assets/site/img/part-4-256.webp\" srcset=\"assets/site/img/part-4-256.webp 256w\" sizes=\"160px\" width=\"256\" height=\"256\" alt=\"Logo de l’Association des blogueurs du Bénin (ABBénin)\" title=\"Logo de l’Association des blogueurs du Bénin (ABBénin)\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal overflow-hidden rounded-card border-2 border-line bg-white\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/part-5-256.webp 256w\" sizes=\"160px\"><img src=\"assets/site/img/part-5-256.webp\" srcset=\"assets/site/img/part-5-256.webp 256w\" sizes=\"160px\" width=\"256\" height=\"256\" alt=\"Logos du programme Right Here Right Now et de Rutgers\" title=\"Logos du programme Right Here Right Now et de Rutgers\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal overflow-hidden rounded-card border-2 border-line bg-white\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/part-6-256.webp 256w\" sizes=\"160px\"><img src=\"assets/site/img/part-6-256.webp\" srcset=\"assets/site/img/part-6-256.webp 256w\" sizes=\"160px\" width=\"256\" height=\"256\" alt=\"Logo du programme Right Here Right Now\" title=\"Logo du programme Right Here Right Now\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"reveal overflow-hidden rounded-card border-2 border-line bg-white\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/part-7-256.webp 256w\" sizes=\"160px\"><img src=\"assets/site/img/part-7-256.webp\" srcset=\"assets/site/img/part-7-256.webp 256w\" sizes=\"160px\" width=\"256\" height=\"256\" alt=\"Logo de l’Association béninoise pour la promotion de la famille (ABPF)\" title=\"Logo de l’Association béninoise pour la promotion de la famille (ABPF)\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> </ul> </div>",
+                "images": [
+                    {
+                        "media": "site/part-1",
+                        "alt": "Logo du ROAJELF Bénin, Réseau ouest-africain des jeunes femmes leaders"
+                    },
+                    {
+                        "media": "site/part-2",
+                        "alt": "Logo de Plan International, partenaire du projet de prévention du VIH/SIDA"
+                    },
+                    {
+                        "media": "site/part-3",
+                        "alt": "Logo du Pouvoir des Fiertés"
+                    },
+                    {
+                        "media": "site/part-4",
+                        "alt": "Logo de l’Association des blogueurs du Bénin (ABBénin)"
+                    },
+                    {
+                        "media": "site/part-5",
+                        "alt": "Logos du programme Right Here Right Now et de Rutgers"
+                    },
+                    {
+                        "media": "site/part-6",
+                        "alt": "Logo du programme Right Here Right Now"
+                    },
+                    {
+                        "media": "site/part-7",
+                        "alt": "Logo de l’Association béninoise pour la promotion de la famille (ABPF)"
+                    }
+                ],
+                "links": []
+            }
+        },
+        {
+            "source_key": "about.section.08",
+            "type": "support",
+            "anchor": null,
+            "variant": "band-mint",
+            "position": 8,
+            "is_visible": true,
+            "data": {
+                "heading": "Soutenez notre combat",
+                "text": "Passez à l’action Soutenez notre combat Chaque contribution compte. Votre soutien nous permet de maintenir nos espaces sécurisés, d’offrir une prise en charge médicale sans jugement et de secourir les victimes de violences et de rejet familial. Ensemble, bâtissons un Bénin plus juste et inclusif. Faire un don Devenir membre Soutenir l’urgenceAssistance psychologique, juridique et médicale immédiate, kits de dépistage VIH. Financer nos actionsCampagnes contre les stéréotypes, dépistage démédicalisé, plaidoyer politique. Rejoindre le mouvementPair-éducation, causeries, groupes de parole, espaces sûrs pour la jeunesse.",
+                "html": "<div class=\"container grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center\"> <div class=\"reveal\"> <p class=\"eyebrow\">Passez à l’action</p> <h2 id=\"titre-soutien\" class=\"mt-3\">Soutenez notre combat</h2> <p class=\"mt-5 text-lg\">Chaque contribution compte. Votre soutien nous permet de maintenir nos espaces sécurisés, d’offrir une prise en charge médicale sans jugement et de secourir les victimes de violences et de rejet familial. Ensemble, bâtissons un Bénin plus juste et inclusif.</p> <div class=\"mt-8 flex flex-wrap gap-3\"> <a class=\"btn btn-ink\" href=\"faire-un-don.html\"><svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"></path></svg> Faire un don</a> <a class=\"btn btn-white\" href=\"devenir-membre.html\"><svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg> Devenir membre</a> </div> </div> <ul class=\"grid gap-4 sm:grid-cols-3 lg:grid-cols-1\"> <li class=\"reveal rounded-card bg-white p-5 shadow-soft\"><h3 class=\"text-lg\">Soutenir l’urgence</h3><p class=\"mt-1 text-sm text-muted\">Assistance psychologique, juridique et médicale immédiate, kits de dépistage VIH.</p></li> <li class=\"reveal rounded-card bg-night p-5 text-white\"><h3 class=\"text-lg\">Financer nos actions</h3><p class=\"mt-1 text-sm text-muted-night\">Campagnes contre les stéréotypes, dépistage démédicalisé, plaidoyer politique.</p></li> <li class=\"reveal rounded-card bg-sun p-5\"><h3 class=\"text-lg\">Rejoindre le mouvement</h3><p class=\"mt-1 text-sm\">Pair-éducation, causeries, groupes de parole, espaces sûrs pour la jeunesse.</p></li> </ul> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Faire un don",
+                        "href": "faire-un-don.html"
+                    },
+                    {
+                        "label": "Devenir membre",
+                        "href": "devenir-membre.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "about.section.09",
+            "type": "contact_band",
+            "anchor": "contact",
+            "variant": "band-rose",
+            "position": 9,
+            "is_visible": true,
+            "data": {
+                "heading": "Contactez BESYP",
+                "text": "Nous joindre Contactez BESYP Une question, un témoignage, un partenariat ? Écrivez-nous ou appelez-nous : nous vous répondrons dès que possible. SiègeAbomey-Calavi, quartier Djadjo, troisième rue à gauche après le bar Maestro (le bar Maestro est à 300 m du bar « Chez Arès ») Téléphone+229 01 96 53 66 00+229 01 97 89 42 20 (WhatsApp) E-mailcontact@beninsynergieplus.org Réseaux sociaux",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-2xl\"> <p class=\"eyebrow text-violet\">Nous joindre</p> <h2 id=\"titre-contact\" class=\"mt-3\">Contactez BESYP</h2> <p class=\"mt-4 text-lg text-muted\">Une question, un témoignage, un partenariat ? Écrivez-nous ou appelez-nous : nous vous répondrons dès que possible.</p> </div> <ul class=\"mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4\"> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-violet text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg></span><h3 class=\"text-lg\">Siège</h3><p class=\"mt-1 text-sm text-muted\">Abomey-Calavi, quartier Djadjo, troisième rue à gauche après le bar Maestro (le bar Maestro est à 300 m du bar « Chez Arès »)</p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-indigo text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg></span><h3 class=\"text-lg\">Téléphone</h3><p class=\"mt-1 text-sm\"><a class=\"font-bold text-indigo underline\" href=\"tel:+2290196536600\">+229 01 96 53 66 00</a><br><a class=\"font-bold text-indigo underline\" href=\"https://wa.me/2290197894220\" rel=\"noopener\">+229 01 97 89 42 20 (WhatsApp)</a></p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-night text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"></rect><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"></path></svg></span><h3 class=\"text-lg\">E-mail</h3><p class=\"mt-1 text-[.8125rem] [overflow-wrap:anywhere]\"><a class=\"font-bold text-indigo underline\" href=\"mailto:contact@beninsynergieplus.org\">contact@beninsynergieplus.org</a></p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-sun text-night\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3 class=\"text-lg\">Réseaux sociaux</h3><ul class=\"mt-2 flex gap-2\"> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://www.facebook.com/besypbenin\" rel=\"noopener\" aria-label=\"BESYP sur Facebook\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z\"></path></svg></a></li> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://www.linkedin.com/company/benin-synergie-plus/\" rel=\"noopener\" aria-label=\"BESYP sur LinkedIn\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z\"></path><rect width=\"4\" height=\"12\" x=\"2\" y=\"9\"></rect><circle cx=\"4\" cy=\"4\" r=\"2\"></circle></svg></a></li> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://x.com/BESYP1\" rel=\"noopener\" aria-label=\"BESYP sur X\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 4l11.7 16H20L8.3 4z\"></path><path d=\"M4 20l6.8-6.8M13.2 10.8 20 4\"></path></svg></a></li> </ul></li> </ul> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "+229 01 96 53 66 00",
+                        "href": "tel:+2290196536600"
+                    },
+                    {
+                        "label": "+229 01 97 89 42 20 (WhatsApp)",
+                        "href": "https://wa.me/2290197894220"
+                    },
+                    {
+                        "label": "contact@beninsynergieplus.org",
+                        "href": "mailto:contact@beninsynergieplus.org"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://www.facebook.com/besypbenin"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://www.linkedin.com/company/benin-synergie-plus/"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://x.com/BESYP1"
+                    }
+                ]
+            }
+        }
+    ],
+    "programs": [
+        {
+            "source_key": "programs.section.01",
+            "type": "page_hero",
+            "anchor": null,
+            "variant": null,
+            "position": 1,
+            "is_visible": true,
+            "data": {
+                "heading": "Nos actions et programmes",
+                "text": "Accueil/Actions et programmes Nos actions et programmes Un réseau national engagé pour la santé et les droits de tous : prévention, protection, plaidoyer et autonomisation.",
+                "html": "<div class=\"stripes stripes-thin bottom-6 hidden sm:block\" aria-hidden=\"true\"></div> <div class=\"container relative z-10\"> <nav aria-label=\"Fil d’Ariane\" class=\"mb-6 text-muted-night\"><ol class=\"flex flex-wrap items-center gap-x-3 gap-y-1 text-sm\"><li><a class=\"underline decoration-white/30 hover:decoration-white\" href=\"index.html\">Accueil</a></li><li aria-hidden=\"true\">/</li><li aria-current=\"page\" class=\"font-bold text-white\">Actions et programmes</li></ol></nav> <div class=\"grid items-end gap-10 lg:grid-cols-[1.4fr_1fr]\"> <div> <h1 id=\"titre-page\" class=\"max-w-[18ch] text-white sm:max-w-[22ch]\">Nos actions et programmes</h1> <p class=\"mt-5 max-w-[56ch] text-lg text-muted-night sm:text-xl\">Un réseau national engagé pour la santé et les droits de tous : prévention, protection, plaidoyer et autonomisation.</p> </div> </div> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Accueil",
+                        "href": "index.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "programs.section.02",
+            "type": "cards_grid",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 2,
+            "is_visible": true,
+            "data": {
+                "heading": "Un réseau national engagé pour la santé et les droits de tous",
+                "text": "Quatre axes d’intervention Un réseau national engagé pour la santé et les droits de tous Santé, prévention et lutte contre le VIH Garantir l’accès aux soins pour tous, sans jugement Informer et sensibiliser massivement les populations sur le VIH/SIDA et les infections sexuellement transmissibles (IST) grâce à nos pairs-éducateurs. Faciliter le dépistage volontaire et démédicalisé au plus près des communautés. Garantir le référencement vers des centres de santé partenaires et assurer la prise en charge médicale et psychologique des personnes vivant avec le VIH (PVVIH). Droits humains et lutte contre les VBG Protéger les victimes et défendre la dignité humaine Défendre les droits en santé sexuelle et reproductive (DSSR) des minorités sexuelles et des groupes marginalisés. Documenter et suivre les cas de violences basées sur le genre (VBG) grâce à notre dispositif d’alerte sécurisé (application GANXÔ / EYA). Fournir une assistance juridique et un soutien psychologique d’urgence aux victimes de violences, de cyberharcèlement ou de rejet familial. Inclusion, équité et justice sociale Bâtir un Bénin respectueux de toutes les diversités Mener des plaidoyers à grande échelle auprès des décideurs pour créer un environnement politique et juridique plus inclusif. Déconstruire les stéréotypes et lutter activement contre la stigmatisation et la discrimination quotidienne des personnes LGBTQ+. S’engager sans compromis pour le respect, l’intégrité et l’équité, indépendamment de l’orientation ou de l’identité sexuelle. Autonomisation et insertion professionnelle Accompagner notre jeunesse vers l’indépendance Lutter contre la précarité en favorisant l’entrepreneuriat et l’insertion socio-professionnelle des jeunes LGBTQ+. Développer le leadership et les compétences de vie courante de nos membres et jeunes activistes pour une meilleure implication citoyenne. Renforcer les capacités techniques, stratégiques et organisationnelles des 20 associations locales membres de notre réseau national.",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-3xl\"> <p class=\"eyebrow text-violet\">Quatre axes d’intervention</p> <h2 id=\"titre-domaines\" class=\"mt-3\">Un réseau national engagé pour la santé et les droits de tous</h2> </div> <div class=\"mt-14 grid gap-16 lg:gap-24\"> <article id=\"sante\" class=\"reveal grid items-center gap-8 lg:grid-cols-[.8fr_1.2fr]\"> <div class=\"mx-auto w-full max-w-[360px] overflow-hidden rounded-card-lg bg-lilac\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/domaine-sante-360.webp 360w, assets/site/img/domaine-sante-640.webp 640w\" sizes=\"360px\"><img src=\"assets/site/img/domaine-sante-640.webp\" srcset=\"assets/site/img/domaine-sante-360.webp 360w, assets/site/img/domaine-sante-640.webp 640w\" sizes=\"360px\" width=\"640\" height=\"640\" alt=\"Illustration d’un ruban rouge du VIH croisé avec un arc-en-ciel et une croix médicale, entouré d’une ronde de personnes\" title=\"Illustration d’un ruban rouge du VIH croisé avec un arc-en-ciel et une croix médicale, entouré d’une ronde de personnes\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></div> <div> <h3>Santé, prévention et lutte contre le VIH</h3> <p class=\"mt-2 font-bold text-violet\">Garantir l’accès aux soins pour tous, sans jugement</p> <ul class=\"tick mt-5 grid gap-3 text-lg text-muted\"> <li>Informer et sensibiliser massivement les populations sur le VIH/SIDA et les infections sexuellement transmissibles (IST) grâce à nos pairs-éducateurs.</li> <li>Faciliter le dépistage volontaire et démédicalisé au plus près des communautés.</li> <li>Garantir le référencement vers des centres de santé partenaires et assurer la prise en charge médicale et psychologique des personnes vivant avec le VIH (PVVIH).</li> </ul> </div> </article> <article id=\"droits\" class=\"reveal grid items-center gap-8 lg:grid-cols-[1.2fr_.8fr]\"> <div class=\"lg:order-2 mx-auto w-full max-w-[360px] overflow-hidden rounded-card-lg bg-rose-50\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/domaine-vbg-360.webp 360w, assets/site/img/domaine-vbg-640.webp 640w\" sizes=\"360px\"><img src=\"assets/site/img/domaine-vbg-640.webp\" srcset=\"assets/site/img/domaine-vbg-360.webp 360w, assets/site/img/domaine-vbg-640.webp 640w\" sizes=\"360px\" width=\"640\" height=\"640\" alt=\"Illustration de mains protectrices tenant un cœur arc-en-ciel, entourées d’une ronde solidaire\" title=\"Illustration de mains protectrices tenant un cœur arc-en-ciel, entourées d’une ronde solidaire\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></div> <div class=\"lg:order-1\"> <h3>Droits humains et lutte contre les VBG</h3> <p class=\"mt-2 font-bold text-violet\">Protéger les victimes et défendre la dignité humaine</p> <ul class=\"tick mt-5 grid gap-3 text-lg text-muted\"> <li>Défendre les droits en santé sexuelle et reproductive (DSSR) des minorités sexuelles et des groupes marginalisés.</li> <li>Documenter et suivre les cas de violences basées sur le genre (VBG) grâce à notre dispositif d’alerte sécurisé (application GANXÔ / EYA).</li> <li>Fournir une assistance juridique et un soutien psychologique d’urgence aux victimes de violences, de cyberharcèlement ou de rejet familial.</li> </ul> </div> </article> <article id=\"inclusion\" class=\"reveal grid items-center gap-8 lg:grid-cols-[.8fr_1.2fr]\"> <div class=\"mx-auto w-full max-w-[360px] overflow-hidden rounded-card-lg bg-mint-50\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/domaine-droits-360.webp 360w, assets/site/img/domaine-droits-640.webp 640w\" sizes=\"360px\"><img src=\"assets/site/img/domaine-droits-640.webp\" srcset=\"assets/site/img/domaine-droits-360.webp 360w, assets/site/img/domaine-droits-640.webp 640w\" sizes=\"360px\" width=\"640\" height=\"640\" alt=\"Illustration d’un porte-voix arc-en-ciel et de personnes solidaires dont l’une tient un drapeau arc-en-ciel\" title=\"Illustration d’un porte-voix arc-en-ciel et de personnes solidaires dont l’une tient un drapeau arc-en-ciel\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></div> <div> <h3>Inclusion, équité et justice sociale</h3> <p class=\"mt-2 font-bold text-violet\">Bâtir un Bénin respectueux de toutes les diversités</p> <ul class=\"tick mt-5 grid gap-3 text-lg text-muted\"> <li>Mener des plaidoyers à grande échelle auprès des décideurs pour créer un environnement politique et juridique plus inclusif.</li> <li>Déconstruire les stéréotypes et lutter activement contre la stigmatisation et la discrimination quotidienne des personnes LGBTQ+.</li> <li>S’engager sans compromis pour le respect, l’intégrité et l’équité, indépendamment de l’orientation ou de l’identité sexuelle.</li> </ul> </div> </article> <article id=\"autonomisation\" class=\"reveal grid items-center gap-8 lg:grid-cols-[1.2fr_.8fr]\"> <div class=\"lg:order-2 mx-auto w-full max-w-[360px] overflow-hidden rounded-card-lg\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/prog-formation-626.webp 626w\" sizes=\"360px\"><img src=\"assets/site/img/prog-formation-626.webp\" srcset=\"assets/site/img/prog-formation-626.webp 626w\" sizes=\"360px\" width=\"626\" height=\"417\" alt=\"Une personne souriante tenant un petit drapeau arc-en-ciel et une pancarte lors d’une mobilisation\" title=\"Une personne souriante tenant un petit drapeau arc-en-ciel et une pancarte lors d’une mobilisation\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></div> <div class=\"lg:order-1\"> <h3>Autonomisation et insertion professionnelle</h3> <p class=\"mt-2 font-bold text-violet\">Accompagner notre jeunesse vers l’indépendance</p> <ul class=\"tick mt-5 grid gap-3 text-lg text-muted\"> <li>Lutter contre la précarité en favorisant l’entrepreneuriat et l’insertion socio-professionnelle des jeunes LGBTQ+.</li> <li>Développer le leadership et les compétences de vie courante de nos membres et jeunes activistes pour une meilleure implication citoyenne.</li> <li>Renforcer les capacités techniques, stratégiques et organisationnelles des 20 associations locales membres de notre réseau national.</li> </ul> </div> </article> </div> </div>",
+                "images": [
+                    {
+                        "media": "site/domaine-sante",
+                        "alt": "Illustration d’un ruban rouge du VIH croisé avec un arc-en-ciel et une croix médicale, entouré d’une ronde de personnes"
+                    },
+                    {
+                        "media": "site/domaine-vbg",
+                        "alt": "Illustration de mains protectrices tenant un cœur arc-en-ciel, entourées d’une ronde solidaire"
+                    },
+                    {
+                        "media": "site/domaine-droits",
+                        "alt": "Illustration d’un porte-voix arc-en-ciel et de personnes solidaires dont l’une tient un drapeau arc-en-ciel"
+                    },
+                    {
+                        "media": "site/prog-formation",
+                        "alt": "Une personne souriante tenant un petit drapeau arc-en-ciel et une pancarte lors d’une mobilisation"
+                    }
+                ],
+                "links": []
+            }
+        },
+        {
+            "source_key": "programs.section.03",
+            "type": "pillars",
+            "anchor": "rhrn2",
+            "variant": "band-night",
+            "position": 3,
+            "is_visible": true,
+            "data": {
+                "heading": "Right Here Right Now 2 (RHRN 2)",
+                "text": "Programme phare Right Here Right Now 2 (RHRN 2) Promouvoir la participation significative et inclusive des jeunes, sans aucune distinction. Le programme Right Here Right Now 2 a pour ambition de parvenir à un monde dans lequel tous les jeunes peuvent accéder à des services de santé de qualité, adaptés à leurs besoins, sans crainte d’exprimer ouvertement leur identité et leurs aspirations. Actif dans 10 pays, il intervient dans le domaine des droits en santé sexuelle et reproductive (DSSR). Il se concentre sur les jeunes marginalisés et vulnérables, dans toutes leurs diversités, y compris les personnes en situation de handicap et les victimes de violences basées sur le genre (VBG). Quatre piliers fondamentaux 1Information et éducation pour une prise de conscience collective 2Soutien public pour déconstruire les stéréotypes 3Plaidoyer politique pour la défense des droits 4Renforcement de la société civile et de nos organisations membres",
+                "html": "<div class=\"stripes stripes-thin right-0 top-12 hidden opacity-90 lg:block\" aria-hidden=\"true\"></div> <div class=\"container relative\"> <div class=\"grid gap-10 lg:grid-cols-[1fr_1fr]\"> <div class=\"reveal\"> <p class=\"eyebrow text-sun\">Programme phare</p> <h2 id=\"titre-rhrn2\" class=\"mt-3 text-white\">Right Here Right Now 2 (RHRN 2)</h2> <p class=\"mt-3 text-xl font-bold\"><span class=\"grad-text\">Promouvoir la participation significative et inclusive des jeunes, sans aucune distinction.</span></p> <p class=\"mt-6 text-lg text-muted-night\">Le programme Right Here Right Now 2 a pour ambition de parvenir à un monde dans lequel tous les jeunes peuvent accéder à des services de santé de qualité, adaptés à leurs besoins, sans crainte d’exprimer ouvertement leur identité et leurs aspirations.</p> <p class=\"mt-4 text-lg text-muted-night\">Actif dans 10 pays, il intervient dans le domaine des droits en santé sexuelle et reproductive (DSSR). Il se concentre sur les jeunes marginalisés et vulnérables, dans toutes leurs diversités, y compris les personnes en situation de handicap et les victimes de violences basées sur le genre (VBG).</p> </div> <div class=\"reveal\"> <h3 class=\"text-white\">Quatre piliers fondamentaux</h3> <ol class=\"mt-5 grid gap-3\"> <li class=\"flex items-start gap-4 rounded-card bg-night-2 p-5\"><span class=\"flex h-10 w-10 flex-none items-center justify-center rounded-full bg-sun font-extrabold text-night\">1</span><span class=\"text-lg\">Information et éducation pour une prise de conscience collective</span></li> <li class=\"flex items-start gap-4 rounded-card bg-night-2 p-5\"><span class=\"flex h-10 w-10 flex-none items-center justify-center rounded-full bg-mint font-extrabold text-night\">2</span><span class=\"text-lg\">Soutien public pour déconstruire les stéréotypes</span></li> <li class=\"flex items-start gap-4 rounded-card bg-night-2 p-5\"><span class=\"flex h-10 w-10 flex-none items-center justify-center rounded-full bg-rose font-extrabold text-night\">3</span><span class=\"text-lg\">Plaidoyer politique pour la défense des droits</span></li> <li class=\"flex items-start gap-4 rounded-card bg-night-2 p-5\"><span class=\"flex h-10 w-10 flex-none items-center justify-center rounded-full bg-white font-extrabold text-night\">4</span><span class=\"text-lg\">Renforcement de la société civile et de nos organisations membres</span></li> </ol> </div> </div> </div>",
+                "images": [],
+                "links": []
+            }
+        },
+        {
+            "source_key": "programs.section.04",
+            "type": "cards_grid",
+            "anchor": null,
+            "variant": "band-lilac",
+            "position": 4,
+            "is_visible": true,
+            "data": {
+                "heading": "Trois outils pour agir au quotidien",
+                "text": "Outils et services Trois outils pour agir au quotidien GANHO Alerte VBG Victime ou témoin de violences basées sur le genre ou de rejet ? Libérez la parole en toute sécurité. Notre plateforme permet de signaler un cas anonymement, de consulter la FAQ et de trouver une assistance psychologique et juridique immédiate. Signaler un cas en ligne Forum GANHO Trouvez une communauté de soutien bienveillante. Rejoignez notre espace LGBT+ sécurisé pour échanger, partager vos expériences, obtenir des conseils et lire des témoignages inspirants. Vous n’êtes plus seul(e). Accéder au forum BESYP Observatoire L’outil dédié à nos pairs-éducateurs sur le terrain : il permet de documenter, recenser et suivre précisément les cas de VBG afin de mieux protéger notre communauté, informer le public et renforcer notre plaidoyer national. Espace pairs-éducateurs",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-3xl\"> <p class=\"eyebrow text-violet\">Outils et services</p> <h2 id=\"titre-outils\" class=\"mt-3\">Trois outils pour agir au quotidien</h2> </div> <div class=\"mt-10 grid gap-5 lg:grid-cols-3\"> <article class=\"reveal flex flex-col rounded-card-lg bg-white p-7 shadow-soft sm:p-9\"> <span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-alert text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"></path></svg></span> <h3>GANHO Alerte VBG</h3> <p class=\"mt-3 text-muted\">Victime ou témoin de violences basées sur le genre ou de rejet ? Libérez la parole en toute sécurité. Notre plateforme permet de signaler un cas anonymement, de consulter la FAQ et de trouver une assistance psychologique et juridique immédiate.</p> <a class=\"btn btn-alert mt-auto self-start\" href=\"https://ganho.app\" rel=\"noopener\">Signaler un cas en ligne</a> </article> <article class=\"reveal flex flex-col rounded-card-lg bg-violet p-7 text-white sm:p-9\"> <span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-white text-violet\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\"></path></svg></span> <h3 class=\"text-white\">Forum GANHO</h3> <p class=\"mt-3\">Trouvez une communauté de soutien bienveillante. Rejoignez notre espace LGBT+ sécurisé pour échanger, partager vos expériences, obtenir des conseils et lire des témoignages inspirants. Vous n’êtes plus seul(e).</p> <a class=\"btn btn-sun mt-6 self-start\" href=\"https://forum.ganho.app\" rel=\"noopener\">Accéder au forum</a> </article> <article class=\"reveal flex flex-col rounded-card-lg bg-sun p-7 text-night sm:p-9\"> <span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-night text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20\"></path></svg></span> <h3>BESYP Observatoire</h3> <p class=\"mt-3\">L’outil dédié à nos pairs-éducateurs sur le terrain : il permet de documenter, recenser et suivre précisément les cas de VBG afin de mieux protéger notre communauté, informer le public et renforcer notre plaidoyer national.</p> <a class=\"btn btn-ink mt-6 self-start\" href=\"https://besypobservatoire.com/\" rel=\"noopener\">Espace pairs-éducateurs <svg class=\"icon !h-4 !w-4\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M15 3h6v6M10 14 21 3\"></path><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"></path></svg></a> </article> </div> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Signaler un cas en ligne",
+                        "href": "https://ganho.app"
+                    },
+                    {
+                        "label": "Accéder au forum",
+                        "href": "https://forum.ganho.app"
+                    },
+                    {
+                        "label": "Espace pairs-éducateurs",
+                        "href": "https://besypobservatoire.com/"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "programs.section.05",
+            "type": "cards_grid",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 5,
+            "is_visible": true,
+            "data": {
+                "heading": "Soutenir, financer, rejoindre",
+                "text": "Agir avec nous Soutenir, financer, rejoindre Soutenir l’urgence Votre don permet d’offrir une assistance psychologique, juridique et médicale immédiate aux victimes de VBG et de rejet familial. Il nous aide aussi à fournir des kits de dépistage VIH. Faire un don Financer nos actions Aidez-nous à amplifier notre voix : vos financements soutiennent nos campagnes de déconstruction des stéréotypes, nos descentes sur le terrain (dépistage démédicalisé) et notre programme de plaidoyer politique. Devenir partenaire Rejoindre le mouvement Le changement passe par vous. Rejoignez nos 18 952 membres : devenez pair-éducateur, participez aux causeries éducatives, animez les groupes de parole et aidez-nous à créer des espaces toujours plus sûrs pour notre jeunesse. Devenir membre Nos affiches et campagnes",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-3xl\"> <p class=\"eyebrow text-violet\">Agir avec nous</p> <h2 id=\"titre-soutenir\" class=\"mt-3\">Soutenir, financer, rejoindre</h2> </div> <div class=\"mt-10 grid gap-5 lg:grid-cols-3\"> <article class=\"reveal flex flex-col rounded-card-lg bg-rose-50 p-7 sm:p-9\"> <h3>Soutenir l’urgence</h3> <p class=\"mt-3 text-muted\">Votre don permet d’offrir une assistance psychologique, juridique et médicale immédiate aux victimes de VBG et de rejet familial. Il nous aide aussi à fournir des kits de dépistage VIH.</p> <a class=\"btn btn-ink mt-6 self-start lg:mt-auto\" href=\"faire-un-don.html\">Faire un don</a> </article> <article class=\"reveal flex flex-col rounded-card-lg bg-lilac p-7 sm:p-9\"> <h3>Financer nos actions</h3> <p class=\"mt-3 text-muted\">Aidez-nous à amplifier notre voix : vos financements soutiennent nos campagnes de déconstruction des stéréotypes, nos descentes sur le terrain (dépistage démédicalisé) et notre programme de plaidoyer politique.</p> <a class=\"btn btn-violet mt-6 self-start lg:mt-auto\" href=\"index.html#contact\">Devenir partenaire</a> </article> <article class=\"reveal flex flex-col rounded-card-lg bg-mint-50 p-7 sm:p-9\"> <h3>Rejoindre le mouvement</h3> <p class=\"mt-3 text-muted\">Le changement passe par vous. Rejoignez nos 18 952 membres : devenez pair-éducateur, participez aux causeries éducatives, animez les groupes de parole et aidez-nous à créer des espaces toujours plus sûrs pour notre jeunesse.</p> <a class=\"btn btn-ink mt-6 self-start lg:mt-auto\" href=\"devenir-membre.html\">Devenir membre</a> </article> </div> <h3 class=\"mt-20\">Nos affiches et campagnes</h3> <div class=\"mt-6\"><ul class=\"scroller\" aria-label=\"Affiches de campagnes et d’activités de BESYP\"> <li class=\"w-[220px] overflow-hidden rounded-card bg-white shadow-soft sm:w-[260px]\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/affiche-acceptation-480.webp 480w, assets/site/img/affiche-acceptation-960.webp 960w\" sizes=\"260px\"><img src=\"assets/site/img/affiche-acceptation-480.webp\" srcset=\"assets/site/img/affiche-acceptation-480.webp 480w, assets/site/img/affiche-acceptation-960.webp 960w\" sizes=\"260px\" width=\"480\" height=\"480\" alt=\"Affiche BESYP « Heureux mois de juillet » : acceptation, diversité, amour du prochain, inclusion, avec une personne portant un parapluie arc-en-ciel\" title=\"Affiche BESYP « Heureux mois de juillet » : acceptation, diversité, amour du prochain, inclusion, avec une personne portant un parapluie arc-en-ciel\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"w-[220px] overflow-hidden rounded-card bg-white shadow-soft sm:w-[260px]\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/affiche-webinaire-rhrn2-480.webp 480w, assets/site/img/affiche-webinaire-rhrn2-960.webp 960w\" sizes=\"260px\"><img src=\"assets/site/img/affiche-webinaire-rhrn2-480.webp\" srcset=\"assets/site/img/affiche-webinaire-rhrn2-480.webp 480w, assets/site/img/affiche-webinaire-rhrn2-960.webp 960w\" sizes=\"260px\" width=\"480\" height=\"480\" alt=\"Affiche du webinaire RHRN2 du vendredi 5 juillet 2024 à 20 h : discriminations multiples dans l’accès aux soins de santé pour les groupes vulnérables\" title=\"Affiche du webinaire RHRN2 du vendredi 5 juillet 2024 à 20 h : discriminations multiples dans l’accès aux soins de santé pour les groupes vulnérables\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"w-[220px] overflow-hidden rounded-card bg-white shadow-soft sm:w-[260px]\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/affiche-classes-activisme-480.webp 480w, assets/site/img/affiche-classes-activisme-960.webp 960w\" sizes=\"260px\"><img src=\"assets/site/img/affiche-classes-activisme-480.webp\" srcset=\"assets/site/img/affiche-classes-activisme-480.webp 480w, assets/site/img/affiche-classes-activisme-960.webp 960w\" sizes=\"260px\" width=\"480\" height=\"681\" alt=\"Affiche « Les classes de l’activisme à Parakou », 3e année, avec les critères de sélection et la date limite d’inscription\" title=\"Affiche « Les classes de l’activisme à Parakou », 3e année, avec les critères de sélection et la date limite d’inscription\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"w-[220px] overflow-hidden rounded-card bg-white shadow-soft sm:w-[260px]\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/affiche-histoire-changement-480.webp 480w, assets/site/img/affiche-histoire-changement-960.webp 960w\" sizes=\"260px\"><img src=\"assets/site/img/affiche-histoire-changement-480.webp\" srcset=\"assets/site/img/affiche-histoire-changement-480.webp 480w, assets/site/img/affiche-histoire-changement-960.webp 960w\" sizes=\"260px\" width=\"480\" height=\"672\" alt=\"Affiche du concours d’histoire de changement organisé par Bénin Synergie Plus, avec les critères de participation\" title=\"Affiche du concours d’histoire de changement organisé par Bénin Synergie Plus, avec les critères de participation\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"w-[220px] overflow-hidden rounded-card bg-white shadow-soft sm:w-[260px]\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/affiche-podcast-stb-480.webp 480w, assets/site/img/affiche-podcast-stb-960.webp 960w\" sizes=\"260px\"><img src=\"assets/site/img/affiche-podcast-stb-480.webp\" srcset=\"assets/site/img/affiche-podcast-stb-480.webp 480w, assets/site/img/affiche-podcast-stb-960.webp 960w\" sizes=\"260px\" width=\"480\" height=\"480\" alt=\"Affiche du podcast STB, épisode 1 : la vie d’une personne transgenre au Bénin\" title=\"Affiche du podcast STB, épisode 1 : la vie d’une personne transgenre au Bénin\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> <li class=\"w-[220px] overflow-hidden rounded-card bg-white shadow-soft sm:w-[260px]\"><picture><source type=\"image/webp\" srcset=\"assets/site/img/affiche-droits-homme-480.webp 480w, assets/site/img/affiche-droits-homme-960.webp 960w\" sizes=\"260px\"><img src=\"assets/site/img/affiche-droits-homme-480.webp\" srcset=\"assets/site/img/affiche-droits-homme-480.webp 480w, assets/site/img/affiche-droits-homme-960.webp 960w\" sizes=\"260px\" width=\"480\" height=\"480\" alt=\"Affiche de la Journée internationale des droits de l’Homme avec une foule derrière une banderole\" title=\"Affiche de la Journée internationale des droits de l’Homme avec une foule derrière une banderole\" decoding=\"async\" loading=\"lazy\" class=\"w-full\"></source></picture></li> </ul> </div> </div>",
+                "images": [
+                    {
+                        "media": "site/affiche-acceptation",
+                        "alt": "Affiche BESYP « Heureux mois de juillet » : acceptation, diversité, amour du prochain, inclusion, avec une personne portant un parapluie arc-en-ciel"
+                    },
+                    {
+                        "media": "site/affiche-webinaire-rhrn2",
+                        "alt": "Affiche du webinaire RHRN2 du vendredi 5 juillet 2024 à 20 h : discriminations multiples dans l’accès aux soins de santé pour les groupes vulnérables"
+                    },
+                    {
+                        "media": "site/affiche-classes-activisme",
+                        "alt": "Affiche « Les classes de l’activisme à Parakou », 3e année, avec les critères de sélection et la date limite d’inscription"
+                    },
+                    {
+                        "media": "site/affiche-histoire-changement",
+                        "alt": "Affiche du concours d’histoire de changement organisé par Bénin Synergie Plus, avec les critères de participation"
+                    },
+                    {
+                        "media": "site/affiche-podcast-stb",
+                        "alt": "Affiche du podcast STB, épisode 1 : la vie d’une personne transgenre au Bénin"
+                    },
+                    {
+                        "media": "site/affiche-droits-homme",
+                        "alt": "Affiche de la Journée internationale des droits de l’Homme avec une foule derrière une banderole"
+                    }
+                ],
+                "links": [
+                    {
+                        "label": "Faire un don",
+                        "href": "faire-un-don.html"
+                    },
+                    {
+                        "label": "Devenir partenaire",
+                        "href": "index.html#contact"
+                    },
+                    {
+                        "label": "Devenir membre",
+                        "href": "devenir-membre.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "programs.section.06",
+            "type": "contact_band",
+            "anchor": "contact",
+            "variant": "band-rose",
+            "position": 6,
+            "is_visible": true,
+            "data": {
+                "heading": "Contactez BESYP",
+                "text": "Nous joindre Contactez BESYP Une question, un témoignage, un partenariat ? Écrivez-nous ou appelez-nous : nous vous répondrons dès que possible. SiègeAbomey-Calavi, quartier Djadjo, troisième rue à gauche après le bar Maestro (le bar Maestro est à 300 m du bar « Chez Arès ») Téléphone+229 01 96 53 66 00+229 01 97 89 42 20 (WhatsApp) E-mailcontact@beninsynergieplus.org Réseaux sociaux",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-2xl\"> <p class=\"eyebrow text-violet\">Nous joindre</p> <h2 id=\"titre-contact\" class=\"mt-3\">Contactez BESYP</h2> <p class=\"mt-4 text-lg text-muted\">Une question, un témoignage, un partenariat ? Écrivez-nous ou appelez-nous : nous vous répondrons dès que possible.</p> </div> <ul class=\"mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4\"> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-violet text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg></span><h3 class=\"text-lg\">Siège</h3><p class=\"mt-1 text-sm text-muted\">Abomey-Calavi, quartier Djadjo, troisième rue à gauche après le bar Maestro (le bar Maestro est à 300 m du bar « Chez Arès »)</p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-indigo text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg></span><h3 class=\"text-lg\">Téléphone</h3><p class=\"mt-1 text-sm\"><a class=\"font-bold text-indigo underline\" href=\"tel:+2290196536600\">+229 01 96 53 66 00</a><br><a class=\"font-bold text-indigo underline\" href=\"https://wa.me/2290197894220\" rel=\"noopener\">+229 01 97 89 42 20 (WhatsApp)</a></p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-night text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"></rect><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"></path></svg></span><h3 class=\"text-lg\">E-mail</h3><p class=\"mt-1 text-[.8125rem] [overflow-wrap:anywhere]\"><a class=\"font-bold text-indigo underline\" href=\"mailto:contact@beninsynergieplus.org\">contact@beninsynergieplus.org</a></p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-sun text-night\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3 class=\"text-lg\">Réseaux sociaux</h3><ul class=\"mt-2 flex gap-2\"> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://www.facebook.com/besypbenin\" rel=\"noopener\" aria-label=\"BESYP sur Facebook\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z\"></path></svg></a></li> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://www.linkedin.com/company/benin-synergie-plus/\" rel=\"noopener\" aria-label=\"BESYP sur LinkedIn\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z\"></path><rect width=\"4\" height=\"12\" x=\"2\" y=\"9\"></rect><circle cx=\"4\" cy=\"4\" r=\"2\"></circle></svg></a></li> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://x.com/BESYP1\" rel=\"noopener\" aria-label=\"BESYP sur X\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 4l11.7 16H20L8.3 4z\"></path><path d=\"M4 20l6.8-6.8M13.2 10.8 20 4\"></path></svg></a></li> </ul></li> </ul> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "+229 01 96 53 66 00",
+                        "href": "tel:+2290196536600"
+                    },
+                    {
+                        "label": "+229 01 97 89 42 20 (WhatsApp)",
+                        "href": "https://wa.me/2290197894220"
+                    },
+                    {
+                        "label": "contact@beninsynergieplus.org",
+                        "href": "mailto:contact@beninsynergieplus.org"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://www.facebook.com/besypbenin"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://www.linkedin.com/company/benin-synergie-plus/"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://x.com/BESYP1"
+                    }
+                ]
+            }
+        }
+    ],
+    "events": [
+        {
+            "source_key": "events.section.01",
+            "type": "page_hero",
+            "anchor": null,
+            "variant": null,
+            "position": 1,
+            "is_visible": true,
+            "data": {
+                "heading": "Événements",
+                "text": "Accueil/Événements Événements Les journées et les festivals qui rythment notre année : plaidoyer, culture et prévention santé.",
+                "html": "<div class=\"stripes stripes-thin bottom-6 hidden sm:block\" aria-hidden=\"true\"></div> <div class=\"container relative z-10\"> <nav aria-label=\"Fil d’Ariane\" class=\"mb-6 text-muted-night\"><ol class=\"flex flex-wrap items-center gap-x-3 gap-y-1 text-sm\"><li><a class=\"underline decoration-white/30 hover:decoration-white\" href=\"index.html\">Accueil</a></li><li aria-hidden=\"true\">/</li><li aria-current=\"page\" class=\"font-bold text-white\">Événements</li></ol></nav> <h1 id=\"titre-page\" class=\"max-w-[18ch] text-white sm:max-w-[22ch]\">Événements</h1> <p class=\"mt-5 max-w-[56ch] text-lg text-muted-night sm:text-xl\">Les journées et les festivals qui rythment notre année : plaidoyer, culture et prévention santé.</p> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Accueil",
+                        "href": "index.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "events.section.02",
+            "type": "events_cards",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 2,
+            "is_visible": true,
+            "data": {
+                "heading": "Journées et événements",
+                "text": "Agenda de la fierté Journées et événements Trois rendez-vous qui rythment notre année : plaidoyer, culture et prévention santé. Plaidoyer et droits 1er mars : Journée mondiale Zéro Discrimination Une campagne nationale de sensibilisation et de plaidoyer menée avec les 20 associations membres du réseau. Lire la suite sur la Journée Zéro Discrimination Événement culturel Festival des Identités et Cultures MSG Un rendez-vous inédit au Bénin : expositions, performances scéniques et échanges autour de la fierté et de la solidarité. Lire la suite sur le Festival des Identités et Cultures MSG Santé et prévention 1er décembre : Journée internationale de lutte contre le VIH/SIDA Dépistage volontaire et démédicalisé, préservatifs et lubrifiants gratuits, orientation vers des centres sans discrimination. Lire la suite sur la Journée de lutte contre le VIH/SIDA",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-3xl\"> <p class=\"eyebrow text-violet\">Agenda de la fierté</p> <h2 id=\"titre-evenements\" class=\"mt-3\">Journées et événements</h2> <p class=\"mt-4 text-lg text-muted\">Trois rendez-vous qui rythment notre année : plaidoyer, culture et prévention santé.</p> </div> <div class=\"mt-10\"><div class=\"grid grid-cols-[repeat(auto-fit,minmax(min(100%,300px),1fr))] gap-6\"> <article data-ev=\"mars\" class=\"reveal flex flex-col overflow-hidden rounded-card-lg bg-lilac text-ink\"> <picture><source type=\"image/webp\" srcset=\"assets/site/img/event-zero-discrimination-360.webp 360w, assets/site/img/event-zero-discrimination-640.webp 640w\" sizes=\"(min-width:1024px) 380px, (min-width:640px) 45vw, 90vw\"><img src=\"assets/site/img/event-zero-discrimination-640.webp\" srcset=\"assets/site/img/event-zero-discrimination-360.webp 360w, assets/site/img/event-zero-discrimination-640.webp 640w\" sizes=\"(min-width:1024px) 380px, (min-width:640px) 45vw, 90vw\" width=\"640\" height=\"639\" alt=\"Affiche BESYP du 1er mars, Journée Zéro Discrimination : « Nous sommes solidaires », avec un ruban rouge\" title=\"Affiche BESYP du 1er mars, Journée Zéro Discrimination : « Nous sommes solidaires », avec un ruban rouge\" decoding=\"async\" loading=\"lazy\" class=\"aspect-square w-full object-cover\"></source></picture> <div class=\"flex flex-1 flex-col items-start gap-4 p-6 sm:p-8\"> <span class=\"chip bg-violet text-white\">Plaidoyer et droits</span> <h3>1er mars : Journée mondiale Zéro Discrimination</h3> <p class=\"text-muted\">Une campagne nationale de sensibilisation et de plaidoyer menée avec les 20 associations membres du réseau.</p> <a class=\"btn btn-violet mt-auto\" href=\"1er-mars-zero-discrimination.html\">Lire la suite<span class=\"sr-only\"> sur la Journée Zéro Discrimination</span> <svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m12 5 7 7-7 7\"></path></svg></a> </div> </article> <article data-ev=\"festival\" class=\"reveal flex flex-col overflow-hidden rounded-card-lg bg-rose-50 text-ink\"> <picture><source type=\"image/webp\" srcset=\"assets/site/img/event-festival-360.webp 360w, assets/site/img/event-festival-640.webp 640w\" sizes=\"(min-width:1024px) 380px, (min-width:640px) 45vw, 90vw\"><img src=\"assets/site/img/event-festival-640.webp\" srcset=\"assets/site/img/event-festival-360.webp 360w, assets/site/img/event-festival-640.webp 640w\" sizes=\"(min-width:1024px) 380px, (min-width:640px) 45vw, 90vw\" width=\"640\" height=\"640\" alt=\"Affiche « Merci FIC-MSG 2025 » du Festival des Identités et Cultures MSG\" title=\"Affiche « Merci FIC-MSG 2025 » du Festival des Identités et Cultures MSG\" decoding=\"async\" loading=\"lazy\" class=\"aspect-square w-full object-cover\"></source></picture> <div class=\"flex flex-1 flex-col items-start gap-4 p-6 sm:p-8\"> <span class=\"chip bg-night text-white\">Événement culturel</span> <h3>Festival des Identités et Cultures MSG</h3> <p class=\"text-muted\">Un rendez-vous inédit au Bénin : expositions, performances scéniques et échanges autour de la fierté et de la solidarité.</p> <a class=\"btn btn-ink mt-auto\" href=\"festival-identites-cultures.html\">Lire la suite<span class=\"sr-only\"> sur le Festival des Identités et Cultures MSG</span> <svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m12 5 7 7-7 7\"></path></svg></a> </div> </article> <article data-ev=\"vih\" class=\"reveal flex flex-col overflow-hidden rounded-card-lg bg-mint-50 text-ink\"> <picture><source type=\"image/webp\" srcset=\"assets/site/img/event-vih-sida-360.webp 360w, assets/site/img/event-vih-sida-640.webp 640w\" sizes=\"(min-width:1024px) 380px, (min-width:640px) 45vw, 90vw\"><img src=\"assets/site/img/event-vih-sida-640.webp\" srcset=\"assets/site/img/event-vih-sida-360.webp 360w, assets/site/img/event-vih-sida-640.webp 640w\" sizes=\"(min-width:1024px) 380px, (min-width:640px) 45vw, 90vw\" width=\"640\" height=\"640\" alt=\"Affiche BESYP du 1er décembre, Journée internationale de lutte contre le VIH/SIDA : « Ensemble, nous prévenons et contrôlons le VIH/SIDA »\" title=\"Affiche BESYP du 1er décembre, Journée internationale de lutte contre le VIH/SIDA : « Ensemble, nous prévenons et contrôlons le VIH/SIDA »\" decoding=\"async\" loading=\"lazy\" class=\"aspect-square w-full object-cover\"></source></picture> <div class=\"flex flex-1 flex-col items-start gap-4 p-6 sm:p-8\"> <span class=\"chip bg-night text-white\">Santé et prévention</span> <h3>1er décembre : Journée internationale de lutte contre le VIH/SIDA</h3> <p class=\"text-muted\">Dépistage volontaire et démédicalisé, préservatifs et lubrifiants gratuits, orientation vers des centres sans discrimination.</p> <a class=\"btn btn-ink mt-auto\" href=\"1er-decembre-vih-sida.html\">Lire la suite<span class=\"sr-only\"> sur la Journée de lutte contre le VIH/SIDA</span> <svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m12 5 7 7-7 7\"></path></svg></a> </div> </article> </div> </div> </div>",
+                "images": [
+                    {
+                        "media": "site/event-zero-discrimination",
+                        "alt": "Affiche BESYP du 1er mars, Journée Zéro Discrimination : « Nous sommes solidaires », avec un ruban rouge"
+                    },
+                    {
+                        "media": "site/event-festival",
+                        "alt": "Affiche « Merci FIC-MSG 2025 » du Festival des Identités et Cultures MSG"
+                    },
+                    {
+                        "media": "site/event-vih-sida",
+                        "alt": "Affiche BESYP du 1er décembre, Journée internationale de lutte contre le VIH/SIDA : « Ensemble, nous prévenons et contrôlons le VIH/SIDA »"
+                    }
+                ],
+                "links": [
+                    {
+                        "label": "Lire la suite sur la Journée Zéro Discrimination",
+                        "href": "1er-mars-zero-discrimination.html"
+                    },
+                    {
+                        "label": "Lire la suite sur le Festival des Identités et Cultures MSG",
+                        "href": "festival-identites-cultures.html"
+                    },
+                    {
+                        "label": "Lire la suite sur la Journée de lutte contre le VIH/SIDA",
+                        "href": "1er-decembre-vih-sida.html"
+                    }
+                ]
+            }
+        }
+    ],
+    "membership": [
+        {
+            "source_key": "membership.section.01",
+            "type": "page_hero",
+            "anchor": null,
+            "variant": null,
+            "position": 1,
+            "is_visible": true,
+            "data": {
+                "heading": "Devenir membre de BESYP",
+                "text": "Accueil/Devenir membre Devenir membre de BESYP Rejoignez la communauté Bénin Synergies PLUS et participez activement à notre mission.",
+                "html": "<div class=\"stripes stripes-thin bottom-6 hidden sm:block\" aria-hidden=\"true\"></div> <div class=\"container relative z-10\"> <nav aria-label=\"Fil d’Ariane\" class=\"mb-6 text-muted-night\"><ol class=\"flex flex-wrap items-center gap-x-3 gap-y-1 text-sm\"><li><a class=\"underline decoration-white/30 hover:decoration-white\" href=\"index.html\">Accueil</a></li><li aria-hidden=\"true\">/</li><li aria-current=\"page\" class=\"font-bold text-white\">Devenir membre</li></ol></nav> <div class=\"grid items-end gap-10 lg:grid-cols-[1.4fr_1fr]\"> <div> <h1 id=\"titre-page\" class=\"max-w-[18ch] text-white sm:max-w-[22ch]\">Devenir membre de BESYP</h1> <p class=\"mt-5 max-w-[56ch] text-lg text-muted-night sm:text-xl\">Rejoignez la communauté Bénin Synergies PLUS et participez activement à notre mission.</p> </div> </div> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Accueil",
+                        "href": "index.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "membership.section.02",
+            "type": "form_embed",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 2,
+            "is_visible": true,
+            "data": {
+                "heading": "Devenez membre de la famille BESYP",
+                "text": "Rejoignez le réseau national Devenez membre de la famille BESYP Rejoignez la communauté Bénin Synergies PLUS : le réseau national LGBTIQ au Bénin. En devenant membre, vous participez activement à notre mission. Votre adhésion renforce notre capacité d’action et vous permet de participer à nos assemblées et à nos décisions. Devenir pair-éducateur Participer aux causeries éducatives Animer les groupes de parole Créer des espaces sûrs pour notre jeunesse Préférez-vous nous parler ? Appelez le +229 01 96 53 66 00, écrivez sur WhatsApp (+229 01 97 89 42 20) ou envoyez un e-mail à contact@beninsynergieplus.org. Formulaire d’adhésion Prénom * Nom * E-mail * Téléphone Profession Adresse complète Adresse Ville Centres d’intérêt Santé, bien-être et prévention VIH Plaidoyer et droits humains Protection et lutte contre les VBG Leadership, formation et autonomisation Compétences particulières Motivations pour rejoindre l’association * Expérience associative antérieure * Champs obligatoires. Ce formulaire n’enregistre rien sur ce site : il prépare un e-mail adressé à BESYP, que vous relisez et envoyez depuis votre messagerie. Je deviens membre",
+                "html": "<div class=\"container grid gap-12 lg:grid-cols-[.8fr_1.2fr]\"> <div class=\"reveal\"> <p class=\"eyebrow text-violet\">Rejoignez le réseau national</p> <h2 id=\"titre-adhesion\" class=\"mt-3\">Devenez membre de la famille BESYP</h2> <p class=\"mt-5 text-lg text-muted\">Rejoignez la communauté Bénin Synergies PLUS : le réseau national LGBTIQ au Bénin. En devenant membre, vous participez activement à notre mission. Votre adhésion renforce notre capacité d’action et vous permet de participer à nos assemblées et à nos décisions.</p> <ul class=\"tick mt-6 grid gap-2 text-muted\"> <li>Devenir pair-éducateur</li> <li>Participer aux causeries éducatives</li> <li>Animer les groupes de parole</li> <li>Créer des espaces sûrs pour notre jeunesse</li> </ul> <div class=\"mt-8 rounded-card bg-lilac p-6\"> <h3 class=\"text-lg\">Préférez-vous nous parler ?</h3> <p class=\"mt-2 text-sm text-muted\">Appelez le <a class=\"font-bold text-indigo underline\" href=\"tel:+2290196536600\">+229 01 96 53 66 00</a>, écrivez sur <a class=\"font-bold text-indigo underline\" href=\"https://wa.me/2290197894220\" rel=\"noopener\">WhatsApp</a> (+229 01 97 89 42 20) ou envoyez un e-mail à <a class=\"font-bold text-indigo underline\" href=\"mailto:contact@beninsynergieplus.org\">contact@beninsynergieplus.org</a>.</p> </div> </div> <div class=\"reveal rounded-card-lg bg-lilac p-6 sm:p-10\"> <h3>Formulaire d’adhésion</h3> <form class=\"mt-6 grid gap-5\" action=\"mailto:contact@beninsynergieplus.org\" method=\"post\" enctype=\"text/plain\" data-mailto=\"contact@beninsynergieplus.org\" data-subject=\"Demande d’adhésion à BESYP\" novalidate> <div class=\"grid gap-5 sm:grid-cols-2\"> <div class=\"field\"><label for=\"prenom\">Prénom <span class=\"text-violet\" aria-hidden=\"true\">*</span></label><input class=\"input\" id=\"prenom\" name=\"Prénom\" type=\"text\" autocomplete=\"given-name\" required></div> <div class=\"field\"><label for=\"nom\">Nom <span class=\"text-violet\" aria-hidden=\"true\">*</span></label><input class=\"input\" id=\"nom\" name=\"Nom\" type=\"text\" autocomplete=\"family-name\" required></div> <div class=\"field\"><label for=\"email\">E-mail <span class=\"text-violet\" aria-hidden=\"true\">*</span></label><input class=\"input\" id=\"email\" name=\"E-mail\" type=\"email\" autocomplete=\"email\" required></div> <div class=\"field\"><label for=\"tel\">Téléphone</label><input class=\"input\" id=\"tel\" name=\"Téléphone\" type=\"tel\" autocomplete=\"tel\"></div> <div class=\"field sm:col-span-2\"><label for=\"profession\">Profession</label><input class=\"input\" id=\"profession\" name=\"Profession\" type=\"text\" autocomplete=\"organization-title\"></div> </div> <fieldset class=\"field grid gap-5 sm:grid-cols-2\"> <legend class=\"text-lg font-extrabold\">Adresse complète</legend> <div class=\"field\"><label for=\"adresse\">Adresse</label><input class=\"input\" id=\"adresse\" name=\"Adresse\" type=\"text\" autocomplete=\"street-address\"></div> <div class=\"field\"><label for=\"ville\">Ville</label><input class=\"input\" id=\"ville\" name=\"Ville\" type=\"text\" autocomplete=\"address-level2\"></div> </fieldset> <fieldset class=\"field\"> <legend class=\"text-lg font-extrabold\">Centres d’intérêt</legend> <div class=\"mt-2 grid gap-3 sm:grid-cols-2\"> <label class=\"choice\"><input type=\"checkbox\" name=\"Centres d’intérêt\" value=\"Santé, bien-être et prévention VIH\"> Santé, bien-être et prévention VIH</label> <label class=\"choice\"><input type=\"checkbox\" name=\"Centres d’intérêt\" value=\"Plaidoyer et droits humains\"> Plaidoyer et droits humains</label> <label class=\"choice\"><input type=\"checkbox\" name=\"Centres d’intérêt\" value=\"Protection et lutte contre les VBG\"> Protection et lutte contre les VBG</label> <label class=\"choice\"><input type=\"checkbox\" name=\"Centres d’intérêt\" value=\"Leadership, formation et autonomisation\"> Leadership, formation et autonomisation</label> </div> </fieldset> <div class=\"field\"><label for=\"competences\">Compétences particulières</label><textarea class=\"input\" id=\"competences\" name=\"Compétences particulières\" rows=\"3\"></textarea></div> <div class=\"field\"><label for=\"motivations\">Motivations pour rejoindre l’association <span class=\"text-violet\" aria-hidden=\"true\">*</span></label><textarea class=\"input\" id=\"motivations\" name=\"Motivations\" rows=\"4\" required></textarea></div> <div class=\"field\"><label for=\"experience\">Expérience associative antérieure</label><textarea class=\"input\" id=\"experience\" name=\"Expérience associative antérieure\" rows=\"3\"></textarea></div> <p class=\"text-sm text-muted\"><span class=\"text-violet\" aria-hidden=\"true\">*</span> Champs obligatoires. Ce formulaire n’enregistre rien sur ce site : il prépare un e-mail adressé à BESYP, que vous relisez et envoyez depuis votre messagerie.</p> <div> <button class=\"btn btn-violet\" type=\"submit\"><svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"></rect><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"></path></svg> Je deviens membre</button> <p class=\"mt-3 text-sm font-bold text-ink\" role=\"status\" aria-live=\"polite\" data-status></p> </div> </form> </div> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "+229 01 96 53 66 00",
+                        "href": "tel:+2290196536600"
+                    },
+                    {
+                        "label": "WhatsApp",
+                        "href": "https://wa.me/2290197894220"
+                    },
+                    {
+                        "label": "contact@beninsynergieplus.org",
+                        "href": "mailto:contact@beninsynergieplus.org"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "membership.section.03",
+            "type": "support",
+            "anchor": null,
+            "variant": "band-mint",
+            "position": 3,
+            "is_visible": true,
+            "data": {
+                "heading": "Soutenez notre combat",
+                "text": "Passez à l’action Soutenez notre combat Chaque contribution compte. Votre soutien nous permet de maintenir nos espaces sécurisés, d’offrir une prise en charge médicale sans jugement et de secourir les victimes de violences et de rejet familial. Ensemble, bâtissons un Bénin plus juste et inclusif. Faire un don Devenir membre Soutenir l’urgenceAssistance psychologique, juridique et médicale immédiate, kits de dépistage VIH. Financer nos actionsCampagnes contre les stéréotypes, dépistage démédicalisé, plaidoyer politique. Rejoindre le mouvementPair-éducation, causeries, groupes de parole, espaces sûrs pour la jeunesse.",
+                "html": "<div class=\"container grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center\"> <div class=\"reveal\"> <p class=\"eyebrow\">Passez à l’action</p> <h2 id=\"titre-soutien\" class=\"mt-3\">Soutenez notre combat</h2> <p class=\"mt-5 text-lg\">Chaque contribution compte. Votre soutien nous permet de maintenir nos espaces sécurisés, d’offrir une prise en charge médicale sans jugement et de secourir les victimes de violences et de rejet familial. Ensemble, bâtissons un Bénin plus juste et inclusif.</p> <div class=\"mt-8 flex flex-wrap gap-3\"> <a class=\"btn btn-ink\" href=\"faire-un-don.html\"><svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"></path></svg> Faire un don</a> <a class=\"btn btn-white\" href=\"devenir-membre.html\"><svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg> Devenir membre</a> </div> </div> <ul class=\"grid gap-4 sm:grid-cols-3 lg:grid-cols-1\"> <li class=\"reveal rounded-card bg-white p-5 shadow-soft\"><h3 class=\"text-lg\">Soutenir l’urgence</h3><p class=\"mt-1 text-sm text-muted\">Assistance psychologique, juridique et médicale immédiate, kits de dépistage VIH.</p></li> <li class=\"reveal rounded-card bg-night p-5 text-white\"><h3 class=\"text-lg\">Financer nos actions</h3><p class=\"mt-1 text-sm text-muted-night\">Campagnes contre les stéréotypes, dépistage démédicalisé, plaidoyer politique.</p></li> <li class=\"reveal rounded-card bg-sun p-5\"><h3 class=\"text-lg\">Rejoindre le mouvement</h3><p class=\"mt-1 text-sm\">Pair-éducation, causeries, groupes de parole, espaces sûrs pour la jeunesse.</p></li> </ul> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Faire un don",
+                        "href": "faire-un-don.html"
+                    },
+                    {
+                        "label": "Devenir membre",
+                        "href": "devenir-membre.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "membership.section.04",
+            "type": "contact_band",
+            "anchor": "contact",
+            "variant": "band-rose",
+            "position": 4,
+            "is_visible": true,
+            "data": {
+                "heading": "Contactez BESYP",
+                "text": "Nous joindre Contactez BESYP Une question, un témoignage, un partenariat ? Écrivez-nous ou appelez-nous : nous vous répondrons dès que possible. SiègeAbomey-Calavi, quartier Djadjo, troisième rue à gauche après le bar Maestro (le bar Maestro est à 300 m du bar « Chez Arès ») Téléphone+229 01 96 53 66 00+229 01 97 89 42 20 (WhatsApp) E-mailcontact@beninsynergieplus.org Réseaux sociaux",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-2xl\"> <p class=\"eyebrow text-violet\">Nous joindre</p> <h2 id=\"titre-contact\" class=\"mt-3\">Contactez BESYP</h2> <p class=\"mt-4 text-lg text-muted\">Une question, un témoignage, un partenariat ? Écrivez-nous ou appelez-nous : nous vous répondrons dès que possible.</p> </div> <ul class=\"mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4\"> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-violet text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg></span><h3 class=\"text-lg\">Siège</h3><p class=\"mt-1 text-sm text-muted\">Abomey-Calavi, quartier Djadjo, troisième rue à gauche après le bar Maestro (le bar Maestro est à 300 m du bar « Chez Arès »)</p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-indigo text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg></span><h3 class=\"text-lg\">Téléphone</h3><p class=\"mt-1 text-sm\"><a class=\"font-bold text-indigo underline\" href=\"tel:+2290196536600\">+229 01 96 53 66 00</a><br><a class=\"font-bold text-indigo underline\" href=\"https://wa.me/2290197894220\" rel=\"noopener\">+229 01 97 89 42 20 (WhatsApp)</a></p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-night text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"></rect><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"></path></svg></span><h3 class=\"text-lg\">E-mail</h3><p class=\"mt-1 text-[.8125rem] [overflow-wrap:anywhere]\"><a class=\"font-bold text-indigo underline\" href=\"mailto:contact@beninsynergieplus.org\">contact@beninsynergieplus.org</a></p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-sun text-night\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3 class=\"text-lg\">Réseaux sociaux</h3><ul class=\"mt-2 flex gap-2\"> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://www.facebook.com/besypbenin\" rel=\"noopener\" aria-label=\"BESYP sur Facebook\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z\"></path></svg></a></li> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://www.linkedin.com/company/benin-synergie-plus/\" rel=\"noopener\" aria-label=\"BESYP sur LinkedIn\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z\"></path><rect width=\"4\" height=\"12\" x=\"2\" y=\"9\"></rect><circle cx=\"4\" cy=\"4\" r=\"2\"></circle></svg></a></li> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://x.com/BESYP1\" rel=\"noopener\" aria-label=\"BESYP sur X\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 4l11.7 16H20L8.3 4z\"></path><path d=\"M4 20l6.8-6.8M13.2 10.8 20 4\"></path></svg></a></li> </ul></li> </ul> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "+229 01 96 53 66 00",
+                        "href": "tel:+2290196536600"
+                    },
+                    {
+                        "label": "+229 01 97 89 42 20 (WhatsApp)",
+                        "href": "https://wa.me/2290197894220"
+                    },
+                    {
+                        "label": "contact@beninsynergieplus.org",
+                        "href": "mailto:contact@beninsynergieplus.org"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://www.facebook.com/besypbenin"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://www.linkedin.com/company/benin-synergie-plus/"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://x.com/BESYP1"
+                    }
+                ]
+            }
+        }
+    ],
+    "donate": [
+        {
+            "source_key": "donate.section.01",
+            "type": "page_hero",
+            "anchor": null,
+            "variant": null,
+            "position": 1,
+            "is_visible": true,
+            "data": {
+                "heading": "Faire un don",
+                "text": "Accueil/Faire un don Faire un don Chaque contribution, quelle que soit son importance, nous permet d’agir concrètement sur le terrain.",
+                "html": "<div class=\"stripes stripes-thin bottom-6 hidden sm:block\" aria-hidden=\"true\"></div> <div class=\"container relative z-10\"> <nav aria-label=\"Fil d’Ariane\" class=\"mb-6 text-muted-night\"><ol class=\"flex flex-wrap items-center gap-x-3 gap-y-1 text-sm\"><li><a class=\"underline decoration-white/30 hover:decoration-white\" href=\"index.html\">Accueil</a></li><li aria-hidden=\"true\">/</li><li aria-current=\"page\" class=\"font-bold text-white\">Faire un don</li></ol></nav> <div class=\"grid items-end gap-10 lg:grid-cols-[1.4fr_1fr]\"> <div> <h1 id=\"titre-page\" class=\"max-w-[18ch] text-white sm:max-w-[22ch]\">Faire un don</h1> <p class=\"mt-5 max-w-[56ch] text-lg text-muted-night sm:text-xl\">Chaque contribution, quelle que soit son importance, nous permet d’agir concrètement sur le terrain.</p> </div> </div> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Accueil",
+                        "href": "index.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "donate.section.02",
+            "type": "form_embed",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 2,
+            "is_visible": true,
+            "data": {
+                "heading": "Votre don fait la différence",
+                "text": "Soutenez nos actions et nos causes Votre don fait la différence Chaque contribution, quelle que soit son importance, nous permet d’agir concrètement sur le terrain et de soutenir les familles dans le besoin. Un reçu fiscal vous est délivré pour votre don. Nous ne partageons jamais vos coordonnées avec qui que ce soit. À quoi servent les dons ? Une assistance psychologique, juridique et médicale immédiate aux victimes de VBG et de rejet familial. Des kits de dépistage du VIH. Nos campagnes de déconstruction des stéréotypes, nos descentes sur le terrain et notre plaidoyer politique. Comment payer votre don ? BESYP accepte quatre modes de paiement : Mobile Money Virement bancaire PayPal Espèces (cash) Pour recevoir les coordonnées de paiement correspondant à votre choix, écrivez-nous ou appelez-nous : nous vous répondons personnellement. WhatsApp Appeler E-mail Formulaire de don Prénom * Nom * Adresse e-mail * Comment souhaitez-vous payer votre don ? * Mobile Money Virement bancaire PayPal Espèces (cash) Montant du don * 20 $ 30 $ 50 $ 70 $ 100 $ Autre Veuillez indiquer le montant personnalisé Comment avez-vous connu l’association ? * Champs obligatoires. Ce formulaire n’enregistre rien sur ce site et ne prélève aucun paiement : il prépare un e-mail adressé à BESYP, qui vous répondra avec les coordonnées de paiement. Faire un don maintenant",
+                "html": "<div class=\"container grid gap-12 lg:grid-cols-[.85fr_1.15fr]\"> <div class=\"reveal\"> <p class=\"eyebrow text-violet\">Soutenez nos actions et nos causes</p> <h2 id=\"titre-don\" class=\"mt-3\">Votre don fait la différence</h2> <p class=\"mt-5 text-lg text-muted\">Chaque contribution, quelle que soit son importance, nous permet d’agir concrètement sur le terrain et de soutenir les familles dans le besoin. Un reçu fiscal vous est délivré pour votre don. Nous ne partageons jamais vos coordonnées avec qui que ce soit.</p> <h3 class=\"mt-10 text-xl\">À quoi servent les dons ?</h3> <ul class=\"tick mt-4 grid gap-2 text-muted\"> <li>Une assistance psychologique, juridique et médicale immédiate aux victimes de VBG et de rejet familial.</li> <li>Des kits de dépistage du VIH.</li> <li>Nos campagnes de déconstruction des stéréotypes, nos descentes sur le terrain et notre plaidoyer politique.</li> </ul> <div class=\"mt-10 rounded-card-lg bg-night p-6 text-white sm:p-8 on-dark\"> <h3 class=\"text-xl text-white\">Comment payer votre don ?</h3> <p class=\"mt-2 text-muted-night\">BESYP accepte quatre modes de paiement :</p> <ul class=\"mt-4 grid gap-2 sm:grid-cols-2\"> <li class=\"rounded-2xl bg-night-2 px-4 py-3 font-bold\">Mobile Money</li> <li class=\"rounded-2xl bg-night-2 px-4 py-3 font-bold\">Virement bancaire</li> <li class=\"rounded-2xl bg-night-2 px-4 py-3 font-bold\">PayPal</li> <li class=\"rounded-2xl bg-night-2 px-4 py-3 font-bold\">Espèces (cash)</li> </ul> <p class=\"mt-5 text-muted-night\">Pour recevoir les coordonnées de paiement correspondant à votre choix, écrivez-nous ou appelez-nous : nous vous répondons personnellement.</p> <div class=\"mt-5 flex flex-wrap gap-3\"> <a class=\"btn btn-sun\" href=\"https://wa.me/2290197894220\" rel=\"noopener\"><svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\"></path></svg> WhatsApp</a> <a class=\"btn btn-line\" href=\"tel:+2290196536600\"><svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg> Appeler</a> <a class=\"btn btn-line\" href=\"mailto:contact@beninsynergieplus.org\"><svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"></rect><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"></path></svg> E-mail</a> </div> </div> </div> <div class=\"reveal rounded-card-lg bg-rose-50 p-6 sm:p-10\"> <h3>Formulaire de don</h3> <form class=\"mt-6 grid gap-5\" action=\"mailto:contact@beninsynergieplus.org\" method=\"post\" enctype=\"text/plain\" data-mailto=\"contact@beninsynergieplus.org\" data-subject=\"Intention de don à BESYP\" novalidate> <div class=\"grid gap-5 sm:grid-cols-2\"> <div class=\"field\"><label for=\"prenom\">Prénom <span class=\"text-violet\" aria-hidden=\"true\">*</span></label><input class=\"input\" id=\"prenom\" name=\"Prénom\" type=\"text\" autocomplete=\"given-name\" required></div> <div class=\"field\"><label for=\"nom\">Nom <span class=\"text-violet\" aria-hidden=\"true\">*</span></label><input class=\"input\" id=\"nom\" name=\"Nom\" type=\"text\" autocomplete=\"family-name\" required></div> <div class=\"field sm:col-span-2\"><label for=\"email\">Adresse e-mail <span class=\"text-violet\" aria-hidden=\"true\">*</span></label><input class=\"input\" id=\"email\" name=\"E-mail\" type=\"email\" autocomplete=\"email\" required></div> </div> <fieldset class=\"field\"> <legend class=\"text-lg font-extrabold\">Comment souhaitez-vous payer votre don ? <span class=\"text-violet\" aria-hidden=\"true\">*</span></legend> <div class=\"mt-2 grid gap-3 sm:grid-cols-2\"> <label class=\"choice\"><input type=\"radio\" name=\"Mode de paiement\" value=\"Mobile Money\" required> Mobile Money</label> <label class=\"choice\"><input type=\"radio\" name=\"Mode de paiement\" value=\"Virement bancaire\"> Virement bancaire</label> <label class=\"choice\"><input type=\"radio\" name=\"Mode de paiement\" value=\"PayPal\"> PayPal</label> <label class=\"choice\"><input type=\"radio\" name=\"Mode de paiement\" value=\"Espèces (cash)\"> Espèces (cash)</label> </div> </fieldset> <fieldset class=\"field\"> <legend class=\"text-lg font-extrabold\">Montant du don <span class=\"text-violet\" aria-hidden=\"true\">*</span></legend> <div class=\"mt-2 grid grid-cols-3 gap-3 sm:grid-cols-6\"> <label class=\"choice justify-center\"><input type=\"radio\" name=\"Montant\" value=\"20 $\" required> 20 $</label> <label class=\"choice justify-center\"><input type=\"radio\" name=\"Montant\" value=\"30 $\"> 30 $</label> <label class=\"choice justify-center\"><input type=\"radio\" name=\"Montant\" value=\"50 $\"> 50 $</label> <label class=\"choice justify-center\"><input type=\"radio\" name=\"Montant\" value=\"70 $\"> 70 $</label> <label class=\"choice justify-center\"><input type=\"radio\" name=\"Montant\" value=\"100 $\"> 100 $</label> <label class=\"choice justify-center\"><input type=\"radio\" name=\"Montant\" value=\"Autre montant\" data-other> Autre</label> </div> <div class=\"field mt-3\" data-other-field hidden><label for=\"autre\">Veuillez indiquer le montant personnalisé</label><input class=\"input\" id=\"autre\" name=\"Montant personnalisé\" type=\"text\" inputmode=\"decimal\"></div> </fieldset> <div class=\"field\"><label for=\"connu\">Comment avez-vous connu l’association ?</label><input class=\"input\" id=\"connu\" name=\"Comment avez-vous connu l’association\" type=\"text\"></div> <p class=\"text-sm text-muted\"><span class=\"text-violet\" aria-hidden=\"true\">*</span> Champs obligatoires. Ce formulaire n’enregistre rien sur ce site et ne prélève aucun paiement : il prépare un e-mail adressé à BESYP, qui vous répondra avec les coordonnées de paiement.</p> <div> <button class=\"btn btn-ink\" type=\"submit\"><svg class=\"icon !h-5 !w-5\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"></path></svg> Faire un don maintenant</button> <p class=\"mt-3 text-sm font-bold text-ink\" role=\"status\" aria-live=\"polite\" data-status></p> </div> </form> </div> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "WhatsApp",
+                        "href": "https://wa.me/2290197894220"
+                    },
+                    {
+                        "label": "Appeler",
+                        "href": "tel:+2290196536600"
+                    },
+                    {
+                        "label": "E-mail",
+                        "href": "mailto:contact@beninsynergieplus.org"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "donate.section.03",
+            "type": "cards_grid",
+            "anchor": null,
+            "variant": "band-lilac",
+            "position": 3,
+            "is_visible": true,
+            "data": {
+                "heading": "Donnez de votre temps et de votre voix",
+                "text": "Autres façons d’aider Donnez de votre temps et de votre voix Rejoindre le mouvement Devenez pair-éducateur, participez à nos causeries éducatives et à nos groupes de parole. Devenir membre Devenir partenaire Vos financements soutiennent nos campagnes, notre dépistage démédicalisé et notre plaidoyer politique. Nous contacter",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-3xl\"> <p class=\"eyebrow text-violet\">Autres façons d’aider</p> <h2 id=\"titre-autres\" class=\"mt-3\">Donnez de votre temps et de votre voix</h2> </div> <div class=\"mt-10 grid gap-5 md:grid-cols-2\"> <article class=\"reveal rounded-card-lg bg-white p-7 shadow-soft sm:p-9\"> <h3>Rejoindre le mouvement</h3> <p class=\"mt-3 text-muted\">Devenez pair-éducateur, participez à nos causeries éducatives et à nos groupes de parole.</p> <a class=\"btn btn-violet mt-6\" href=\"devenir-membre.html\">Devenir membre</a> </article> <article class=\"reveal rounded-card-lg bg-sun p-7 sm:p-9\"> <h3>Devenir partenaire</h3> <p class=\"mt-3\">Vos financements soutiennent nos campagnes, notre dépistage démédicalisé et notre plaidoyer politique.</p> <a class=\"btn btn-ink mt-6\" href=\"index.html#contact\">Nous contacter</a> </article> </div> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Devenir membre",
+                        "href": "devenir-membre.html"
+                    },
+                    {
+                        "label": "Nous contacter",
+                        "href": "index.html#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "donate.section.04",
+            "type": "contact_band",
+            "anchor": "contact",
+            "variant": "band-rose",
+            "position": 4,
+            "is_visible": true,
+            "data": {
+                "heading": "Contactez BESYP",
+                "text": "Nous joindre Contactez BESYP Une question, un témoignage, un partenariat ? Écrivez-nous ou appelez-nous : nous vous répondrons dès que possible. SiègeAbomey-Calavi, quartier Djadjo, troisième rue à gauche après le bar Maestro (le bar Maestro est à 300 m du bar « Chez Arès ») Téléphone+229 01 96 53 66 00+229 01 97 89 42 20 (WhatsApp) E-mailcontact@beninsynergieplus.org Réseaux sociaux",
+                "html": "<div class=\"container\"> <div class=\"reveal max-w-2xl\"> <p class=\"eyebrow text-violet\">Nous joindre</p> <h2 id=\"titre-contact\" class=\"mt-3\">Contactez BESYP</h2> <p class=\"mt-4 text-lg text-muted\">Une question, un témoignage, un partenariat ? Écrivez-nous ou appelez-nous : nous vous répondrons dès que possible.</p> </div> <ul class=\"mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4\"> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-violet text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg></span><h3 class=\"text-lg\">Siège</h3><p class=\"mt-1 text-sm text-muted\">Abomey-Calavi, quartier Djadjo, troisième rue à gauche après le bar Maestro (le bar Maestro est à 300 m du bar « Chez Arès »)</p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-indigo text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg></span><h3 class=\"text-lg\">Téléphone</h3><p class=\"mt-1 text-sm\"><a class=\"font-bold text-indigo underline\" href=\"tel:+2290196536600\">+229 01 96 53 66 00</a><br><a class=\"font-bold text-indigo underline\" href=\"https://wa.me/2290197894220\" rel=\"noopener\">+229 01 97 89 42 20 (WhatsApp)</a></p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-night text-white\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"></rect><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"></path></svg></span><h3 class=\"text-lg\">E-mail</h3><p class=\"mt-1 text-[.8125rem] [overflow-wrap:anywhere]\"><a class=\"font-bold text-indigo underline\" href=\"mailto:contact@beninsynergieplus.org\">contact@beninsynergieplus.org</a></p></li> <li class=\"reveal rounded-card bg-white p-6 shadow-soft\"><span class=\"mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-sun text-night\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"></path></svg></span><h3 class=\"text-lg\">Réseaux sociaux</h3><ul class=\"mt-2 flex gap-2\"> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://www.facebook.com/besypbenin\" rel=\"noopener\" aria-label=\"BESYP sur Facebook\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z\"></path></svg></a></li> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://www.linkedin.com/company/benin-synergie-plus/\" rel=\"noopener\" aria-label=\"BESYP sur LinkedIn\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z\"></path><rect width=\"4\" height=\"12\" x=\"2\" y=\"9\"></rect><circle cx=\"4\" cy=\"4\" r=\"2\"></circle></svg></a></li> <li><a class=\"inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-line text-indigo hover:bg-lilac\" href=\"https://x.com/BESYP1\" rel=\"noopener\" aria-label=\"BESYP sur X\"><svg class=\"icon\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 4l11.7 16H20L8.3 4z\"></path><path d=\"M4 20l6.8-6.8M13.2 10.8 20 4\"></path></svg></a></li> </ul></li> </ul> </div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "+229 01 96 53 66 00",
+                        "href": "tel:+2290196536600"
+                    },
+                    {
+                        "label": "+229 01 97 89 42 20 (WhatsApp)",
+                        "href": "https://wa.me/2290197894220"
+                    },
+                    {
+                        "label": "contact@beninsynergieplus.org",
+                        "href": "mailto:contact@beninsynergieplus.org"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://www.facebook.com/besypbenin"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://www.linkedin.com/company/benin-synergie-plus/"
+                    },
+                    {
+                        "label": "",
+                        "href": "https://x.com/BESYP1"
+                    }
+                ]
+            }
+        }
+    ],
+    "not_found": [
+        {
+            "source_key": "not_found.section.01",
+            "type": "page_hero",
+            "anchor": null,
+            "variant": null,
+            "position": 1,
+            "is_visible": true,
+            "data": {
+                "heading": "Page introuvable",
+                "text": "Page introuvable Accueil",
+                "html": "<div class=\"container\"><h1>Page introuvable</h1> <nav class=\"crumbs\" aria-label=\"Fil d'Ariane\"><a href=\"index.html\">Accueil</a></nav></div><span class=\"rainbow-end\" aria-hidden=\"true\"></span><span class=\"wave-end\" aria-hidden=\"true\"></span>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Accueil",
+                        "href": "index.html"
+                    }
+                ]
+            }
+        },
+        {
+            "source_key": "not_found.section.02",
+            "type": "rich_text",
+            "anchor": null,
+            "variant": "band-white",
+            "position": 2,
+            "is_visible": true,
+            "data": {
+                "heading": "",
+                "text": "Cette page n’existe pas ou a été déplacée.Retour à l’accueil",
+                "html": "<div class=\"container center\"><p style=\"font-size:1.1rem\">Cette page n’existe pas ou a été déplacée.</p><p style=\"margin-top:24px\"><a class=\"btn btn-leaf\" href=\"index.html\">Retour à l’accueil <svg class=\"\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 6 6 6-6 6\"></path></svg></a></p></div>",
+                "images": [],
+                "links": [
+                    {
+                        "label": "Retour à l’accueil",
+                        "href": "index.html"
+                    }
+                ]
+            }
+        }
+    ]
+}

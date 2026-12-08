@@ -10,11 +10,11 @@ use Illuminate\Support\Facades\Cache;
  */
 class Setting extends Model
 {
-    protected $fillable = ['key', 'value', 'group', 'label', 'is_open_question'];
+    protected $fillable = ['key', 'value', 'type', 'is_public', 'group', 'label', 'is_open_question'];
 
     protected function casts(): array
     {
-        return ['value' => 'json', 'is_open_question' => 'boolean'];
+        return ['value' => 'json', 'is_open_question' => 'boolean', 'is_public' => 'boolean'];
     }
 
     protected static function booted(): void

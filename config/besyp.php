@@ -81,6 +81,11 @@ return [
         'consent_key' => 'besyp-cookies',
     ],
 
+    // Import du contenu du site statique (commandes besyp:extract-static et besyp:import-content)
+    'static_source' => env('BESYP_STATIC_SOURCE', base_path('../besyp-refonte')),
+    'content_data_path' => database_path('seeders/data'),
+    'articles_path' => database_path('content/articles'),
+
     // Devise des dons (aucune passerelle en phase 0)
     'currency' => 'XOF',
 

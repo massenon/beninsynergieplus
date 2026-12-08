@@ -606,3 +606,6 @@ Création du premier super-administrateur : **pas de seeder** (commande interact
 - **Articles (D-11)** : `articles` (slug unique, titre, chapô, corps assaini, `category_id`, image, `meta_title`, `meta_description`, `status`, `published_at`) et `article_categories`.
 - **Conservation (D-08)** : `settings` `retention.*` = `null` (illimitée) ; `retention_until` reste NULL ; aucune purge automatique ; risque légal : DECISIONS.md.
 - **Chiffres (D-10)** : clés `stats.members_count`, `stats.associations_count`, `stats.founded_year`, `stats.partners_count` (Q-CHIFFRES close le 2026-12-08 : 50 associations, création 2010 ; `is_open_question` = faux).
+
+## 12. État de la phase 2 (8 décembre 2026)
+Schéma complet migré (42 tables, 21 migrations datées `2026_12_08_2xx000_*`, contraintes CHECK dans `…220000_add_check_constraints`). Écarts documentés dans DECISIONS.md **ADR-24** (donations, fonds, attestations, journal, catégories/étiquettes, profils et cotisations des membres, associations membres ; colonnes ajoutées `media.directory`, `programs.subtitle/items`, `stats.computed_from`, `posters.label`, `pages.robots` de 120 caractères). Les JSON d'import sont dans `database/seeders/data/` (`php artisan besyp:extract-static`, `--check` en CI) et s'importent avec `php artisan besyp:import-content`.

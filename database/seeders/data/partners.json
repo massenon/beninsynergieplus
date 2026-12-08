@@ -1,0 +1,58 @@
+[
+    {
+        "source_key": "partner.part-1",
+        "name": "ROAJELF Bénin, Réseau ouest-africain des jeunes femmes leaders",
+        "category": null,
+        "logo_media": "site/part-1",
+        "position": 1,
+        "is_visible": true
+    },
+    {
+        "source_key": "partner.part-2",
+        "name": "Plan International, partenaire du projet de prévention du VIH/SIDA",
+        "category": null,
+        "logo_media": "site/part-2",
+        "position": 2,
+        "is_visible": true
+    },
+    {
+        "source_key": "partner.part-3",
+        "name": "Pouvoir des Fiertés",
+        "category": null,
+        "logo_media": "site/part-3",
+        "position": 3,
+        "is_visible": true
+    },
+    {
+        "source_key": "partner.part-4",
+        "name": "Association des blogueurs du Bénin (ABBénin)",
+        "category": null,
+        "logo_media": "site/part-4",
+        "position": 4,
+        "is_visible": true
+    },
+    {
+        "source_key": "partner.part-5",
+        "name": "Programme Right Here Right Now et de Rutgers",
+        "category": null,
+        "logo_media": "site/part-5",
+        "position": 5,
+        "is_visible": true
+    },
+    {
+        "source_key": "partner.part-6",
+        "name": "Programme Right Here Right Now",
+        "category": null,
+        "logo_media": "site/part-6",
+        "position": 6,
+        "is_visible": true
+    },
+    {
+        "source_key": "partner.part-7",
+        "name": "Association béninoise pour la promotion de la famille (ABPF)",
+        "category": null,
+        "logo_media": "site/part-7",
+        "position": 7,
+        "is_visible": true
+    }
+]

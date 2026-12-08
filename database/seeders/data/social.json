@@ -1,0 +1,26 @@
+[
+    {
+        "source_key": "social.facebook",
+        "network": "facebook",
+        "label": "BESYP sur Facebook",
+        "url": "https://www.facebook.com/",
+        "position": 1,
+        "is_visible": false
+    },
+    {
+        "source_key": "social.linkedin",
+        "network": "linkedin",
+        "label": "BESYP sur LinkedIn",
+        "url": "https://www.linkedin.com/",
+        "position": 2,
+        "is_visible": false
+    },
+    {
+        "source_key": "social.x",
+        "network": "x",
+        "label": "BESYP sur X",
+        "url": "https://x.com/",
+        "position": 3,
+        "is_visible": false
+    }
+]
