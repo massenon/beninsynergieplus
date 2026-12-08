@@ -1,0 +1,55 @@
+<?php
+
+namespace App\Providers;
+
+use App\Http\Middleware\EnsureAdministrator;
+use App\Http\Middleware\EnsureTwoFactor;
+use App\Http\Middleware\NoIndex;
+use App\Http\Middleware\SessionPolicy;
+use Illuminate\Cache\RateLimiting\Limit;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Gate;
+use Illuminate\Support\Facades\RateLimiter;
+use Illuminate\Support\Facades\URL;
+use Illuminate\Support\ServiceProvider;
+use Illuminate\Validation\Rules\Password;
+use Livewire\Livewire;
+
+class AppServiceProvider extends ServiceProvider
+{
+    public function register(): void
+    {
+        //
+    }
+
+    public function boot(): void
+    {
+        if ($this->app->isProduction()) {
+            URL::forceScheme('https');
+        }
+
+        // RP-02 : seul le super-administrateur est testé par son nom de rôle
+        Gate::before(fn ($user) => $user->hasRole('super-admin') ? true : null);
+
+        // Les requêtes Livewire (/livewire-xxx/update) rejouent ces middlewares de la page d'origine :
+        // sans cela, une session verrouillée ou un compte désactivé pourrait encore appeler des actions (RP-03, ADR-07).
+        Livewire::addPersistentMiddleware([EnsureAdministrator::class, EnsureTwoFactor::class, SessionPolicy::class, NoIndex::class]);
+
+        // Politique de mot de passe : 12 caractères, casse mixte, chiffre ; non compromis hors tests
+        Password::defaults(function () {
+            $rule = Password::min(12)->mixedCase()->numbers();
+
+            return $this->app->environment('testing', 'local') ? $rule : $rule->uncompromised();
+        });
+
+        // Limiteurs génériques des futurs formulaires (SECURITE_LOGIN §3) ; définis dès la phase 0
+        RateLimiter::for('password-confirm', fn (Request $r) => Limit::perMinute(5)->by('pc:'.($r->user()?->id ?: $r->ip())));
+        RateLimiter::for('invitation', fn (Request $r) => Limit::perMinute(10)->by('inv:'.$r->ip()));
+        RateLimiter::for('admin-api', fn (Request $r) => Limit::perMinute(240)->by($r->user()?->id ?: $r->ip()));
+        RateLimiter::for('membership', fn (Request $r) => [Limit::perHour(5)->by($r->ip())]);
+        RateLimiter::for('donation', fn (Request $r) => Limit::perHour(10)->by($r->ip()));
+        RateLimiter::for('contact', fn (Request $r) => Limit::perHour(5)->by($r->ip()));
+        RateLimiter::for('newsletter', fn (Request $r) => Limit::perHour(5)->by($r->ip()));
+        RateLimiter::for('consent', fn (Request $r) => Limit::perHour(30)->by($r->ip()));
+    }
+}

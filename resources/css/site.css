@@ -1,0 +1,22 @@
+/* Compléments propres à la version Laravel (hors feuilles reprises de besyp-refonte).
+   Remplace les attributs style="" du statique pour permettre style-src sans 'unsafe-inline'. */
+.rf .ft-gap{margin-top:16px}
+.rf .ft-gap-lg{margin-top:28px}
+[hidden]{display:none!important}
+.route-announcer{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+main:focus{outline:none}
+.err-text{font-size:1.1rem}
+.err-cta{margin-top:24px}
+
+/* Corrections de débordement propres à la version Laravel (hors feuilles reprises de besyp-refonte, aucun changement de style ailleurs).
+   Pied de page : les colonnes de la grille peuvent rétrécir (le formulaire de newsletter n'est plus rogné à 768 px). */
+.rf .ft > * { min-width: 0; }
+.rf .site-footer a, .rf .site-footer .small { overflow-wrap: anywhere; }
+/* En-tête entre 1024 et 1199 px : le logo ne s'écrase plus, la navigation se resserre pour tenir dans la fenêtre. */
+[data-site-chrome] > .container > a { flex: none; }
+@media (min-width: 64rem) and (max-width: 1199px) {
+  [data-site-chrome] > .container { gap: .5rem; }
+  [data-site-chrome] .nav-link { padding-inline: .4rem; font-size: .8rem; }
+  [data-site-chrome] .btn-sun { padding-inline: .9rem; margin-left: .1rem; font-size: .85rem; }
+  [data-site-chrome] picture img { width: 100px; }
+}

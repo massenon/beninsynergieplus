@@ -1,0 +1,35 @@
+<?php
+
+use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\NotificationController;
+use App\Http\Controllers\Admin\PingController;
+use App\Http\Controllers\Admin\TwoFactorSetupController;
+use App\Livewire\Admin\Account\Profile;
+use App\Livewire\Admin\Account\Sessions;
+use App\Livewire\Admin\Notifications\Index as NotificationsIndex;
+use App\Livewire\Admin\Roles\Index as RolesIndex;
+use App\Livewire\Admin\Users\Index as UsersIndex;
+use Illuminate\Support\Facades\Route;
+
+/*
+| Routes d'ADMINISTRATION. Groupe défini dans bootstrap/app.php :
+| web + auth + admin.only + two-factor.enforced + session.policy:admin + noindex ; préfixe « administration », noms « admin.* ».
+| Aucune écriture par GET : toute action d'écriture est POST/PUT/PATCH/DELETE (SL-01).
+*/
+Route::get('/', DashboardController::class)->name('dashboard');
+Route::post('/ping', PingController::class)->name('ping');
+
+// Mon compte
+Route::get('/compte', Profile::class)->name('account.profile');
+Route::get('/compte/sessions', Sessions::class)->name('account.sessions');
+Route::get('/securite/2fa', [TwoFactorSetupController::class, 'show'])->middleware('password.confirm')->name('two-factor.setup');
+
+// Notifications
+Route::get('/notifications', NotificationsIndex::class)->name('notifications.index');
+Route::get('/notifications/compteur', [NotificationController::class, 'count'])->name('notifications.count');
+Route::post('/notifications/tout-lire', [NotificationController::class, 'readAll'])->name('notifications.read-all');
+Route::post('/notifications/{id}/ouvrir', [NotificationController::class, 'open'])->name('notifications.open');
+
+// Utilisateurs et rôles
+Route::get('/utilisateurs', UsersIndex::class)->middleware('can:users.view')->name('users.index');
+Route::get('/roles', RolesIndex::class)->middleware('can:roles.view')->name('roles.index');

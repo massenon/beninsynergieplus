@@ -1,0 +1,24 @@
+@import 'sweetalert2/dist/sweetalert2.css';
+
+/* Toasts BESYP (TOAST_INSTRUCTION §2.2). Jetons repris de besyp-refonte. */
+.bsy-toast {
+    border-radius: 20px !important;
+    box-shadow: 0 10px 30px rgba(11, 11, 20, 0.18) !important;
+    font-family: Montserrat, system-ui, 'Segoe UI', Roboto, Arial, sans-serif !important;
+    color: #17132b !important;
+    background: #fff !important;
+    padding: 0.9rem 1.1rem !important;
+}
+.bsy-toast .swal2-title { font-size: 0.95rem; font-weight: 700; color: #17132b; }
+.bsy-toast .swal2-html-container { font-size: 0.875rem; color: #55506b; margin: 0.25rem 0 0; }
+.bsy-toast--success .swal2-icon { color: #0f8b6d; border-color: #0f8b6d; }
+.bsy-toast--success .swal2-success-line-tip, .bsy-toast--success .swal2-success-line-long { background-color: #0f8b6d; }
+.bsy-toast--success .swal2-success-ring { border-color: rgba(15, 139, 109, 0.3); }
+.bsy-toast--error .swal2-icon { color: #c8200e; border-color: #c8200e; }
+.bsy-toast--error .swal2-x-mark-line-left, .bsy-toast--error .swal2-x-mark-line-right { background-color: #c8200e; }
+.bsy-toast--warning .swal2-icon { color: #17132b; border-color: #ffbe05; }
+.bsy-toast--info .swal2-icon { color: #2b33c9; border-color: #2b33c9; }
+.swal2-container.swal2-top, .swal2-container.swal2-top-end { z-index: 2000; }
+.bsy-toast .swal2-close { min-width: 44px; min-height: 44px; color: #17132b; }
+@media (max-width: 767px) { .bsy-toast { width: calc(100vw - 32px) !important; } }
+@media (prefers-reduced-motion: reduce) { .bsy-toast .swal2-timer-progress-bar { display: none; } }

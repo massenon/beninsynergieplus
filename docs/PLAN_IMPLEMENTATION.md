@@ -1,0 +1,389 @@
+# PLAN_IMPLEMENTATION : plan de A à Z
+
+Projet **besyp-laravel** · Version 1.0 du 7 décembre 2026
+Références : [BRS](BRS.md), [PRD](PRD.md), [SRS](SRS.md), [FRS](FRS.md), [NFRS](NFRS.md), [BASE_DE_DONNEES](BASE_DE_DONNEES.md), [PLAN_DE_TESTS](PLAN_DE_TESTS.md), [STANDARDS_DEVELOPPEMENT](STANDARDS_DEVELOPPEMENT.md).
+
+## Sommaire
+
+1. [Principes d'exécution](#1-principes-dexécution)
+2. [Vue d'ensemble des phases](#2-vue-densemble-des-phases)
+3. [Phase 0 : Socle](#phase-0--socle-et-environnement)
+4. [Phase 1 : Authentification d'administration](#phase-1--authentification-dadministration)
+5. [Phase 2 : Modèles et migrations](#phase-2--modèles-et-migrations)
+6. [Phase 3 : Import des contenus](#phase-3--import-des-contenus)
+7. [Phase 4 : Site public à l'identique](#phase-4--site-public-à-lidentique)
+8. [Phase 5 : SEO](#phase-5--seo)
+9. [Phase 6 : Formulaires publics](#phase-6--formulaires-publics)
+10. [Phase 7 : Tableau de bord, socle et modules de contenu](#phase-7--tableau-de-bord-socle-et-modules-de-contenu)
+11. [Phase 8 : Tableau de bord, modules de relation et conformité](#phase-8--tableau-de-bord-modules-de-relation-et-conformité)
+12. [Phase 9 : Performance](#phase-9--performance)
+13. [Phase 10 : Accessibilité](#phase-10--accessibilité)
+14. [Phase 11 : Recette](#phase-11--recette)
+15. [Phase 12 : Durcissement et mise en production](#phase-12--durcissement-et-mise-en-production)
+16. [Phase 13 : Dépôts GitHub (à la fin)](#phase-13--dépôts-github-à-la-fin)
+17. [Definition of Done](#17-definition-of-done)
+18. [Risques et parades](#18-risques-et-parades)
+19. [Dépendances client et calendrier indicatif](#19-dépendances-client-et-calendrier-indicatif)
+20. [Table de correspondance phases / exigences](#20-table-de-correspondance-phases--exigences)
+
+---
+
+## 1. Principes d'exécution
+
+1. **Parité d'abord, fonctionnalités ensuite** : le rendu public est verrouillé par des tests automatiques dès la phase 4 ; toute évolution ultérieure ne doit pas les casser.
+2. **Tranches verticales testées** : chaque phase se termine par un livrable démontrable et des tests verts.
+3. **Sécurité et données personnelles dès le début** : chiffrement, Policies, journal, 2FA ne sont pas des « ajouts de fin de projet ».
+4. **Ne pas installer de paquet sans le consigner** : chaque dépendance ajoutée est notée dans un ADR court (nom, version, raison).
+5. **Vérifier avant d'utiliser** : les API de Livewire 4 (installé), Fortify, spatie sont lues dans la version installée avant usage (ADR-02).
+6. **Une branche courte par fonctionnalité, intégration continue obligatoire** ; la branche principale est toujours déployable en recette.
+7. **Les dépôts GitHub sont traités en phase 13** : rien n'est à préparer avant (décision du client).
+8. **Jamais de `migrate:fresh` ni de seeder destructif en production.**
+
+Durées : estimations en jours-personne pour une équipe de 2 développeurs (un plutôt front/Livewire, un plutôt back/sécurité) ; elles supposent les réponses du client aux questions bloquantes (§19).
+
+## 2. Vue d'ensemble des phases
+
+| Phase | Intitulé | Durée | Dépend de | Jalon |
+|---|---|---|---|---|
+| 0 | Socle et environnement | 4 j | | J1 |
+| 1 | Authentification d'administration | 6 j | 0 | J1 |
+| 2 | Modèles et migrations | 6 j | 0 | J2 |
+| 3 | Import des contenus | 7 j | 2 | J2 |
+| 4 | Site public à l'identique | 14 j | 3 | J2 |
+| 5 | SEO | 6 j | 4 | J3 |
+| 6 | Formulaires publics | 8 j | 2, 4 | J3 |
+| 7 | Tableau de bord : socle et contenu | 16 j | 1, 2 | J4 |
+| 8 | Tableau de bord : relation et conformité | 14 j | 6, 7 | J4 |
+| 9 | Performance | 5 j | 4 à 8 | J5 |
+| 10 | Accessibilité | 6 j | 4 à 8 | J5 |
+| 11 | Recette | 8 j | 9, 10 | J5 |
+| 12 | Durcissement et mise en production | 6 j | 11 | J6 |
+| 13 | Dépôts GitHub | 3 j | 12 | fin |
+| | **Total indicatif** | **≈ 109 j-p (≈ 12 à 14 semaines à 2 personnes avec parallélisme)** | | |
+
+Parallélisme possible : phases 1 et 2 ; 4 et 7 (après 2 et 3) ; 9 et 10.
+
+---
+
+## Phase 0 : Socle et environnement
+
+**Objectif** : un projet qui démarre, des outils de qualité et une CI, avec les dépendances installées et vérifiées.
+
+| Tâche | Détail |
+|---|---|
+| 0.1 | Vérifier le squelette (Laravel 13.45, PHP 8.3, Livewire 4.4, Vite 8, Tailwind 4, PHPUnit 12) ; consigner les versions dans un ADR |
+| 0.2 | Relever la documentation de la version installée de Livewire 4 : `wire:navigate`, `@persist`, attributs (`#[Locked]`, `#[Url]`, `#[Lazy]`), événements navigateur, options CSP d'Alpine, rechargement des scripts ; consigner les écarts avec Livewire 3 (ADR-02) |
+| 0.3 | Installer et configurer : Fortify, spatie/laravel-permission, spatie/laravel-activitylog, Intervention Image, Pest 4 (+ plugin Laravel), Larastan, SweetAlert2 (npm) ; `composer audit` ; ADR par paquet |
+| 0.4 | Configuration : `config/besyp.php`, fuseau, locale `fr`, `APP_URL`, session base de données, cache fichier, file base de données, journaux `daily`, Pint |
+| 0.5 | Structure de dossiers (SRS §4), règles d'architecture Pest (`arch()`), base de tests MySQL, `.env.example` sans secret |
+| 0.6 | CI (Pint, Larastan, Pest, `composer audit`, `npm audit`, build Vite, scan de secrets) |
+| 0.7 | Environnement de recette équivalent à la production (réponses Q-10) ; vérification des extensions PHP (gd/imagick, intl, sodium) |
+| 0.8 | Jeu d'outils de parité : projet Playwright (`tests/Parity`), serveur statique de `besyp-refonte` en lecture seule pour les références |
+| 0.9 | Gabarit de base : layout public vide avec Vite, polices, composant `<x-seo>` minimal ; layout admin vide |
+
+**Livrables** : dépôt qui construit, CI verte, ADR des versions et paquets, environnement de recette.
+**Définition de fin** : `composer install && npm ci && npm run build` sans erreur ; `php artisan test` vert (tests d'architecture inclus) ; la page `/up` répond.
+**Risques** : API de Livewire 4 différente des exemples en circulation (lecture de la version installée) ; extensions manquantes à l'hébergement (Q-10).
+
+## Phase 1 : Authentification d'administration
+
+**Objectif** : l'administration est inaccessible sans compte, 2FA et rôle ; aucun chemin d'inscription publique.
+
+| Tâche | Détail |
+|---|---|
+| 1.1 | Fortify : connexion, déconnexion, mot de passe oublié/réinitialisation, confirmation de mot de passe, 2FA (TOTP + codes de récupération) ; **inscription désactivée** ; vues Livewire au design admin |
+| 1.2 | Middleware : `two-factor.enforced`, `noindex` (X-Robots-Tag), `SecurityHeaders` (CSP en mode « report-only » d'abord), limitation de connexion, nouvelle connexion notifiée |
+| 1.3 | Modèle `User`, invitations (`user_invitations`), commande `besyp:create-admin` (interactive, aucun secret en dur), écran d'activation par lien signé |
+| 1.4 | spatie/permission : seeder des rôles et permissions (ROLES_ET_PERMISSIONS), Policies de base, middleware de permission |
+| 1.5 | Sessions en base, liste et révocation des sessions (écran ME) |
+| 1.6 | Journal : activitylog configuré, journal de sécurité (connexions, échecs, 2FA) |
+| 1.7 | Layout admin (LAYOUT_INSTRUCTION), toasts SweetAlert2 (TOAST_INSTRUCTION), page 403/419 |
+| 1.8 | Tests : Pest (routes admin protégées, 2FA obligatoire, limitation, invitation, mot de passe oublié sans énumération, session) |
+
+**Livrables** : connexion + 2FA fonctionnelle, invitation d'un utilisateur, layout admin vide, matrice rôle × route testée.
+**Définition de fin** : TP-SEC-AUTH vert ; aucun compte sans 2FA ne dépasse l'écran de configuration ; revue sécurité du flux d'authentification.
+**Risques** : verrouillage de tous les administrateurs (parade : 2 super-administrateurs, codes de récupération, commande de réinitialisation 2FA en ligne de commande).
+
+## Phase 2 : Modèles et migrations
+
+**Objectif** : le schéma complet de [BASE_DE_DONNEES](BASE_DE_DONNEES.md), modèles, enums, factories, relations.
+
+| Tâche | Détail |
+|---|---|
+| 2.1 | Migrations 01 à 30 dans l'ordre (BASE_DE_DONNEES §6), contraintes CHECK, index |
+| 2.2 | Modèles Eloquent avec casts (`encrypted`, enums, `array`), scopes `published()`, `visible()`, relations, `SoftDeletes` |
+| 2.3 | Enums (statuts, catégories, types de sections, modes de paiement, centres d'intérêt) |
+| 2.4 | Trait `HasSource` (colonnes `source_key`, `source_hash`, `edited_at`) et observateur qui renseigne `edited_at` à la première modification manuelle |
+| 2.5 | Trait `HasPersonalData` (empreinte d'e-mail, calcul de `retention_until`, anonymisation) |
+| 2.6 | Factories et seeders de démonstration (données factices, `@example.invalid`) |
+| 2.7 | Policies pour tous les modèles ; configuration de l'activitylog par modèle (clés seules pour les données personnelles) |
+| 2.8 | Tests : migrations montantes et descendantes, chiffrement vérifié en base brute, contraintes, relations, Policies |
+
+**Définition de fin** : `migrate:fresh --seed` (local) vert ; test « un dump de base ne contient aucun e-mail ni message en clair » vert.
+
+## Phase 3 : Import des contenus
+
+**Objectif** : tous les contenus du statique en base, de façon automatique, rejouable, sans doublon.
+
+| Tâche | Détail |
+|---|---|
+| 3.1 | Commande `besyp:extract-static` (PHP, `DOMDocument`) : découpage des 13 pages en sections, extraction des entités (événements, FAQ, équipe, partenaires, témoignages, chiffres, affiches, navigation, légal, redirections, paramètres, médias) vers `database/seeders/data/*.json` |
+| 3.2 | Mode `--check` (CI) comparant l'extraction courante aux JSON versionnés |
+| 3.3 | Seeders de BASE_DE_DONNEES §7.3, avec règles d'idempotence (`source_key`, `source_hash`, `edited_at`), rapport final |
+| 3.4 | Import des médias (110 fichiers, copie sans transformation, `alt` extrait, `title` proposé, licences `to_check`) |
+| 3.5 | Relecture humaine des JSON par l'éditeur du client (alt, titres d'images, textes, valeurs divergentes AN-01) et consignation des décisions |
+| 3.6 | Version 1 des documents légaux (texte validé) ; brouillon de version 2 |
+| 3.7 | Tests : seeder exécuté 2 fois = aucun changement ; modification manuelle préservée ; comptage par table ; texte importé identique au texte source (comparaison normalisée) |
+
+**Livrables** : base alimentée, JSON versionnés, rapport d'import, liste des avertissements.
+**Définition de fin** : TP-IMPORT vert ; 0 contenu du statique manquant (comparaison automatique des textes) ; liste des écarts d'import traitée ou consignée.
+**Risques** : extraction fragile (sections irrégulières) : écrire d'abord les tests sur les 13 pages ; deux familles de balisage (`build.py` / `besyp-site`) : tests séparés.
+
+## Phase 4 : Site public à l'identique
+
+**Objectif** : toutes les pages publiques rendues par Laravel, parité visuelle validée aux 4 largeurs.
+
+| Tâche | Détail |
+|---|---|
+| 4.1 | Copie **sans modification** des feuilles de `besyp-refonte` et de la feuille Tailwind compilée de `besyp-site` ; polices ; intégration Vite par gabarit |
+| 4.2 | Composants Blade de section (SRS-FE-02), `<x-picture>`, `<x-icon>`, `<x-link>` (`wire:navigate`), `<x-breadcrumb>`, `<x-band>` |
+| 4.3 | En-tête, pied de page, bandeau de cookies (composants Alpine, `@persist`), toasts, barre de progression |
+| 4.4 | Composants Alpine : slider (6,5 s, pause, accessibilité), menu mobile, défilement de l'équipe, révélation au défilement, FAQ (`details`), boîte de dialogue d'affiche |
+| 4.5 | Contrôleurs publics, `ContentReader` (objets de lecture, cache versionné), routes (SRS §5) ; pages accueil, Qui sommes-nous, Actions, Événements + 3 détails, Devenir membre et Faire un don (sans enregistrement : formulaires de la phase 6), pages légales, 404 |
+| 4.6 | Pages nouvelles : Contact (squelette), Actualités et affiches ; pages d'erreur 403/419/429/500/503 |
+| 4.7 | Typographie française (`nbsp`), liste des écarts acceptés (FRS §1.3) |
+| 4.8 | Tests de parité Playwright (TP-PAR) sur toutes les pages × 4 largeurs, états interactifs (menu, FAQ, bandeau, slider), comparaison de texte, de styles calculés, de liens ; test de navigation `wire:navigate` (titre, focus, scripts non dupliqués, console propre) |
+| 4.9 | Redirections `.html` et anciennes URL WordPress (en préparation de la phase 5) |
+
+**Livrables** : site public navigable, rapport de parité par page.
+**Définition de fin** : TP-PAR vert (écart ≤ 0,3 % par page et largeur) ; console JS sans erreur ni avertissement ; 0 lien cassé ; revue visuelle par le client sur recette.
+**Risques** : écarts de rendu (sous-pixel, polices) : seuils et masques documentés ; scripts rejoués par la navigation (composants Alpine) ; deux familles de CSS : un gabarit par famille.
+
+## Phase 5 : SEO
+
+**Objectif** : SEO technique complet et dynamique (SRS §8).
+
+| Tâche | Détail |
+|---|---|
+| 5.1 | `SeoBuilder`, `SeoData`, composant `<x-seo>` : title, description, canonical, robots, Open Graph, Twitter, JSON-LD (Organisation/NGO, WebSite, BreadcrumbList, FAQPage, Event conditionnel, ContactPage, Article) |
+| 5.2 | Image sociale 1200×630 par défaut et par entité ; validation d'URL absolue |
+| 5.3 | `sitemap.xml` et `robots.txt` dynamiques, cache et invalidation ; sitemap d'images (Could) |
+| 5.4 | Middleware de redirections (`redirects`), normalisation des URL (barre finale, `.html`, majuscules), 410 si besoin |
+| 5.5 | Hiérarchie de titres stricte (écart EC-02), alt et title sur toutes les images, maillage interne (liens entrants/sortants) |
+| 5.6 | `lang`, viewport, manifeste dynamique, icônes |
+| 5.7 | Tests : TP-SEO (balises, JSON-LD valide, hiérarchie, alt/title, sitemap, robots, canoniques, liens internes, redirections) ; Lighthouse SEO |
+
+**Définition de fin** : TP-SEO vert ; Lighthouse SEO = 100 sur toutes les pages indexables ; validateur de données structurées sans erreur ; 0 page orpheline.
+
+## Phase 6 : Formulaires publics
+
+**Objectif** : adhésion, don, contact, newsletter enregistrés en base avec antispam, consentement, conservation.
+
+| Tâche | Détail |
+|---|---|
+| 6.1 | Composants Livewire `MembershipForm`, `DonationForm`, `ContactForm`, `NewsletterForm` ; Form Requests ; Actions d'enregistrement ; références ; accusé de réception |
+| 6.2 | Antispam : honeypot, temporisation signée, limitation de débit, jeton d'unicité, repli HTML sans JavaScript |
+| 6.3 | Consentement (`consents`, lié à la version légale), calcul de `retention_until` |
+| 6.4 | E-mails : notification interne (sans contenu), accusé (option), confirmation de newsletter (double opt-in, lien signé), gabarit de marque |
+| 6.5 | Pages de confirmation/désinscription de newsletter |
+| 6.6 | Mise à jour des textes d'avis sous les formulaires (EC-04) et **révision des documents légaux** (version 2) : à valider par le client/juriste (Q-14) avant publication |
+| 6.7 | Tests : TP-FORM (validation, chiffrement, antispam, limites, doublon, accessibilité des erreurs, repli sans JavaScript, e-mail en échec sans perte) |
+
+**Définition de fin** : toutes les soumissions de test créent la bonne fiche ; un robot est rejeté sans trace ; version 2 des textes légaux validée ou formulaires désactivés par un interrupteur (paramètre) tant qu'elle ne l'est pas.
+**Risque** : mise en ligne avec un texte légal devenu faux (RK-03) : l'interrupteur de formulaires est la parade.
+
+## Phase 7 : Tableau de bord, socle et modules de contenu
+
+**Objectif** : composants communs et tous les modules d'édition.
+
+| Tâche | Détail |
+|---|---|
+| 7.1 | Composants communs : trait `WithDataTable` (recherche, tri, filtres dans l'URL, pagination, sélection, états vides/chargement), formulaires, sélecteur de médias, éditeur de texte riche limité + assainisseur, confirmations SweetAlert2, toasts, onglets accessibles, fenêtres modales |
+| 7.2 | Médiathèque (envoi, variantes en file, alt/title obligatoires, usages, licences) |
+| 7.3 | Pages et sections : liste, édition en onglets, éditeur de chaque type de section (schéma + formulaire + composant de rendu), révisions, aperçu signé, publication programmée |
+| 7.4 | Navigation et pied de page ; Paramètres (organisation, liens, e-mails, formulaires, apparence) |
+| 7.5 | Événements ; Programmes et actions ; Actualités et affiches ; FAQ ; Équipe ; Témoignages-partenaires-chiffres |
+| 7.6 | Invalidation de cache à chaque publication ; indicateur « modifications non publiées » |
+| 7.7 | Tableau de bord : KPI de contenu et qualité |
+| 7.8 | Utilisateurs et rôles ; journal d'activité (lecture, filtres, export) |
+| 7.9 | Tests Livewire par module (création, édition, validation, autorisation par rôle, suppression/restauration, journal) ; test « chaque modification de contenu apparaît sur le site public » |
+
+**Définition de fin** : chaque module recetté par scénario ; l'éditeur publie sans développeur ; TP-ADM vert pour ces modules.
+
+## Phase 8 : Tableau de bord, modules de relation et conformité
+
+**Objectif** : traiter les demandes, piloter, prouver la conformité.
+
+| Tâche | Détail |
+|---|---|
+| 8.1 | Adhésions et membres (liste, fiche en onglets, machine à états, notes, réponses e-mail, export, effacement) |
+| 8.2 | Dons (liste, fiche, confirmation, reçu, rapport) |
+| 8.3 | Messages de contact (boîte de réception, réponse, spam) |
+| 8.4 | Newsletter (inscrits, réglages ; campagnes en Could) |
+| 8.5 | Pages légales : versions, publication avec mot de passe, comparaison ; cookies (inventaire, bandeau) ; consentements ; droits des personnes ; conservation et purge |
+| 8.6 | Commande `besyp:purge-expired` (+ `--dry-run`), planification, rapports mensuels |
+| 8.7 | Tableau de bord complet (KPI, files, échéances, santé) ; notifications internes |
+| 8.8 | SEO : valeurs par défaut, redirections, sitemap, robots, audit (Could) ; Santé et maintenance |
+| 8.9 | Exports CSV sécurisés (formules neutralisées, permission, journal, lien signé) |
+| 8.10 | Tests : TP-ADM (machine à états, IDOR, permissions par rôle sur chaque route, journal sans données personnelles, purge à échéance simulée) |
+
+**Définition de fin** : parcours PJ-03 à PJ-10 réalisés de bout en bout ; 0 donnée personnelle dans les journaux ; purge testée.
+
+## Phase 9 : Performance
+
+| Tâche | Détail |
+|---|---|
+| 9.1 | Mesures de base (Lighthouse CI mobile et bureau, WebPageTest) ; budgets NFR-PERF |
+| 9.2 | Cache de contenu et HTTP, compression, en-têtes de cache, assets `immutable` |
+| 9.3 | Images : LCP préchargée, tailles, `fetchpriority`, lazy, formats ; polices : préchargement, `latin-ext` à la demande |
+| 9.4 | JS : taille de Livewire/Alpine, fractionnement, SweetAlert2 hors site public, `defer` |
+| 9.5 | Requêtes SQL : chargement anticipé, index, test N+1 ; connexion avec reprise |
+| 9.6 | Test de charge (TP-CHARGE) ; test réseau limité |
+| 9.7 | Navigation : préchargement au survol, mesure du temps perçu |
+
+**Définition de fin** : TP-LH et TP-PERF verts (Lighthouse > 90 partout, LCP ≤ 2,0 s, chargement < 2 s selon l'interprétation validée).
+
+## Phase 10 : Accessibilité
+
+| Tâche | Détail |
+|---|---|
+| 10.1 | Audit axe-core automatisé de toutes les pages et écrans |
+| 10.2 | Revue clavier complète, focus visible, ordre, pièges, dialogues et toasts |
+| 10.3 | Revue lecteur d'écran (NVDA, VoiceOver) des parcours clés |
+| 10.4 | Contrastes, cibles tactiles, zoom 200/400 %, reflow 320 px, mouvement réduit |
+| 10.5 | Formulaires : erreurs, autocomplete, aide, absence de test cognitif |
+| 10.6 | Déclaration d'accessibilité (Should) |
+
+**Définition de fin** : TP-A11Y vert ; 0 violation critique ou sérieuse ; revue manuelle consignée.
+
+## Phase 11 : Recette
+
+| Tâche | Détail |
+|---|---|
+| 11.1 | Exécution du PLAN_DE_TESTS complet sur la recette ; correction des défauts |
+| 11.2 | Recette client : scénarios métier (publier, traiter une adhésion, répondre à un message, exporter, exercer un droit) |
+| 11.3 | Test d'utilisabilité éditeur (3 personnes, 30 minutes de formation) |
+| 11.4 | Test de sécurité : ZAP actif, revue manuelle (SRS §9), tentative de contournement des Policies |
+| 11.5 | Test de restauration de sauvegarde |
+| 11.6 | Validation finale des textes légaux, des contenus importés et des alt/title |
+| 11.7 | Documentation d'exploitation et guide de l'éditeur |
+
+**Définition de fin** : procès-verbal de recette signé ; 0 défaut bloquant ou majeur ouvert.
+
+## Phase 12 : Durcissement et mise en production
+
+| Tâche | Détail |
+|---|---|
+| 12.1 | Configuration de production : `APP_DEBUG=false`, clés nouvelles (`APP_KEY`, `BESYP_HASH_KEY`), HTTPS, HSTS, CSP en mode bloquant, cookies sécurisés, SMTP, SPF/DKIM/DMARC |
+| 12.2 | Racine web = `public/`, contrôle des fichiers interdits, règles de refus, permissions de fichiers |
+| 12.3 | Cron (`schedule:run` chaque minute), file d'attente, sauvegardes quotidiennes hors serveur |
+| 12.4 | Import des contenus en production par les seeders (sauvegarde préalable, jamais `migrate:fresh`) ; création des administrateurs par commande ; vérification de la 2FA |
+| 12.5 | Redirections 301 vérifiées sur toutes les anciennes URL ; soumission du sitemap aux moteurs ; vérification de l'indexation |
+| 12.6 | Tests de fumée post-déploiement (SRS-DEP-03), surveillance externe, alertes |
+| 12.7 | Plan de retour arrière répété ; gel des modifications 48 h après mise en ligne |
+| 12.8 | Passation : formation des équipes, remise des codes de récupération, liste des procédures |
+
+**Définition de fin** : site en ligne, 0 erreur dans les journaux pendant 48 h, sauvegarde et restauration vérifiées, passation signée.
+
+## Phase 13 : Dépôts GitHub (à la fin)
+
+Après l'implémentation 100 % fonctionnelle et la mise en production : traitement des dépôts `massenon/beninsynergieplus` et `massenon/besypo` (publication du code, archivage ou remplacement, protection des branches, secrets, README, licences). Aucun travail préalable n'est prévu avant cette phase. Points de vigilance : ne jamais publier `.env`, dumps, données personnelles, ni l'historique contenant des secrets (analyse de l'historique avant publication).
+
+---
+
+## 17. Definition of Done
+
+Une tâche est terminée quand **tous** les points suivants sont vrais.
+
+**Code** : conforme à STANDARDS_DEVELOPPEMENT ; Pint et Larastan sans erreur ; revue par un pair ; aucune logique métier dans contrôleur/composant ; aucune requête brute avec entrée utilisateur.
+**Tests** : tests unitaires et de fonctionnalité écrits (Pest), avec identifiant d'exigence ; la CI est verte ; pas de test ignoré sans ticket.
+**Sécurité** : Policy et test d'accès par rôle ; entrées validées par Form Request ; sorties échappées ; aucune donnée personnelle dans journaux ni e-mails ; pas de secret dans le code.
+**Accessibilité** : composant utilisable au clavier, nommé, contrasté ; axe sans violation sur l'écran.
+**SEO (public)** : balises, hiérarchie de titres, alt/title, JSON-LD, présent au sitemap si indexable.
+**Parité (public)** : test de parité vert ou écart consigné dans FRS §1.3 avec accord du client.
+**Performance** : budgets respectés (poids, requêtes SQL).
+**Données** : migration réversible, seeder idempotent, factory à jour.
+**Documentation** : exigences, écrans et dictionnaire de données à jour ; note d'exploitation si impact.
+**Démonstration** : fonctionnalité montrée sur la recette.
+
+## 18. Risques et parades
+
+| ID | Risque | Probabilité | Impact | Parade | Phase |
+|---|---|---|---|---|---|
+| R-01 | Livewire 4 diffère des pratiques Livewire 3 (nommage, attributs, scripts) | Moyenne | Moyen | Lecture de la version installée, ADR-02, tests de navigation | 0, 4 |
+| R-02 | Écarts visuels de parité | Moyenne | Élevé | CSS repris tel quel, tests dès la phase 4, seuils et masques | 4 |
+| R-03 | Extraction automatisée incomplète | Moyenne | Moyen | Tests sur 13 pages, relecture humaine, `--check` en CI | 3 |
+| R-04 | CSP stricte vs Alpine | Moyenne | Moyen | CSP en report-only puis bloquante ; construction CSP d'Alpine si disponible | 1, 12 |
+| R-05 | Hébergement mutualisé : limite de connexions MySQL, pas de SSH | Moyenne | Élevé | Reprise de connexion, cache, recette équivalente, validation Q-10 dès la phase 0 | 0, 9 |
+| R-06 | Texte légal faux à l'ouverture des formulaires | Moyenne | Élevé | Interrupteur de formulaires, révision v2 validée | 6, 11 |
+| R-07 | Fuite de données personnelles | Faible | Très élevé | Chiffrement, Policies, 2FA, journal, tests IDOR, ZAP, revue | toutes |
+| R-08 | Indisponibilité des contenus du client (alt, titres, textes manquants) | Élevée | Moyen | Liste des dépendances (§19), valeurs provisoires signalées | 3, 11 |
+| R-09 | Images de banque d'images sans licence | Moyenne | Moyen | Registre de licences, remplacement avant production | 3, 11 |
+| R-10 | Perte de référencement au changement d'URL | Moyenne | Élevé | Redirections 301 testées, sitemap, suivi de l'indexation | 5, 12 |
+| R-11 | Dépassement de portée (modules Could) | Moyenne | Moyen | MoSCoW respecté ; Could seulement après recette des Must | 7, 8 |
+| R-12 | Verrouillage des comptes administrateurs | Faible | Élevé | 2 super-administrateurs, codes de récupération, commande de secours | 1, 12 |
+| R-13 | Budget JS dépassé | Moyenne | Moyen | Mesure dès la phase 4, aucune bibliothèque additionnelle | 4, 9 |
+| R-14 | Envoi d'e-mails refusé ou classé en spam | Moyenne | Moyen | SPF/DKIM/DMARC, expéditeur dédié, test de délivrabilité | 6, 12 |
+
+## 19. Dépendances client et calendrier indicatif
+
+À obtenir, avec échéance avant la phase indiquée :
+
+| Élément | Avant la phase | Question |
+|---|---|---|
+| Hébergement (accès, extensions PHP, cron, SMTP) | 0 | Q-10, Q-11 |
+| Chiffres officiels (reçus le 2026-12-08 : 50 associations, création 2010) | 3 | Q-01 (close) |
+| Décision actualités : articles ou affiches seules | 4 | Q-02 |
+| Adresses des réseaux sociaux | 4 | Q-06 |
+| Organigramme PDF, originaux d'images | 4 | Q-07 |
+| Destinataires des notifications, délais de réponse | 6 | Q-08, Q-09 |
+| Validation des textes légaux v2 | 6 | Q-14 |
+| Modèle de reçu fiscal | 8 | Q-04 |
+| Coordonnées de paiement (publier ou non) | 4 | Q-03 |
+| Seconde personne administratrice de secours | 1 | Q-13 |
+
+Calendrier indicatif (semaines à partir du démarrage, 2 développeurs) : phases 0-2 : semaines 1-3 ; phase 3 : semaine 3-4 ; phase 4 : semaines 4-7 ; phase 5 : semaine 7-8 ; phase 6 : semaines 8-9 ; phases 7-8 : semaines 6-12 en parallèle partiel ; phases 9-10 : semaines 12-13 ; phase 11 : semaine 13-14 ; phase 12 : semaine 14-15 ; phase 13 : après la mise en production.
+
+## 20. Table de correspondance phases / exigences
+
+| Phase | Exigences principales |
+|---|---|
+| 0 | BR-023, NFR-MAINT-01/06, SRS-ARC |
+| 1 | BR-012, BR-013 (socle), SRS-SEC-01 à 12, NFR-SEC-01/03/04/05 |
+| 2 | BR-006 (structure), SRS-SEC-21/22, NFR-PRIV-01 |
+| 3 | BR-002, BR-017 (données), BR-018 (v1), BASE_DE_DONNEES §7 |
+| 4 | BR-001, BR-015 (partie), NFR-PAR |
+| 5 | BR-014, BR-017, NFR-SEO |
+| 6 | BR-004, BR-005, BR-006, BR-010, BR-018, SRS-FORM |
+| 7 | BR-003, BR-019, BR-026, FRS §14 à §24, §31 à §33 |
+| 8 | BR-007 à BR-011, BR-020, BR-025, BR-027, BR-028, FRS §25 à §29 |
+| 9 | BR-015, NFR-PERF |
+| 10 | BR-016, NFR-A11Y |
+| 11 | tous |
+| 12 | BR-021, BR-022, BR-023, NFR-SEC-09/10/18/19, NFR-REL |
+| 13 | décision du client (GitHub à la fin) |
+
+## Mise à jour du 7 décembre 2026 (décisions du client, voir DECISIONS.md)
+**État de la phase 0** : réalisée (voir le rapport de phase 0). Écarts : Pest et Larastan : voir DECISIONS ADR-10 ; Laravel Boost non installé (Q-BOOST) ; CI et environnement de recette non traités (hors périmètre de cette passe) ; `tests/Parity` non créé.
+**Nouvelle phase 8 bis : Espace membre** (après la phase 8 ; dépend des phases 1, 2, 6) : profil, cotisation/adhésion, historique de dons et reçus, préférences et consentements, portabilité/suppression, inscription membre en 3 étapes ; rôle `membre`, `session.policy:member`. Estimation : 10 j-p. Le socle de la phase 0 fournit déjà le rôle, la garde, la connexion commune et la politique de session.
+**Phase 8 (dons)** : interface de passerelle + adaptateurs KKiaPay, FedaPay, PayPal + adaptateur « enregistrement en base » toujours actif ; page « Fonds de donation » ; e-mails donateur et administrateur ; attestation de don non fiscale (PROPOSITION_RECU_DON.md) après validation. **Phase 7** : module Actualités = articles (catégories, SEO, JSON-LD `Article`). **Phase 6** : arbitrer ADR-04 (formulaires publics sans session). **Phase 12** : DEPLOIEMENT_CPANEL.md. **Phase 5** : mesure d'audience (ADR-09). **Phase 1** : historique des mots de passe, notifications de connexion, sessions actives (ADR-12).
+
+## Mise à jour du 8 décembre 2026 : avancement de la phase 1
+**Phase 1 : réalisée** (décisions D-13 à D-20 et ADR-13 à ADR-19 dans DECISIONS.md).
+
+| Tâche | État | Détail |
+|---|---|---|
+| 1.1 Fortify | Fait | Connexion, déconnexion en POST (toast), mot de passe oublié/réinitialisation neutres, confirmation de mot de passe, 2FA TOTP + codes de secours, inscription absente. Vues Blade pour les écrans Fortify, Livewire pour les écrans d'administration |
+| 1.2 Middlewares | Fait | `two-factor.enforced`, noindex/no-store, `SecurityHeaders` (CSP à nonce, sans `unsafe-eval` ; mode bloquant dès maintenant), limiteurs, notification de nouvelle connexion, interdiction de désactiver sa 2FA. **CSP en mode bloquant et non « report-only »** : aucune violation relevée en navigateur |
+| 1.3 Invitations | Fait | Table `user_invitations`, lien signé 72 h à usage unique (jeton haché), assistant d'activation en 3 étapes, commande `besyp:create-admin` conservée |
+| 1.4 Rôles et permissions | Fait | Seeder verrouillé par test ; page Utilisateurs (liste, filtres, invitation, modification, désactivation, suppression restaurable, réinitialisation 2FA) et page Rôles (matrice en lecture seule) ; règles : soi-même, dernier super-administrateur, administrateur vs super-administrateur |
+| 1.5 Sessions | Fait | Liste (appareil, IP tronquée, activité), fermeture d'une session, fermeture de toutes les autres (mot de passe) ; verrouillage 15 min, avertissement 60 s, synchronisation des onglets |
+| 1.6 Journal | Fait | Journal de sécurité (connexions, échecs, 2FA, rôles, sessions, confirmations) sans donnée personnelle ; **écran de lecture du journal : phase 7.8** |
+| 1.7 Layout, toasts, modales | Fait | Layout admin (cloche de notifications, menu compte), toasts SweetAlert2 (visibles au-dessus d'une modale), modales `<dialog>`, confirmations par niveaux (phrase de confirmation), pages 403/410/419 |
+| 1.8 Tests | Fait | Voir le rapport de phase 1 (feature + sécurité) ; Pint et Larastan propres |
+| Reportés de la phase 0 | Fait | Historique des 5 mots de passe, notifications de nouvelle connexion / mot de passe / 2FA / rôle / échecs répétés, liste des sessions, confirmation de mot de passe pour les actions sensibles, centre de notifications |
+| Chiffres officiels | Fait | 50 associations, création 2010 (D-13) |
+| Mesure d'audience | Abstraction | `App\Support\Analytics`, aucun outil actif |
+| Responsive | Fait | 1440 / 1024 / 768 / 390 px sans débordement ; pied de page (newsletter à 768 px) et en-tête public à 1024 px corrigés dans `site.css` (ADR-19) |
+
+**Non fait en phase 1 (reste au plan)** : inscription ouverte des membres et assistant d'adhésion en 3 étapes (phase 6, nécessite le schéma de la phase 2) ; espace membre (phase 8 bis) ; lecture du journal d'activité (phase 7.8) ; CI et environnement de recette (hors périmètre, comme en phase 0) ; passage de « 2 super-administrateurs » en production (Q-13) ; test Playwright automatisé dans le dépôt (`tests/Parity`, phase 4 : les vérifications navigateur de la phase 1 ont été jouées par script hors dépôt).
