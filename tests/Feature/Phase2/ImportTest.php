@@ -8,9 +8,11 @@ use App\Models\Article;
 use App\Models\Event;
 use App\Models\FaqItem;
 use App\Models\LegalDocument;
+use App\Models\LegalDocumentVersion;
 use App\Models\Media;
 use App\Models\Page;
 use App\Models\PageSection;
+use App\Models\Program;
 use App\Models\Redirect;
 use App\Models\Setting;
 use App\Models\SocialLink;
@@ -254,5 +256,72 @@ class ImportTest extends TestCase
         $this->assertSame('https://forum.exemple.invalid', Setting::get('site.forum_url'));
         $this->assertSame(50, (int) Setting::get('stats.associations_count'));
         $this->assertTrue((bool) Setting::query()->where('key', 'forms.donation_suggested_amounts')->value('is_open_question'));
+    }
+
+    public function test_les_textes_importes_portent_les_chiffres_officiels(): void
+    {
+        $this->runImport();
+
+        $texts = PageSection::query()->get()->map(fn ($s) => json_encode($s->data, JSON_UNESCAPED_UNICODE))
+            ->merge(Event::query()->get()->map(fn ($e) => $e->summary.' '.$e->body.' '.$e->seo_description))
+            ->merge(FaqItem::query()->pluck('answer'))
+            ->merge(Page::query()->pluck('seo_description'))
+            ->merge(Program::query()->get()->map(fn ($p) => $p->description.' '.json_encode($p->items, JSON_UNESCAPED_UNICODE)))
+            ->implode(' ');
+
+        $this->assertStringNotContainsString('20 associations', $texts);
+        $this->assertStringContainsString('50 associations', $texts);
+        $this->assertDoesNotMatchRegularExpression('/(?<!\d)14\+/u', $texts);
+        $this->assertStringContainsString((now()->year - 2010).'+', $texts);
+        $this->assertStringContainsString('1er Août 2012', $texts, 'les dates historiques ne sont pas touchées');
+    }
+
+    public function test_une_fiche_editee_garde_son_texte_et_les_autres_sont_corrigees(): void
+    {
+        $this->runImport();
+        $item = FaqItem::query()->firstOrFail();
+        $item->update(['answer' => '<p>Texte de l’éditeur : 20 associations</p>']);
+        $before = PageSection::query()->count();
+
+        $report = $this->runImport()->report;
+
+        $this->assertSame('<p>Texte de l’éditeur : 20 associations</p>', $item->fresh()->answer);
+        $this->assertSame($before, PageSection::query()->count());
+        $this->assertSame(0, $report->total('updated'));
+    }
+
+    public function test_une_base_importee_avant_la_correction_est_mise_a_jour_sauf_fiches_editees(): void
+    {
+        $this->runImport();
+        $other = FaqItem::query()->where('answer', 'like', '%50 associations%')->first();
+        $this->assertNotNull($other);
+        // simule une ancienne importation (texte et empreinte d'avant la correction)
+        $other->forceFill(['answer' => str_replace('50 associations', '20 associations', $other->answer), 'source_hash' => 'ancien'])->saveQuietly();
+
+        $this->runImport();
+
+        $this->assertStringContainsString('50 associations', $other->fresh()->answer);
+    }
+
+    public function test_aucun_marqueur_a_completer_dans_les_contenus_publies(): void
+    {
+        $this->runImport();
+
+        $published = collect()
+            ->merge(PageSection::query()->get()->map(fn ($s) => json_encode($s->data, JSON_UNESCAPED_UNICODE)))
+            ->merge(Event::query()->get()->map(fn ($e) => $e->body))
+            ->merge(FaqItem::query()->pluck('answer'))
+            ->merge(LegalDocumentVersion::query()->where('status', 'published')->pluck('body'))
+            ->merge(Article::query()->whereNotNull('published_at')->pluck('body'))
+            ->implode(' ');
+
+        $this->assertStringNotContainsString('À compléter', $published);
+    }
+
+    public function test_le_rapport_liste_les_avertissements_d_import(): void
+    {
+        $report = $this->runImport()->report;
+
+        $this->assertNotEmpty($report->warnings);
     }
 }

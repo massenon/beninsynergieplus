@@ -13,7 +13,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
  * Écriture idempotente d'un enregistrement issu du site statique (BASE_DE_DONNEES §7.2) :
  * - absent : créé ; présent et jamais édité à la main : mis à jour si l'empreinte a changé ;
  * - présent et édité (edited_at renseigné) : IGNORÉ et signalé, sauf --force ;
- * - même empreinte : inchangé. Les suppressions du statique ne suppriment rien (rapport « orphelins »).
+ * - même empreinte : inchangé ;
+ * - les chiffres officiels (OfficialFigures) sont appliqués avant l'empreinte. Les suppressions du statique ne suppriment rien (rapport « orphelins »).
  */
 final class ContentImporter
 {
@@ -29,6 +30,8 @@ final class ContentImporter
      */
     public function upsert(string $model, array $row, array $attributes): array
     {
+        $row = OfficialFigures::apply($row);
+        $attributes = OfficialFigures::apply($attributes);
         $key = (string) $row['source_key'];
         $hash = self::hash($row);
         $label = (new $model)->getTable();

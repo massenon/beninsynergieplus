@@ -408,3 +408,21 @@ Calendrier indicatif (semaines à partir du démarrage, 2 développeurs) : phase
 | Articles | Fait | 10 articles Markdown importés en brouillon (SEO, FAQ, étiquettes, catégorie) |
 
 **Non fait / reporté** : adaptateurs de passerelle KKiaPay, FedaPay et PayPal (le schéma et l'enregistrement en base sont prêts ; aucune interface PHP ni squelette d'adaptateur n'a été écrit, à faire en phase 8) ; liste des 50 associations (table `member_associations` vide, noms à fournir) ; seeder de démonstration des fiches de relation ; relecture humaine des JSON (3.5) ; validation des textes légaux v2 (3.6 : la v2 est un brouillon copie de la v1) ; test de parité Playwright (phase 4).
+
+## Mise à jour du 8 décembre 2026 : avancement de la phase 3 (import des contenus)
+
+**Phase 3 : réalisée dans son périmètre automatisable** (l'essentiel avait été livré avec la phase 2 : 3.1, 3.2, 3.3, 3.4, 3.6 partiel). Cette passe ajoute la correction des chiffres officiels à l'import et complète les tests TP-IMPORT.
+
+| Tâche | État | Détail |
+|---|---|---|
+| 3.1 `besyp:extract-static` | Fait (phase 2) | JSON fidèles au statique, jamais corrigés à la main |
+| 3.2 `--check` | Fait (phase 2) | Test « extraction identique aux JSON versionnés » ; l'ajout à une CI reste à faire (hors périmètre) |
+| 3.3 Seeders, idempotence, rapport | Fait | **Nouveau** : `App\Services\Import\OfficialFigures`, appliqué par `ContentImporter::upsert()` avant le calcul de l'empreinte : « 20 associations » devient « 50 associations » et « 14+ » devant « Années d'actions » devient les années calculées (16 en 2026) dans sections, événements, FAQ, programmes, SEO des pages. Dates historiques (« 1er août 2012 ») et « 18 952 membres » non touchées. Une fiche déjà éditée (`edited_at`) garde son texte ; une base importée avant la correction est mise à jour sauf fiches éditées |
+| 3.4 Médias | Fait (partiel, phase 2) | 123 médias ; 50 sans `alt` listés dans `warnings.json` |
+| 3.5 Relecture humaine | Non fait | Dépend de l'éditeur du client (alt, titres d'images, textes, valeurs AN-01) |
+| 3.6 Documents légaux | Partiel | v1 publiée importée, v2 = brouillon copie de v1 ; validation par le client/juriste attendue (Q-14, phase 6.6) |
+| 3.7 Tests | Fait | TP-IMPORT-01 à 08 couverts (voir ci-dessous) |
+
+TP-IMPORT : 01 extraction identique ; 02 double exécution sans changement ; 03 fiche éditée préservée et signalée ; 04 comptages (écarts assumés avec le plan : 7 pages et non 13 car le statique n'a que 7 pages HTML de premier niveau + 3 détails d'événements, 21 redirections et non 19, 123 médias regroupant les variantes) ; 05 texte du statique conservé (au niveau des sections et des événements, avant correction des chiffres) ; 06 aucun « À compléter » dans les contenus publiés (les articles en contiennent et restent en brouillon) ; 07 aucun compte ni donnée personnelle ; 08 avertissements listés au rapport.
+
+**Consigné, non traité (hors périmètre de la phase 3)** : montants de don en XOF (le statique propose 20 à 100 USD, texte importé tel quel ; les montants XOF sont à fournir par BESYP, phase 6) ; permissions `newsletter.update` et `pages.create` (le seeder de rôles et la matrice verrouillée par test avec ROLES_ET_PERMISSIONS n'ont pas été modifiés : aucune action de cette phase n'en a besoin, à ajouter en phase 7/8 en même temps que la matrice du document) ; parité visuelle et responsive : la phase 3 ne produit aucune page (phase 4) ; liste des 50 associations (noms à fournir).
