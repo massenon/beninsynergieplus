@@ -70,7 +70,8 @@ final class ExtractStatic extends Command
             }
         }
         foreach (glob($out.'/*.json') ?: [] as $path) {
-            if (! isset($encoded[basename($path)])) {
+            // Fichiers rédigés à la main, hors extraction (propositions soumises à relecture humaine)
+            if (! isset($encoded[basename($path)]) && ! in_array(basename($path), ['alt_proposals.json'], true)) {
                 $diff[] = basename($path).' : fichier JSON inconnu de l\'extraction';
             }
         }

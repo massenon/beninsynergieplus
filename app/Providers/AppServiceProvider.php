@@ -6,7 +6,19 @@ use App\Http\Middleware\EnsureAdministrator;
 use App\Http\Middleware\EnsureTwoFactor;
 use App\Http\Middleware\NoIndex;
 use App\Http\Middleware\SessionPolicy;
+use App\Models\Article;
+use App\Models\Event;
+use App\Models\LegalDocument;
+use App\Models\LegalDocumentVersion;
+use App\Models\Media;
+use App\Models\Page;
+use App\Models\PageSection;
+use App\Models\Poster;
+use App\Models\Redirect;
+use App\Models\Setting;
+use App\Models\Stat;
 use App\Services\Import\ContentImporter;
+use App\Services\Site\ContentReader;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
@@ -31,6 +43,12 @@ class AppServiceProvider extends ServiceProvider
 
         // RP-02 : seul le super-administrateur est testé par son nom de rôle
         Gate::before(fn ($user) => $user->hasRole('super-admin') ? true : null);
+
+        // Cache du contenu public (ContentReader) : invalidé à chaque enregistrement ou suppression d'un modèle de contenu.
+        foreach ([Page::class, PageSection::class, Event::class, Media::class, Stat::class, Setting::class, Poster::class, Article::class, LegalDocument::class, LegalDocumentVersion::class, Redirect::class] as $model) {
+            $model::saved(fn () => ContentReader::flush());
+            $model::deleted(fn () => ContentReader::flush());
+        }
 
         // Les requêtes Livewire (/livewire-xxx/update) rejouent ces middlewares de la page d'origine :
         // sans cela, une session verrouillée ou un compte désactivé pourrait encore appeler des actions (RP-03, ADR-07).

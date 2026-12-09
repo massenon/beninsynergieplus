@@ -8,6 +8,7 @@ use App\Livewire\Admin\Account\Profile;
 use App\Livewire\Admin\Account\Sessions;
 use App\Livewire\Admin\Notifications\Index as NotificationsIndex;
 use App\Livewire\Admin\Roles\Index as RolesIndex;
+use App\Livewire\Admin\Settings\OfficialFigures as SettingsOfficialFigures;
 use App\Livewire\Admin\Users\Index as UsersIndex;
 use Illuminate\Support\Facades\Route;
 
@@ -33,3 +34,6 @@ Route::post('/notifications/{id}/ouvrir', [NotificationController::class, 'open'
 // Utilisateurs et rôles
 Route::get('/utilisateurs', UsersIndex::class)->middleware('can:users.view')->name('users.index');
 Route::get('/roles', RolesIndex::class)->middleware('can:roles.view')->name('roles.index');
+
+// Paramètres : chiffres officiels (lecture `settings.view`, modification `settings.update`)
+Route::get('/parametres', SettingsOfficialFigures::class)->middleware('can:settings.view')->name('settings.index');

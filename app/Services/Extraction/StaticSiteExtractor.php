@@ -417,6 +417,8 @@ final class StaticSiteExtractor
                 'images' => $images,
                 'links' => $links,
             ];
+            // Balise <section> d'origine (classes et attributs), sans quoi le rendu public ne pourrait pas la reconstituer.
+            $data['wrapper'] = $this->wrapper($el);
             if ($type === 'hero_slider') {
                 $data['slides'] = $this->slides($page, $el);
             }
@@ -433,6 +435,23 @@ final class StaticSiteExtractor
         }
 
         return $out;
+    }
+
+    /**
+     * Classes et attributs de la balise <section> (hors `id`, déjà dans `anchor`).
+     *
+     * @return array{class: string, attrs: array<string, string>}
+     */
+    private function wrapper(DOMElement $el): array
+    {
+        $attrs = [];
+        foreach ($el->attributes as $attr) {
+            if (! in_array($attr->name, ['class', 'id'], true)) {
+                $attrs[$attr->name] = $attr->value;
+            }
+        }
+
+        return ['class' => Page::normalize($el->getAttribute('class')), 'attrs' => $attrs];
     }
 
     private function classify(Page $page, DOMElement $el): ?string

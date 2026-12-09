@@ -426,3 +426,24 @@ Calendrier indicatif (semaines à partir du démarrage, 2 développeurs) : phase
 TP-IMPORT : 01 extraction identique ; 02 double exécution sans changement ; 03 fiche éditée préservée et signalée ; 04 comptages (écarts assumés avec le plan : 7 pages et non 13 car le statique n'a que 7 pages HTML de premier niveau + 3 détails d'événements, 21 redirections et non 19, 123 médias regroupant les variantes) ; 05 texte du statique conservé (au niveau des sections et des événements, avant correction des chiffres) ; 06 aucun « À compléter » dans les contenus publiés (les articles en contiennent et restent en brouillon) ; 07 aucun compte ni donnée personnelle ; 08 avertissements listés au rapport.
 
 **Consigné, non traité (hors périmètre de la phase 3)** : montants de don en XOF (le statique propose 20 à 100 USD, texte importé tel quel ; les montants XOF sont à fournir par BESYP, phase 6) ; permissions `newsletter.update` et `pages.create` (le seeder de rôles et la matrice verrouillée par test avec ROLES_ET_PERMISSIONS n'ont pas été modifiés : aucune action de cette phase n'en a besoin, à ajouter en phase 7/8 en même temps que la matrice du document) ; parité visuelle et responsive : la phase 3 ne produit aucune page (phase 4) ; liste des 50 associations (noms à fournir).
+
+## Mise à jour du 9 décembre 2026 : avancement de la phase 4 (site public à l'identique)
+
+**Phase 4 : réalisée dans son périmètre local** (décisions ADR-32 à ADR-37 et amendement ADR-31 dans DECISIONS.md).
+
+| Tâche | État | Détail |
+|---|---|---|
+| 4.1 Feuilles et polices | Fait | Les 4 feuilles « refonte » et la feuille Tailwind compilée « site » (`resources/css/besyp-site.css`, octet pour octet) ; un gabarit par famille (`<x-layouts.public family="site\|refonte">`) ; polices locales |
+| 4.2 Composants Blade | Fait (partiel) | `<x-site.sections>` (balise `<section>` reconstituée), `<x-picture>`, `<x-site.hero>` ; liens internes en `wire:navigate.hover` (réécriture `HtmlRewriter`). Pas de `<x-icon>`/`<x-band>` séparés : le balisage des sections est lu en base (ADR-22) |
+| 4.3 En-tête, pied, cookies | Fait | Déjà posés en phase 0 ; en-tête sans `sx` pour la famille « site » |
+| 4.4 Composants interactifs | Fait | Slider (6,5 s, pause, mouvement réduit), défilement de l'équipe, révélation et compteurs, FAQ (`details` natif), formulaires de repli e-mail : JS vanille délégué, nettoyé avant chaque navigation (`livewire:navigating`). La boîte de dialogue d'affiche n'existe pas dans le statique : non faite |
+| 4.5 Contrôleurs et routes | Fait | `ContentReader` (cache versionné), accueil, 5 pages, 3 détails d'événement, 3 documents légaux, 404 ; chiffres lus dans `Stat`/`Setting` |
+| 4.6 Pages nouvelles | Fait | Contact (squelette : coordonnées, formulaire en phase 6), Actualités (affiches + articles publiés), détail d'article ; pages d'erreur existantes |
+| 4.7 Typographie | Fait | `Typography::fr` (titres d'événement) ; espaces insécables du statique désormais conservés à l'extraction |
+| 4.8 Parité Playwright | Fait, voir ci-dessous | `tests/Parity` (script Python, README) |
+| 4.9 Redirections | Fait | 21 redirections 301 (`.html`, WordPress) par la route de repli |
+| Paramètres admin | Fait | Chiffres officiels modifiables (ADR-31 amendé) |
+
+**Mission B** : permissions `newsletter.update`/`pages.create` (ADR-32) ; interface de passerelle (ADR-33, adaptateurs en phase 8) ; 50 propositions d'alt (`database/seeders/data/alt_proposals.json`, statut « proposed », `php artisan besyp:alt-proposals [--csv=...]`, rien écrit en base) ; CI locale `bash scripts/ci-local.sh` ; parité.
+
+**Non fait / à valider** : relecture humaine des 50 alt proposés (3.5) ; montants de don XOF et adaptateurs de passerelle (phase 8) ; formulaires enregistrés (phase 6) ; JSON-LD, Open Graph par entité, image sociale (phase 5) ; revue visuelle par le client sur recette ; images sans licence (R-09) ; la dialogue d'affiche n'est pas reproduite (absente du statique) ; `besyp-site/` (famille Tailwind) n'a pas de page de contact ni d'actualités à comparer.

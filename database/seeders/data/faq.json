@@ -18,7 +18,7 @@
             "source_key": "faq.home.2",
             "group": "home",
             "question": "Où se trouve le siège de BESYP ?",
-            "answer": "<p>Le siège social est à Abomey-Calavi, au quartier Djadjo, dans la troisième rue à gauche après le bar Maestro (à 300 m du bar « Chez Arès »).</p>",
+            "answer": "<p>Le siège social est à Abomey-Calavi, au quartier Djadjo, dans la troisième rue à gauche après le bar Maestro (à 300 m du bar « Chez Arès »).</p>",
             "position": 2,
             "is_visible": true
         },
@@ -34,7 +34,7 @@
             "source_key": "faq.home.4",
             "group": "home",
             "question": "Comment devenir membre ?",
-            "answer": "<p>Remplissez le formulaire de la page « Devenir membre ». Votre adhésion renforce notre capacité d’action et vous permet de participer à nos assemblées et à nos décisions.</p>",
+            "answer": "<p>Remplissez le formulaire de la page « Devenir membre ». Votre adhésion renforce notre capacité d’action et vous permet de participer à nos assemblées et à nos décisions.</p>",
             "position": 4,
             "is_visible": true
         },

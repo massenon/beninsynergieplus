@@ -15,8 +15,13 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\SoftDeletes;
+use Illuminate\Support\Carbon;
 
-/** Modèle Article (voir docs/BASE_DE_DONNEES.md). */
+/**
+ * Modèle Article (voir docs/BASE_DE_DONNEES.md).
+ *
+ * @property Carbon|null $published_at
+ */
 #[Fillable(['slug', 'title', 'excerpt', 'body', 'category_id', 'cover_media_id', 'image_alt', 'image_title', 'image_brief', 'author_name', 'reading_time', 'status', 'published_at', 'meta_title', 'meta_description', 'og_image_media_id', 'faq', 'sources', 'to_verify'])]
 class Article extends Model
 {

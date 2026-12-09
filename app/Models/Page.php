@@ -50,6 +50,7 @@ class Page extends Model
         return $this->hasMany(Page::class, 'parent_id');
     }
 
+    /** @return HasMany<PageSection, $this> */
     public function sections(): HasMany
     {
         return $this->hasMany(PageSection::class, 'page_id')->orderBy('position');

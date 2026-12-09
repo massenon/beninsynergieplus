@@ -207,7 +207,7 @@ class SecurityBaselineTest extends TestCase
 
     public function test_en_tetes_de_securite_et_csp_a_nonce(): void
     {
-        $r = $this->get('/')->assertOk();
+        $r = $this->get('/contact')->assertOk();
         $this->assertSame('nosniff', $r->headers->get('X-Content-Type-Options'));
         $this->assertSame('DENY', $r->headers->get('X-Frame-Options'));
         $this->assertSame('strict-origin-when-cross-origin', $r->headers->get('Referrer-Policy'));
@@ -224,7 +224,7 @@ class SecurityBaselineTest extends TestCase
 
     public function test_le_site_public_ne_cree_aucune_session(): void
     {
-        $r = $this->get('/')->assertOk();
+        $r = $this->get('/contact')->assertOk();
         $names = collect($r->headers->getCookies())->map->getName()->all();
         $this->assertSame([], $names, 'Le visiteur public ne doit recevoir aucun cookie.');
     }

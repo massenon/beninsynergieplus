@@ -17,6 +17,9 @@ return [
     // Préfixe de l'administration (décision : URL en français)
     'admin_prefix' => 'administration',
 
+    // Adresses `/{slug}` jamais attribuées à une page publique (zones privées, outils)
+    'reserved_slugs' => ['administration', 'connexion', 'deconnexion', 'mot-de-passe', 'verification-2fa', 'confirmation-mot-de-passe', 'compte', 'invitation', 'verrouille', 'espace-membre', 'livewire', 'storage', 'build', 'up', '404'],
+
     // Clé HMAC distincte de APP_KEY (empreintes d'e-mail et d'IP)
     'hash_key' => env('BESYP_HASH_KEY'),
 
@@ -68,6 +71,17 @@ return [
         'newsletter_unconfirmed_days' => null,
         'donations_months' => null,
         'members_months' => null,
+    ],
+
+    /*
+    | Dons (D-06, D-14) : devise XOF, entiers. Passerelle par défaut = enregistrement en base (`record_only`), toujours active.
+    | KKiaPay, FedaPay et PayPal sont prévues (App\Services\Donations\PaymentGateway) mais NON actives : aucun adaptateur
+    | n'est livré avant la phase 8 ; ajouter une clé à `enabled_gateways` n'a d'effet qu'avec son adaptateur.
+    */
+    'donations' => [
+        'currency' => 'XOF',
+        'default_gateway' => env('BESYP_DONATION_GATEWAY', 'record_only'),
+        'enabled_gateways' => ['record_only'],
     ],
 
     // Mesure d'audience (abstraction, ADR-09) : aucun outil actif par défaut ; chargée seulement après « Tout accepter ».

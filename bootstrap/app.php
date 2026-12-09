@@ -7,11 +7,13 @@ use App\Http\Middleware\NoIndex;
 use App\Http\Middleware\SecurityHeaders;
 use App\Http\Middleware\SessionPolicy;
 use App\Http\Middleware\ThrottleAuthRoutes;
+use App\Services\Site\ContentReader;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
+use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
@@ -42,6 +44,15 @@ return Application::configure(basePath: dirname(__DIR__))
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
+        // Anciennes adresses (.html, WordPress) du site public : 301 par la table `redirects` ; ailleurs, 404 normale.
+        $exceptions->render(function (NotFoundHttpException $e, Request $request) {
+            if (! $request->isMethod('GET') || $request->is(config('besyp.admin_prefix').'*', 'api/*', 'livewire*')) {
+                return null;
+            }
+            $redirect = app(ContentReader::class)->redirectFor($request->path());
+
+            return $redirect === null ? null : redirect($redirect->to_path, $redirect->status_code);
+        });
         $exceptions->shouldRenderJsonWhen(
             fn (Request $request) => $request->is('api/*') || $request->expectsJson(),
         );

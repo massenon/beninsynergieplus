@@ -2,7 +2,8 @@ import { defineConfig } from 'vite';
 import laravel from 'laravel-vite-plugin';
 import tailwindcss from '@tailwindcss/vite';
 
-// Public : les 4 feuilles de besyp-refonte reprises TELLES QUELLES (même ordre que le statique).
+// Public : les 4 feuilles de besyp-refonte (famille « refonte ») et la feuille Tailwind compilée de la famille « site »
+// (besyp-site.css) reprises TELLES QUELLES (même ordre que le statique).
 // Admin / auth : Tailwind 4 (@theme). Aucune police ni script tiers (pas de CDN).
 export default defineConfig({
     plugins: [
@@ -13,6 +14,7 @@ export default defineConfig({
                 'resources/css/footer.css',
                 'resources/css/cookies.css',
                 'resources/css/site.css',
+                'resources/css/besyp-site.css',
                 'resources/js/public.js',
                 'resources/css/admin.css',
                 'resources/js/admin.js',

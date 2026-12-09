@@ -67,6 +67,19 @@ class RolesMatrixTest extends TestCase
         $this->assertTrue(Role::findByName('member-manager')->hasPermissionTo('members.view_pii'));
     }
 
+    /** ADR-32 : `newsletter.update` et `pages.create` ajoutées ensemble au seeder, au document et au test verrou. */
+    public function test_permissions_newsletter_update_et_pages_create(): void
+    {
+        $this->seed(RolesAndPermissionsSeeder::class);
+        $this->assertSame('SAG', RolesAndPermissionsSeeder::MATRIX['newsletter.update']);
+        $this->assertSame('SA', RolesAndPermissionsSeeder::MATRIX['pages.create']);
+        $this->assertTrue(Role::findByName('member-manager')->hasPermissionTo('newsletter.update'));
+        $this->assertFalse(Role::findByName('editor')->hasPermissionTo('newsletter.update'));
+        $this->assertTrue(Role::findByName('admin')->hasPermissionTo('pages.create'));
+        $this->assertFalse(Role::findByName('editor')->hasPermissionTo('pages.create'));
+        $this->assertFalse(Role::findByName('viewer')->hasPermissionTo('pages.create'));
+    }
+
     public function test_admin_ne_peut_pas_s_attribuer_super_admin(): void
     {
         $this->seed(RolesAndPermissionsSeeder::class);

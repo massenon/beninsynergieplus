@@ -12,8 +12,13 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Support\Carbon;
 
-/** Modèle LegalDocumentVersion (voir docs/BASE_DE_DONNEES.md). */
+/**
+ * Modèle LegalDocumentVersion (voir docs/BASE_DE_DONNEES.md).
+ *
+ * @property Carbon|null $effective_at
+ */
 #[Fillable(['legal_document_id', 'version', 'body', 'status', 'effective_at', 'published_at', 'change_note', 'validated_by_label', 'validated_at', 'created_by'])]
 class LegalDocumentVersion extends Model
 {

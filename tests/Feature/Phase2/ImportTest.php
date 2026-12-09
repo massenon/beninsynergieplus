@@ -270,9 +270,10 @@ class ImportTest extends TestCase
             ->implode(' ');
 
         $this->assertStringNotContainsString('20 associations', $texts);
-        $this->assertStringContainsString('50 associations', $texts);
+        // ADR-31 amendé : jetons remplacés au rendu par les réglages modifiables, pas de nombre figé en base
+        $this->assertStringContainsString('[[associations]] associations', $texts);
         $this->assertDoesNotMatchRegularExpression('/(?<!\d)14\+/u', $texts);
-        $this->assertStringContainsString((now()->year - 2010).'+', $texts);
+        $this->assertStringContainsString('[[years]]+', $texts);
         $this->assertStringContainsString('1er Août 2012', $texts, 'les dates historiques ne sont pas touchées');
     }
 
@@ -293,14 +294,14 @@ class ImportTest extends TestCase
     public function test_une_base_importee_avant_la_correction_est_mise_a_jour_sauf_fiches_editees(): void
     {
         $this->runImport();
-        $other = FaqItem::query()->where('answer', 'like', '%50 associations%')->first();
+        $other = FaqItem::query()->where('answer', 'like', '%[[associations]] associations%')->first();
         $this->assertNotNull($other);
         // simule une ancienne importation (texte et empreinte d'avant la correction)
-        $other->forceFill(['answer' => str_replace('50 associations', '20 associations', $other->answer), 'source_hash' => 'ancien'])->saveQuietly();
+        $other->forceFill(['answer' => str_replace('[[associations]] associations', '20 associations', $other->answer), 'source_hash' => 'ancien'])->saveQuietly();
 
         $this->runImport();
 
-        $this->assertStringContainsString('50 associations', $other->fresh()->answer);
+        $this->assertStringContainsString('[[associations]] associations', $other->fresh()->answer);
     }
 
     public function test_aucun_marqueur_a_completer_dans_les_contenus_publies(): void

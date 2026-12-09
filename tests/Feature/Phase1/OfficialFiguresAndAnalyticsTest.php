@@ -91,7 +91,7 @@ class OfficialFiguresAndAnalyticsTest extends TestCase
     public function test_le_script_n_est_jamais_dans_le_html_et_la_csp_n_autorise_que_l_origine_configuree(): void
     {
         config(['besyp.analytics' => ['provider' => 'matomo', 'enabled' => true, 'base_url' => 'https://stats.exemple.org', 'script_url' => null, 'site_id' => '3']]);
-        $r = $this->get('/')->assertOk();
+        $r = $this->get('/contact')->assertOk();
         $this->assertStringNotContainsString('matomo.js', preg_replace('/data-analytics-src="[^"]*"/', '', $r->getContent()));
         $this->assertStringContainsString('https://stats.exemple.org', $r->headers->get('Content-Security-Policy'));
         $this->assertFalse($this->app->make('session')->isStarted(), 'aucun cookie pour le visiteur');

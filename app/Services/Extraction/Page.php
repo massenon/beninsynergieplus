@@ -80,7 +80,7 @@ final class Page
         return (string) $this->dom->saveHTML($node);
     }
 
-    /** Code HTML intérieur, espaces compactés (le rendu n'en dépend pas). */
+    /** Code HTML intérieur, espaces ordinaires compactés ; les insécables (typographie française) sont conservés. */
     public function innerHtml(DOMNode $node): string
     {
         $out = '';
@@ -88,7 +88,7 @@ final class Page
             $out .= $this->html($child);
         }
 
-        return trim((string) preg_replace('/\s+/u', ' ', $out));
+        return trim((string) preg_replace('/[ \t\r\n\f]+/', ' ', $out));
     }
 
     public function attr(?DOMElement $el, string $name): ?string

@@ -32,6 +32,7 @@ class LegalDocument extends Model
         return $this->hasMany(LegalDocumentVersion::class, 'legal_document_id')->orderBy('version');
     }
 
+    /** @return BelongsTo<LegalDocumentVersion, $this> */
     public function publishedVersion(): BelongsTo
     {
         return $this->belongsTo(LegalDocumentVersion::class, 'published_version_id');

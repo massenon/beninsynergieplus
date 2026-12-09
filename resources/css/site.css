@@ -13,10 +13,21 @@ main:focus{outline:none}
 .rf .ft > * { min-width: 0; }
 .rf .site-footer a, .rf .site-footer .small { overflow-wrap: anywhere; }
 /* En-tête entre 1024 et 1199 px : le logo ne s'écrase plus, la navigation se resserre pour tenir dans la fenêtre. */
-[data-site-chrome] > .container > a { flex: none; }
 @media (min-width: 64rem) and (max-width: 1199px) {
+  [data-site-chrome] > .container > a { flex: none; }
   [data-site-chrome] > .container { gap: .5rem; }
   [data-site-chrome] .nav-link { padding-inline: .4rem; font-size: .8rem; }
   [data-site-chrome] .btn-sun { padding-inline: .9rem; margin-left: .1rem; font-size: .85rem; }
   [data-site-chrome] picture img { width: 100px; }
 }
+
+/* (!important : un attribut style l'emportait sur toute règle de la feuille) Remplacent les attributs style="" du statique (CSP sans 'unsafe-inline', EC-08) : voir App\Services\Site\HtmlRewriter::STYLE_CLASSES */
+.gn-mt-18{margin-top:18px !important}
+.gn-mt-20{margin-top:20px !important}
+.gn-mt-24{margin-top:24px !important}
+.gn-mt-50{margin-top:50px !important}
+.gn-m-0{margin:0 !important}
+.gn-fw-700{font-weight:700 !important}
+.gn-fs-110{font-size:1.1rem !important}
+.gn-ar-4-5{aspect-ratio:4/5 !important}
+.gn-ar-1-1{aspect-ratio:1/1 !important}

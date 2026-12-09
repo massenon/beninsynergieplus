@@ -14,7 +14,13 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
-/** Modèle PageSection (voir docs/BASE_DE_DONNEES.md). */
+/**
+ * Modèle PageSection (voir docs/BASE_DE_DONNEES.md).
+ *
+ * @property SectionType $type
+ * @property array<string, mixed> $data
+ * @property bool $is_visible
+ */
 #[Fillable(['page_id', 'type', 'anchor', 'variant', 'position', 'is_visible', 'data'])]
 class PageSection extends Model
 {

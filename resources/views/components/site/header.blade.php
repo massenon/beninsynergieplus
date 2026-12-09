@@ -1,4 +1,5 @@
-<header data-site-chrome class="sx on-dark sticky top-0 z-50 bg-night text-white">
+@props(['family' => 'refonte'])
+<header data-site-chrome class="{{ $family === 'site' ? '' : 'sx ' }}on-dark sticky top-0 z-50 bg-night text-white">
   <div class="container flex flex-wrap items-center justify-between gap-4 py-3 lg:flex-nowrap">
     <a href="{{ url('/') }}" wire:navigate class="inline-flex rounded-2xl bg-white p-1.5 shadow-soft" aria-label="BESYP, retour à l’accueil"><picture><source type="image/webp" srcset="{{ asset('assets/img/logo-besyp-320.webp') }} 320w, {{ asset('assets/img/logo-besyp-640.webp') }} 640w" sizes="132px"><img src="{{ asset('assets/img/logo-besyp-640.webp') }}" srcset="{{ asset('assets/img/logo-besyp-320.webp') }} 320w, {{ asset('assets/img/logo-besyp-640.webp') }} 640w" sizes="132px" width="640" height="346" alt="Logo BESYP – Bénin Synergies PLUS" title="Logo BESYP – Bénin Synergies PLUS" decoding="async" class="h-auto w-[110px] sm:w-[132px]"></picture></a>
     <nav aria-label="Navigation principale" class="flex flex-1 items-center justify-end gap-2">

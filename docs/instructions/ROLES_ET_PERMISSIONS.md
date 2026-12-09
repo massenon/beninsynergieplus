@@ -51,6 +51,7 @@ Légende : S super-admin, A admin, E éditeur, G gestionnaire, L lecteur. `x` ac
 | Messages | `messages.delete` | x | x | - | - | - |
 | Newsletter | `newsletter.view` | x | x | - | x | - |
 | Newsletter | `newsletter.export` | x | x | - | x | - |
+| Newsletter | `newsletter.update` (réglages, double opt-in) | x | x | - | x | - |
 | Événements | `events.view` | x | x | x | x | x |
 | Événements | `events.create` / `.update` | x | x | x | - | - |
 | Événements | `events.publish` | x | x | x | - | - |
@@ -62,6 +63,7 @@ Légende : S super-admin, A admin, E éditeur, G gestionnaire, L lecteur. `x` ac
 | Contenus | `content.view` | x | x | x | - | x |
 | Contenus | `content.update` | x | x | x | - | - |
 | Pages légales | `pages.view` | x | x | x | - | x |
+| Pages légales | `pages.create` (nouvelle version) | x | x | - | - | - |
 | Pages légales | `pages.update` (brouillon) | x | x | x | - | - |
 | Pages légales | `pages.publish` | x | x | - | - | - |
 | Médias | `media.view` | x | x | x | x | x |

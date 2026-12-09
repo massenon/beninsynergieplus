@@ -23,6 +23,9 @@
             ['Utilisateurs', 'admin.users.index', 'users.view', 'M16 11a4 4 0 1 0-8 0M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6'],
             ['Rôles et droits', 'admin.roles.index', 'roles.view', 'M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4'],
         ],
+        'Contenu' => [
+            ['Paramètres', 'admin.settings.index', 'settings.view', 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6M19 12l2-1-2-4-2 1-2-1V5h-4v2l-2 1-2-1-2 4 2 1v2l-2 1 2 4 2-1 2 1v2h4v-2l2-1 2 1 2-4-2-1z'],
+        ],
         'Mon compte' => [
             ['Profil et mot de passe', 'admin.account.profile', null, 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M5 20c0-3 3.1-5 7-5s7 2 7 5'],
             ['Mes sessions', 'admin.account.sessions', null, 'M4 5h16v11H4zM8 20h8M12 16v4'],
