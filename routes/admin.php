@@ -4,9 +4,12 @@ use App\Http\Controllers\Admin\ActivityExportController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\DonationCertificateController;
 use App\Http\Controllers\Admin\DonationExportController;
+use App\Http\Controllers\Admin\DonationReportExportController;
+use App\Http\Controllers\Admin\ExportDownloadController;
 use App\Http\Controllers\Admin\MediaAltExportController;
 use App\Http\Controllers\Admin\NotificationController;
 use App\Http\Controllers\Admin\PingController;
+use App\Http\Controllers\Admin\SeoAuditExportController;
 use App\Http\Controllers\Admin\TwoFactorSetupController;
 use App\Livewire\Admin\Account\Profile;
 use App\Livewire\Admin\Account\Sessions;
@@ -26,15 +29,33 @@ use App\Livewire\Admin\Content\Stats;
 use App\Livewire\Admin\Content\Team;
 use App\Livewire\Admin\Content\Testimonials;
 use App\Livewire\Admin\Donations\Index as DonationsIndex;
-use App\Livewire\Admin\Inbox\Applications;
+use App\Livewire\Admin\Donations\Show as DonationShow;
 use App\Livewire\Admin\Inbox\Messages;
-use App\Livewire\Admin\Inbox\Subscribers;
+use App\Livewire\Admin\Inbox\MessageShow;
+use App\Livewire\Admin\Legal\Banner;
+use App\Livewire\Admin\Legal\Consents;
+use App\Livewire\Admin\Legal\Cookies;
+use App\Livewire\Admin\Legal\DataRequests;
+use App\Livewire\Admin\Legal\DataRequestShow;
+use App\Livewire\Admin\Legal\Documents as LegalDocuments;
+use App\Livewire\Admin\Legal\Retention;
 use App\Livewire\Admin\Media\AltReview as MediaAltReview;
 use App\Livewire\Admin\Media\Library as MediaLibraryPage;
+use App\Livewire\Admin\Members\Applications;
+use App\Livewire\Admin\Members\ApplicationShow;
+use App\Livewire\Admin\Members\Index as MembersIndex;
+use App\Livewire\Admin\Members\MemberCreate;
+use App\Livewire\Admin\Members\MemberShow;
+use App\Livewire\Admin\Newsletter\Index as NewsletterIndex;
+use App\Livewire\Admin\Newsletter\Settings as NewsletterSettings;
 use App\Livewire\Admin\Notifications\Index as NotificationsIndex;
 use App\Livewire\Admin\Pages\Sections as PageSections;
+use App\Livewire\Admin\Platform\Health;
 use App\Livewire\Admin\Roles\Index as RolesIndex;
+use App\Livewire\Admin\Seo\Audit as SeoAudit;
+use App\Livewire\Admin\Seo\Defaults as SeoDefaults;
 use App\Livewire\Admin\Seo\Index as SeoIndex;
+use App\Livewire\Admin\Seo\Sitemap as SeoSitemap;
 use App\Livewire\Admin\Settings\Forms as SettingsForms;
 use App\Livewire\Admin\Settings\OfficialFigures as SettingsOfficialFigures;
 use App\Livewire\Admin\Settings\Site as SettingsSite;
@@ -78,6 +99,8 @@ Route::get('/parametres/formulaires', SettingsForms::class)->middleware('can:set
 // Fonds de donation : dons, statuts, rapprochement, fonds, journal, passerelles ; export CSV et attestation PDF
 Route::get('/dons', DonationsIndex::class)->middleware('can:donations.view')->name('donations.index');
 Route::get('/dons/export', DonationExportController::class)->middleware(['can:donations.export', 'throttle:6,1'])->name('donations.export');
+Route::get('/dons/rapport/export', DonationReportExportController::class)->middleware(['can:donations.export', 'throttle:6,1'])->name('donations.report.export');
+Route::get('/dons/{donation}', DonationShow::class)->middleware('can:donations.view')->whereNumber('donation')->name('donations.show');
 Route::get('/dons/attestations/{certificate}', DonationCertificateController::class)->middleware('can:donations.confirm')->name('donations.certificate');
 
 // Phase 7 : modules de contenu (lecture : droit de lecture du module ; écriture : politique du modèle, revérifiée à chaque action)
@@ -103,7 +126,33 @@ Route::get('/parametres/organisation', SettingsSite::class)->middleware('can:set
 Route::get('/journal', ActivityIndex::class)->middleware('can:activity.view')->name('activity.index');
 Route::get('/journal/export', ActivityExportController::class)->middleware(['can:activity.export', 'throttle:6,1'])->name('activity.export');
 
-// Listes en lecture seule (le traitement est la phase 8) : messages de contact, demandes d'adhésion, abonnés
-Route::get('/messages', Messages::class)->middleware('can:messages.view')->name('messages.index');
+// Phase 8 : relations (adhésions et membres, messages, lettre d'information). Lecture par permission du module ; chaque action revérifie côté serveur.
 Route::get('/adhesions', Applications::class)->middleware('can:applications.view')->name('applications.index');
-Route::get('/abonnes', Subscribers::class)->middleware('can:newsletter.view')->name('subscribers.index');
+Route::get('/adhesions/{application}', ApplicationShow::class)->middleware('can:applications.view')->whereNumber('application')->name('applications.show');
+Route::get('/membres', MembersIndex::class)->middleware('can:members.view')->name('members.index');
+Route::get('/membres/nouveau', MemberCreate::class)->middleware('can:members.create')->name('members.create');
+Route::get('/membres/{member}', MemberShow::class)->middleware('can:members.view')->whereNumber('member')->name('members.show');
+Route::get('/messages', Messages::class)->middleware('can:messages.view')->name('messages.index');
+Route::get('/messages/{message}', MessageShow::class)->middleware('can:messages.view')->whereNumber('message')->name('messages.show');
+Route::get('/abonnes', NewsletterIndex::class)->middleware('can:newsletter.view')->name('subscribers.index');
+Route::get('/abonnes/reglages', NewsletterSettings::class)->middleware('can:newsletter.view')->name('newsletter.settings');
+
+// Exports CSV sécurisés : lien signé de 10 minutes, jeton à usage unique, permission revérifiée (plan 8.9)
+Route::get('/exports/{token}', ExportDownloadController::class)->middleware(['signed', 'throttle:6,1'])->name('exports.download');
+
+// Conformité : textes légaux, cookies, bandeau, consentements, droits des personnes, conservation
+Route::get('/conformite/documents', LegalDocuments::class)->middleware('can:pages.view')->name('legal.documents');
+Route::get('/conformite/cookies', Cookies::class)->middleware('can:settings.view')->name('legal.cookies');
+Route::get('/conformite/bandeau', Banner::class)->middleware('can:settings.view')->name('legal.banner');
+Route::get('/conformite/consentements', Consents::class)->middleware('can:privacy.view')->name('privacy.consents');
+Route::get('/conformite/droits', DataRequests::class)->middleware('can:privacy.view')->name('privacy.requests');
+Route::get('/conformite/droits/nouvelle', DataRequestShow::class)->middleware('can:privacy.manage')->name('privacy.requests.create');
+Route::get('/conformite/droits/{dataRequest}', DataRequestShow::class)->middleware('can:privacy.view')->whereNumber('dataRequest')->name('privacy.requests.show');
+Route::get('/conformite/conservation', Retention::class)->middleware('can:privacy.view')->name('privacy.retention');
+
+// SEO : valeurs par défaut, sitemap et robots, audit ; santé et maintenance (super-administrateur)
+Route::get('/seo/valeurs', SeoDefaults::class)->middleware('can:content.view')->name('seo.defaults');
+Route::get('/seo/sitemap', SeoSitemap::class)->middleware('can:content.view')->name('seo.sitemap');
+Route::get('/seo/audit', SeoAudit::class)->middleware('can:content.view')->name('seo.audit');
+Route::get('/seo/audit/export', SeoAuditExportController::class)->middleware(['can:content.view', 'throttle:6,1'])->name('seo.audit.export');
+Route::get('/sante', Health::class)->middleware('can:platform.health')->name('health');

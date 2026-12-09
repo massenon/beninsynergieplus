@@ -150,6 +150,55 @@ return [
     'currency' => 'XOF',
 
     // Valeurs par défaut des réglages éditables (table settings), voir SettingsSeeder
+    /*
+    | Modèles de réponse (fiches d'adhésion et de message) : objet et texte de départ, modifiables avant l'envoi.
+    */
+    'reply_templates' => [
+        'application_welcome' => [
+            'label' => 'Adhésion acceptée',
+            'subject' => 'Bienvenue au sein de BESYP',
+            'body' => "Bonjour,
+
+Nous avons le plaisir de vous confirmer que votre demande d'adhésion est acceptée. Bienvenue au sein du réseau Bénin Synergies PLUS.
+
+Nous reviendrons vers vous très prochainement pour la suite.",
+        ],
+        'application_more_info' => [
+            'label' => 'Demande de précisions',
+            'subject' => "Votre demande d'adhésion à BESYP",
+            'body' => "Bonjour,
+
+Merci pour votre demande d'adhésion. Pour pouvoir l'examiner, pourriez-vous nous préciser les points suivants :
+
+- 
+
+Merci d'avance.",
+        ],
+        'application_declined' => [
+            'label' => 'Adhésion refusée',
+            'subject' => "Réponse à votre demande d'adhésion à BESYP",
+            'body' => "Bonjour,
+
+Merci de l'intérêt que vous portez à BESYP. Après examen, nous ne pouvons pas donner suite à votre demande d'adhésion pour le moment.
+
+Nous restons à votre disposition pour toute question.",
+        ],
+        'message_thanks' => [
+            'label' => 'Accusé et suite donnée',
+            'subject' => 'Votre message à BESYP',
+            'body' => "Bonjour,
+
+Merci pour votre message. Nous l'avons bien reçu et nous revenons vers vous rapidement.",
+        ],
+        'message_testimony' => [
+            'label' => 'Témoignage : accord de diffusion',
+            'subject' => 'Votre témoignage',
+            'body' => "Bonjour,
+
+Merci de votre confiance. Nous ne diffuserons votre témoignage qu'avec votre accord explicite écrit. Souhaitez-vous qu'il soit publié, et sous quelle forme (prénom, anonyme) ?",
+        ],
+    ],
+
     'defaults' => [
         'stats.members_count' => 18952,
         'stats.associations_count' => 50, // Chiffre officiel validé le 2026-12-08 : 50 associations

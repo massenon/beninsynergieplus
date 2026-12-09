@@ -24,8 +24,13 @@
         ],
         'Relations' => [
             ['Demandes d’adhésion', 'admin.applications.index', 'applications.view', 'M16 11a4 4 0 1 0-8 0M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6'],
+            ['Membres', 'admin.members.index', 'members.view', 'M16 11a4 4 0 1 0-8 0M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6M18 8h4M20 6v4'],
             ['Messages de contact', 'admin.messages.index', 'messages.view', 'M4 5h16v14H4zM4 7l8 6 8-6'],
-            ['Abonnés lettre d’information', 'admin.subscribers.index', 'newsletter.view', 'M4 5h16v14H4zM4 7l8 6 8-6'],
+            ['Lettre d’information', 'admin.subscribers.index', 'newsletter.view', 'M4 5h16v14H4zM4 7l8 6 8-6'],
+        ],
+        'Conformité' => [
+            ['Pages légales et cookies', 'admin.legal.documents', 'pages.view', 'M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4'],
+            ['Droits des personnes', 'admin.privacy.requests', 'privacy.view', 'M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4'],
         ],
         'Contenu' => [
             ['Pages et sections', 'admin.pages.index', 'pages.view', 'M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h6'],
@@ -57,6 +62,7 @@
             ['Utilisateurs', 'admin.users.index', 'users.view', 'M16 11a4 4 0 1 0-8 0M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6'],
             ['Rôles et droits', 'admin.roles.index', 'roles.view', 'M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4'],
             ['Journal d’activité', 'admin.activity.index', 'activity.view', 'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01'],
+            ['Santé et maintenance', 'admin.health', 'platform.health', 'M3 12h4l2-6 4 12 2-6h6'],
         ],
         'Mon compte' => [
             ['Profil et mot de passe', 'admin.account.profile', null, 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M5 20c0-3 3.1-5 7-5s7 2 7 5'],
@@ -140,6 +146,9 @@
 
     <main id="contenu" tabindex="-1" class="mx-auto max-w-[1440px] px-4 py-6 sm:px-6">
         <h1 class="mb-6 text-[clamp(1.5rem,1.2rem+1.2vw,2rem)] font-extrabold leading-tight tracking-tight">{{ $heading ?? $title }}</h1>
+        @if (($moduleTabs = \App\Support\AdminTabs::for(request()->route()?->getName())) !== [])
+            <nav class="tabs mb-5" aria-label="Écrans du module">@foreach ($moduleTabs as $tab)<a href="{{ route($tab['route']) }}" wire:navigate @if ($tab['active']) aria-current="page" @endif>{{ $tab['label'] }}</a>@endforeach</nav>
+        @endif
         {{ $slot }}
     </main>
     <footer class="px-6 pb-6 text-xs text-muted">BESYP · v{{ config('besyp.version', '0.1.0') }}</footer>

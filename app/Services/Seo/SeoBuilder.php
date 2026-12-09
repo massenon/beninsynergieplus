@@ -6,6 +6,7 @@ namespace App\Services\Seo;
 
 use App\Models\Article;
 use App\Models\Media;
+use App\Models\Setting;
 use App\Models\SocialLink;
 use App\Services\Site\ContentReader;
 use Illuminate\Support\Str;
@@ -21,6 +22,14 @@ final class SeoBuilder
     public const ROBOTS_NOINDEX = 'noindex,follow';
 
     public const SUFFIX = ' | BESYP';
+
+    /** Suffixe de titre (réglage `seo.title_suffix`, « | BESYP » par défaut). */
+    public static function suffix(): string
+    {
+        $v = Setting::get('seo.title_suffix');
+
+        return is_string($v) && trim($v) !== '' ? ' '.ltrim($v) : self::SUFFIX;
+    }
 
     public function __construct(private readonly ContentReader $reader, private readonly SocialImage $images) {}
 
@@ -40,7 +49,7 @@ final class SeoBuilder
         $slug = (string) $page['slug'];
         $path = $page['canonical_path'] ?: ($slug === '' ? '/' : '/'.$slug);
         $trail = $slug === '' ? [] : [['label' => (string) $page['name'], 'path' => $path]];
-        $title = $page['has_seo_title'] ? (string) $page['title'] : $page['title'].self::SUFFIX;
+        $title = $page['has_seo_title'] ? (string) $page['title'] : $page['title'].self::suffix();
         $description = (string) $page['description'];
         $image = $this->images->forMedia($this->media($page['og_media_id'] ?? null), $title);
         $robots = $this->robots((string) $page['robots']);
@@ -86,7 +95,7 @@ final class SeoBuilder
     {
         $path = '/actualites/'.$article->slug;
         $trail = [['label' => 'Actualités', 'path' => '/actualites'], ['label' => Str::limit($article->title, 48), 'path' => $path]];
-        $title = (string) ($article->meta_title ?: $article->title.self::SUFFIX);
+        $title = (string) ($article->meta_title ?: $article->title.self::suffix());
         $description = (string) ($article->meta_description ?: $article->excerpt);
         $media = $this->media($article->og_image_media_id ?? $article->cover_media_id);
         $image = $this->images->forMedia($media, $article->title);
@@ -156,6 +165,10 @@ final class SeoBuilder
     /** @param  list<array{label: string, path: string}>  $trail */
     public function make(string $title, string $description, string $path, string $robots, string $ogType, string $ogTitle, string $ogDescription, array $image, array $trail, array $nodes, ?string $published = null, ?string $modified = null): SeoData
     {
+        if (trim($description) === '' && is_string($fallback = Setting::get('seo.default_description')) && $fallback !== '') {
+            $description = $fallback;
+            $ogDescription = $ogDescription !== '' ? $ogDescription : $fallback;
+        }
         $base = self::base();
         $graph = [JsonLd::organization($this->organization()), JsonLd::website($base, 'BESYP')];
         if ($trail !== []) {

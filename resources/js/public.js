@@ -38,10 +38,15 @@ d.addEventListener('keydown', (e) => {
 });
 
 /* ---------- Bandeau de cookies (clé besyp-cookies, 12 mois) ---------- */
+// Durée de mémorisation du choix : réglage `cookies.memory_months` (12 mois par défaut), transmis par le bandeau
+const keepMs = () => {
+    const months = Number(d.getElementById('ck-banner')?.dataset.months);
+    return months > 0 ? months * (YEAR / 12) : YEAR;
+};
 const read = () => {
     try {
         const v = JSON.parse(localStorage.getItem(KEY));
-        if (v && v.t && Date.now() - v.t < YEAR) return v;
+        if (v && v.t && Date.now() - v.t < keepMs()) return v;
     } catch (e) { /* stockage indisponible */ }
     return null;
 };

@@ -73,6 +73,7 @@ body { font-family: var(--font-sans); color: var(--color-ink); line-height: 1.65
     .alert-info { background: #e8eaff; color: #1a1f8a; }
     .alert-error { background: #fde8e5; color: #8a1508; }
     .alert-success { background: #dff5ec; color: #0a5c47; }
+    .alert-warn { background: #fff1c2; color: #5c4300; }
 
     .nav-item {
         display: flex; align-items: center; gap: .75rem; min-height: 44px; padding: .5rem .9rem;
@@ -112,8 +113,8 @@ main:focus { outline: none; }
 
 /* Onglets et pastilles de navigation */
 .tabs { display: inline-flex; flex-wrap: wrap; gap: .25rem; }
-.tabs button { min-height: 44px; padding: .4rem 1rem; border: 0; border-bottom: 4px solid transparent; background: transparent; font: inherit; font-weight: 700; cursor: pointer; color: var(--color-muted); }
-.tabs button[aria-selected='true'], .tabs button[aria-pressed='true'] { color: var(--color-ink); border-bottom-color: var(--color-sun); }
+.tabs button, .tabs a { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1rem; border: 0; border-bottom: 4px solid transparent; background: transparent; font: inherit; font-weight: 700; cursor: pointer; color: var(--color-muted); }
+.tabs button[aria-selected='true'], .tabs button[aria-pressed='true'], .tabs a[aria-current='page'] { color: var(--color-ink); border-bottom-color: var(--color-sun); }
 .pill { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1.1rem; border-radius: 999px; border: 2px solid var(--color-ink); background: #fff; font-weight: 700; font-size: .9rem; }
 .pill-on { background: var(--color-ink); color: #fff; }
 

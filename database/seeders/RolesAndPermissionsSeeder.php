@@ -78,6 +78,9 @@ class RolesAndPermissionsSeeder extends Seeder
         'settings.view' => 'SA',
         'settings.update' => 'SA',
         'settings.security' => 'S',
+        'privacy.view' => 'SA',
+        'privacy.manage' => 'SA',
+        'platform.health' => 'S',
         'system.force_delete' => 'S',
     ];
 

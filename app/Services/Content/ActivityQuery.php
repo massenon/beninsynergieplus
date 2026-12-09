@@ -25,10 +25,10 @@ final class ActivityQuery
             $q->where('event', $f['event']);
         }
         if (filled($f['from'] ?? null) && strtotime((string) $f['from']) !== false) {
-            $q->where('created_at', '>=', Carbon::parse($f['from'], config('app.timezone'))->startOfDay()->utc());
+            $q->where('created_at', '>=', Carbon::parse($f['from'], config('app.timezone'))->startOfDay());
         }
         if (filled($f['to'] ?? null) && strtotime((string) $f['to']) !== false) {
-            $q->where('created_at', '<=', Carbon::parse($f['to'], config('app.timezone'))->endOfDay()->utc());
+            $q->where('created_at', '<=', Carbon::parse($f['to'], config('app.timezone'))->endOfDay());
         }
         if (filled($f['q'] ?? null)) {
             $q->where('description', 'like', '%'.addcslashes((string) $f['q'], '%_\\').'%');

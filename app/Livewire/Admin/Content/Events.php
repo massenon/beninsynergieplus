@@ -32,7 +32,7 @@ class Events extends ResourceManager
 
     protected function intro(): string
     {
-        return 'Journées, festivals et rencontres affichés sur la page Événements et sur leur page détail.';
+        return 'Journées, festivals et rencontres affichés sur la page Événements, sur l’accueil (cartes « mis en avant », trois au maximum) et sur leur page détail. Ces fiches pilotent l’affichage du site public.';
     }
 
     protected function searchable(): array

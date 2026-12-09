@@ -17,7 +17,7 @@
 @if ($data->publishedTime)<meta property="article:published_time" content="{{ $data->publishedTime }}">@endif
 @if ($data->modifiedTime)<meta property="article:modified_time" content="{{ $data->modifiedTime }}">@endif
 @endif
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ $data->ogTitle }}">
+<meta name="twitter:card" content="summary_large_image">@if (filled($tw = \App\Models\Setting::get('seo.twitter_handle')))<meta name="twitter:site" content="{{ $tw }}">@endif<meta name="twitter:title" content="{{ $data->ogTitle }}">
 @if ($data->ogDescription !== '')<meta name="twitter:description" content="{{ $data->ogDescription }}">@endif
 <meta name="twitter:image" content="{{ $data->image }}">
 @if ($data->imageAlt !== '')<meta name="twitter:image:alt" content="{{ $data->imageAlt }}">@endif

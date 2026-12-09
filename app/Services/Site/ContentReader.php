@@ -28,7 +28,7 @@ final class ContentReader
     private const VERSION_KEY = 'content.version';
 
     /** Forme des tableaux mis en cache : à incrémenter quand elle change (évite de relire un cache d'un déploiement précédent). */
-    private const SHAPE = 3;
+    private const SHAPE = 4;
 
     /** Blocs partagés par les pages détail d'événement (même balisage que sur « Qui sommes-nous »). */
     private const SHARED_SECTIONS = ['about.section.08', 'about.section.09'];
@@ -121,7 +121,13 @@ final class ContentReader
         $out = [];
         foreach ($sections as $section) {
             $data = $section->data;
-            $html = (string) Figures::inject((string) ($data['html'] ?? ''));
+            $stored = (string) ($data['html'] ?? '');
+            // Sections pilotées par les fiches (programmes, équipe, partenaires, témoignages, événements) : bloc répétitif régénéré
+            $generated = app(DynamicSections::class)->apply($section->source_key, $stored);
+            if ($generated === null) {
+                continue;
+            }
+            $html = (string) Figures::inject($generated);
             if ($section->type->value === 'counters') {
                 $html = $this->counters($html, str_starts_with((string) $section->source_key, 'home.') ? 'home' : 'about');
             }

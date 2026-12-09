@@ -30,6 +30,11 @@ parameters:
                 - foreach.emptyArray
                 - function.impossibleType
                 - notIdentical.alwaysTrue
+                - return.type
+                - argument.unresolvableType
+                - deadCode.unreachable
+                - booleanOr.alwaysTrue
+                - booleanAnd.alwaysTrue
                 - booleanOr.rightAlwaysFalse
             paths:
                 - app/Livewire/Admin/Resources/*
@@ -42,3 +47,17 @@ parameters:
                 - app/Services/Content/*
                 - app/Services/Media/MediaLibrary.php
                 - app/Support/Html/HtmlSanitizer.php
+                # Phase 8 : mêmes modèles non annotés (casts d'énumération, agrégats `selectRaw`) ; dette à résorber en phase 10
+                - app/Livewire/Admin/Legal/*
+                - app/Livewire/Admin/Members/*
+                - app/Livewire/Admin/Newsletter/*
+                - app/Livewire/Admin/Donations/*
+                - app/Livewire/Admin/Platform/*
+                - app/Livewire/Admin/Seo/*
+                - app/Livewire/Admin/RelationList.php
+                - app/Livewire/Admin/SettingsForm.php
+                - app/Livewire/Concerns/ManagesPersonRecord.php
+                - app/Services/Privacy/*
+                - app/Services/Members/*
+                - app/Services/Legal/*
+                - app/Services/Seo/*

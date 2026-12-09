@@ -47,6 +47,12 @@ class Index extends Component
     #[Url(as: 'q')]
     public string $search = '';
 
+    #[Url(as: 'du')]
+    public string $reportFrom = '';
+
+    #[Url(as: 'au')]
+    public string $reportTo = '';
+
     // Motif (annulation, remboursement, annulation d'attestation)
     public ?int $reasonId = null;
 
@@ -70,7 +76,7 @@ class Index extends Component
     public function mount(): void
     {
         Gate::authorize('donations.view');
-        if (! in_array($this->tab, ['dons', 'fonds', 'journal', 'passerelles'], true)) {
+        if (! in_array($this->tab, ['dons', 'fonds', 'journal', 'rapport', 'passerelles'], true)) {
             $this->tab = 'dons';
         }
     }
@@ -92,7 +98,7 @@ class Index extends Component
 
     public function setTab(string $tab): void
     {
-        $this->tab = in_array($tab, ['dons', 'fonds', 'journal', 'passerelles'], true) ? $tab : 'dons';
+        $this->tab = in_array($tab, ['dons', 'fonds', 'journal', 'rapport', 'passerelles'], true) ? $tab : 'dons';
         $this->resetPage();
     }
 
@@ -237,6 +243,32 @@ class Index extends Component
         return true;
     }
 
+    /**
+     * DON-3 : synthèse par période (nombre, montants CONFIRMÉS, répartition par mode et par mois), sans aucune coordonnée de donateur.
+     *
+     * @return array{from: string, to: string, count: int, total: int, by_method: list<array{label: string, n: int, total: int}>, by_month: list<array{month: string, n: int, total: int}>}
+     */
+    public static function reportData(string $from, string $to): array
+    {
+        $from = preg_match('/^\d{4}-\d{2}-\d{2}$/', $from) === 1 ? $from : now()->startOfYear()->toDateString();
+        $to = preg_match('/^\d{4}-\d{2}-\d{2}$/', $to) === 1 ? $to : now()->toDateString();
+        $q = fn () => Donation::query()->where('status', DonationStatus::Confirmed->value)->whereDate('confirmed_at', '>=', $from)->whereDate('confirmed_at', '<=', $to);
+        $methods = $q()->selectRaw('payment_method, count(*) as n, coalesce(sum(amount),0) as total')->groupBy('payment_method')->get();
+        $months = $q()->get(['confirmed_at', 'amount'])->groupBy(fn ($d) => $d->confirmed_at->format('Y-m'))->sortKeys();
+
+        return [
+            'from' => $from, 'to' => $to, 'count' => (int) $q()->count(), 'total' => (int) $q()->sum('amount'),
+            'by_method' => $methods->map(fn ($r) => ['label' => $r->payment_method?->label() ?? 'Non précisé', 'n' => (int) $r->n, 'total' => (int) $r->total])->values()->all(),
+            'by_month' => $months->map(fn ($rows, $month) => ['month' => (string) $month, 'n' => $rows->count(), 'total' => (int) $rows->sum('amount')])->values()->all(),
+        ];
+    }
+
+    /** @return array<string, mixed> */
+    private function report(): array
+    {
+        return self::reportData($this->reportFrom, $this->reportTo);
+    }
+
     public function render(GatewayManager $gateways): View
     {
         Gate::authorize('donations.view');
@@ -249,6 +281,7 @@ class Index extends Component
         $totals = Donation::query()->selectRaw('status, count(*) as n, coalesce(sum(amount),0) as total')->groupBy('status')->get()->keyBy(fn ($r) => $r->status->value);
 
         return view('livewire.admin.donations.index', [
+            'report' => $this->tab === 'rapport' ? $this->report() : null,
             'donations' => $this->tab === 'dons' ? (clone $base)->with(['fund', 'certificates'])->latest('id')->paginate(15) : null,
             'funds' => DonationFund::query()->withCount('donations')->withSum(['donations as confirmed_total' => fn ($q) => $q->where('status', DonationStatus::Confirmed->value)], 'amount')->orderBy('position')->get(),
             'fundOptions' => DonationFund::query()->orderBy('position')->get(['id', 'name']),

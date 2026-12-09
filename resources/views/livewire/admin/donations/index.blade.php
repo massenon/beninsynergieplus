@@ -15,7 +15,7 @@
     </dl>
 
     <div role="tablist" aria-label="Sections" class="tabs mb-4">
-        @foreach (['dons' => 'Dons', 'fonds' => 'Fonds', 'journal' => 'Journal'] + ($can['gateways'] ? ['passerelles' => 'Passerelles'] : []) as $key => $label)
+        @foreach (['dons' => 'Dons', 'fonds' => 'Fonds', 'journal' => 'Journal', 'rapport' => 'Rapport'] + ($can['gateways'] ? ['passerelles' => 'Passerelles'] : []) as $key => $label)
             <button type="button" role="tab" id="tab-d-{{ $key }}" aria-selected="{{ $tab === $key ? 'true' : 'false' }}" aria-controls="panel-d" wire:click="setTab('{{ $key }}')">{{ $label }}</button>
         @endforeach
     </div>
@@ -38,7 +38,7 @@
                 @forelse ($donations as $d)
                     @php($cert = $d->certificates->firstWhere('voided_at', null))
                     <tr wire:key="don-{{ $d->id }}">
-                        <th scope="row" class="whitespace-nowrap">{{ $d->reference }}</th>
+                        <th scope="row" class="whitespace-nowrap"><a class="font-bold text-indigo underline" href="{{ route('admin.donations.show', $d) }}" wire:navigate>{{ $d->reference }}</a></th>
                         <td class="whitespace-nowrap">{{ $d->created_at->timezone(config('app.timezone'))->format('d/m/Y H:i') }}</td>
                         <td>@if ($d->isAnonymized())<em>Anonymisé</em>@elseif ($pii){{ $d->first_name }} {{ $d->last_name }}<br><span class="text-muted">{{ $d->email }}</span>@else{{ $mask($d->first_name) }} {{ $mask($d->last_name) }}<br><span class="text-muted">{{ \App\Support\Mask::email($d->email) }}</span>@endif</td>
                         <td class="whitespace-nowrap text-right font-bold">{{ $d->formattedAmount() }}</td>
@@ -115,6 +115,25 @@
             </table>
         </div>
         <div class="mt-4">{{ $ledger->links() }}</div>
+    @elseif ($tab === 'rapport')
+        <form class="mb-4 flex flex-wrap items-end gap-3" wire:submit.prevent>
+            <div><label class="field-label" for="rp-from">Du</label><input class="field-input" id="rp-from" type="date" wire:model.live="reportFrom"></div>
+            <div><label class="field-label" for="rp-to">Au</label><input class="field-input" id="rp-to" type="date" wire:model.live="reportTo"></div>
+            @if ($can['export'])<a class="btn btn-line ml-auto" href="{{ route('admin.donations.report.export', ['du' => $report['from'], 'au' => $report['to']]) }}">Exporter le rapport en CSV</a>@endif
+        </form>
+        <p class="mb-4 text-muted">Dons confirmés du {{ \Illuminate\Support\Carbon::parse($report['from'])->format('d/m/Y') }} au {{ \Illuminate\Support\Carbon::parse($report['to'])->format('d/m/Y') }}, selon la date de confirmation. Aucune coordonnée de donateur dans ce rapport.</p>
+        <dl class="mb-5 grid gap-4 sm:grid-cols-2">
+            <div class="card"><dt class="text-sm text-muted">Dons confirmés</dt><dd class="text-2xl font-extrabold">{{ $report['count'] }}</dd></div>
+            <div class="card"><dt class="text-sm text-muted">Montant confirmé</dt><dd class="text-2xl font-extrabold">{{ number_format($report['total'], 0, ',', "\u{202F}") }} XOF</dd></div>
+        </dl>
+        <div class="grid gap-5 lg:grid-cols-2">
+            <div class="card overflow-x-auto p-0"><table class="table w-full text-sm"><caption class="sr-only">Répartition par mode de paiement</caption>
+                <thead><tr><th scope="col">Mode</th><th scope="col" class="text-right">Dons</th><th scope="col" class="text-right">Montant</th></tr></thead>
+                <tbody>@forelse ($report['by_method'] as $r)<tr><th scope="row">{{ $r['label'] }}</th><td class="text-right">{{ $r['n'] }}</td><td class="text-right">{{ number_format($r['total'], 0, ',', "\u{202F}") }} XOF</td></tr>@empty<tr><td colspan="3" class="p-6 text-center text-muted">Aucun don confirmé sur la période.</td></tr>@endforelse</tbody></table></div>
+            <div class="card overflow-x-auto p-0"><table class="table w-full text-sm"><caption class="sr-only">Répartition par mois</caption>
+                <thead><tr><th scope="col">Mois</th><th scope="col" class="text-right">Dons</th><th scope="col" class="text-right">Montant</th></tr></thead>
+                <tbody>@forelse ($report['by_month'] as $r)<tr><th scope="row">{{ \Illuminate\Support\Carbon::parse($r['month'].'-01')->translatedFormat('F Y') }}</th><td class="text-right">{{ $r['n'] }}</td><td class="text-right">{{ number_format($r['total'], 0, ',', "\u{202F}") }} XOF</td></tr>@empty<tr><td colspan="3" class="p-6 text-center text-muted">Aucun don confirmé sur la période.</td></tr>@endforelse</tbody></table></div>
+        </div>
     @elseif ($tab === 'passerelles' && $can['gateways'])
         <p class="mb-4 max-w-[70ch] text-muted">Seul l’enregistrement en base est actif. KKiaPay, FedaPay et PayPal sont des squelettes non activés : ils le seront par configuration (.env) et accord du client. Aucune clé n’est affichée ici.</p>
         <div class="card overflow-x-auto p-0"><table class="table w-full text-sm"><caption class="sr-only">État des passerelles</caption>

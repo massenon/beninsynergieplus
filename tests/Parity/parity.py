@@ -75,7 +75,20 @@ def norm_text(s: str) -> str:
     s = re.sub(r'\b20 associations\b', '50 associations', s)
     s = re.sub(r'(associations affiliées) 20(?!\d)', r'\1 50', s)
     s = re.sub(r'(?<!\d)14\+ (Années)', lambda m: f'{datetime.date.today().year - 2010}+ ' + m.group(1), s)
+    # EC-13 : les cartes d'événements de l'accueil lisent les fiches (libellés et casse de la fiche, comme la page Événements)
+    for pattern, repl in EC13_EVENT_TEXTS:
+        s = re.sub(pattern, repl, s, flags=re.I)
     return s
+
+
+# Libellés des cartes d'événements de l'accueil : référence statique (« & », majuscules) -> fiche d'administration
+EC13_EVENT_TEXTS = [
+    (r'Plaidoyer (?:&|et) Droits', 'Plaidoyer et droits'),
+    (r'Événement Culturel', 'Événement culturel'),
+    (r'Santé (?:&|et) Prévention', 'Santé et prévention'),
+    (r'1er Mars : Journée Mondiale Zéro Discrimination', '1er mars : Journée mondiale Zéro Discrimination'),
+    (r'1er Décembre : Journée Internationale de Lutte contre le VIH/SIDA', '1er décembre : Journée internationale de lutte contre le VIH/SIDA'),
+]
 
 
 def clean_href(href: str) -> str:

@@ -25,9 +25,9 @@ class Team extends ResourceManager
         return 'membre de l’équipe';
     }
 
-    protected function notice(): string
+    protected function intro(): string
     {
-        return 'Ces fiches structurées sont conservées en base ; l’affichage public de cette rubrique reste le contenu des sections de page (Pages et sections, ADR-52).';
+        return 'Ces fiches pilotent l’affichage du site public.';
     }
 
     protected function searchable(): array

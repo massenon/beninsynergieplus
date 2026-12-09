@@ -80,6 +80,9 @@ Légende : S super-admin, A admin, E éditeur, G gestionnaire, L lecteur. `x` ac
 | Paramètres | `settings.view` | x | x | - | - | - |
 | Paramètres | `settings.update` (site, coordonnées, dons) | x | x | - | - | - |
 | Paramètres | `settings.security` | x | - | - | - | - |
+| Conformité | `privacy.view` (consentements, droits des personnes, conservation) | x | x | - | - | - |
+| Conformité | `privacy.manage` (traiter une demande de droits, effacer une personne, purge à blanc) | x | x | - | - | - |
+| Plateforme | `platform.health` (santé, tâches, caches) | x | - | - | - | - |
 | Suppression définitive | `*.force_delete` | x | - | - | - | - |
 
 Remarques : « Pages légales » : l'éditeur propose, l'administrateur publie (contenu juridique). Le lecteur voit les données personnelles masquées (`m`) via `Support\Mask`. Toute permission absente de ce tableau est refusée par défaut (liste blanche).

@@ -26,9 +26,9 @@ class Programs extends ResourceManager
         return 'programme';
     }
 
-    protected function notice(): string
+    protected function intro(): string
     {
-        return 'Ces fiches structurées sont conservées en base. L’affichage public des programmes reste le contenu des sections de la page « Actions et programmes » (Pages et sections) : modifiez le texte visible là-bas (ADR-52).';
+        return 'Ces fiches pilotent l’affichage du site public.';
     }
 
     protected function searchable(): array

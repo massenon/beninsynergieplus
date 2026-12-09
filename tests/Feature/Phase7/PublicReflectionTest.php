@@ -36,11 +36,13 @@ class PublicReflectionTest extends Phase7TestCase
         $event = Event::query()->where('slug', 'rencontre-reflection')->firstOrFail();
         $t->call('publish', $event->id);
         $this->get('/evenements/rencontre-reflection')->assertOk()->assertSee('Rencontre de la reflection');
-        // Les cartes de la page « Événements » sont du HTML de section (ADR-52) ; la fiche est liée depuis les autres fiches et le plan du site
+        // La fiche pilote la carte de la page « Événements » (phase 8) et figure au plan du site
+        $this->get('/evenements')->assertSee('href="/evenements/rencontre-reflection"', false)->assertSee('Rencontre de la reflection');
         $this->assertStringContainsString('/evenements/rencontre-reflection', (string) $this->get('/sitemap.xml')->getContent());
 
         $t->call('publish', $event->id);
         $this->get('/evenements/rencontre-reflection')->assertNotFound();
+        $this->get('/evenements')->assertDontSee('/evenements/rencontre-reflection', false);
     }
 
     public function test_article_text_is_sanitized_and_appears_on_the_public_page(): void

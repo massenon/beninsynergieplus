@@ -16,11 +16,16 @@ use App\Models\Media;
 use App\Models\NavigationItem;
 use App\Models\Page;
 use App\Models\PageSection;
+use App\Models\Partner;
 use App\Models\Poster;
+use App\Models\Program;
+use App\Models\ProgramPillar;
 use App\Models\Redirect;
 use App\Models\Setting;
 use App\Models\SocialLink;
 use App\Models\Stat;
+use App\Models\TeamMember;
+use App\Models\Testimonial;
 use App\Services\Forms\FormState;
 use App\Services\Import\ContentImporter;
 use App\Services\Seo\SeoBuilder;
@@ -54,7 +59,7 @@ class AppServiceProvider extends ServiceProvider
         Gate::before(fn ($user) => $user->hasRole('super-admin') ? true : null);
 
         // Cache du contenu public (ContentReader) : invalidé à chaque enregistrement ou suppression d'un modèle de contenu.
-        foreach ([Page::class, PageSection::class, Event::class, Media::class, Stat::class, Setting::class, Poster::class, Article::class, FaqItem::class, FaqGroup::class, SocialLink::class, LegalDocument::class, LegalDocumentVersion::class, Redirect::class, NavigationItem::class] as $model) {
+        foreach ([Page::class, PageSection::class, Event::class, Media::class, Stat::class, Setting::class, Poster::class, Article::class, FaqItem::class, FaqGroup::class, SocialLink::class, LegalDocument::class, LegalDocumentVersion::class, Redirect::class, NavigationItem::class, Program::class, ProgramPillar::class, TeamMember::class, Partner::class, Testimonial::class] as $model) {
             $model::saved(fn () => ContentReader::flush());
             $model::deleted(fn () => ContentReader::flush());
         }

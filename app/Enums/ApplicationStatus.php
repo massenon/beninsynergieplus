@@ -24,6 +24,30 @@ enum ApplicationStatus: string
         };
     }
 
+    /**
+     * Machine à états (MBR-AC-01) : transitions normales. Nouvelle -> en examen, acceptée, refusée ou archivée ; en examen -> acceptée,
+     * refusée ou archivée ; acceptée et refusée -> archivée. Aucun retour en arrière sans la permission `applications.override`
+     * (qui rouvre une décision : acceptée, refusée ou archivée -> en examen).
+     *
+     * @return list<self>
+     */
+    public function next(bool $override = false): array
+    {
+        $normal = match ($this) {
+            self::New => [self::InReview, self::Accepted, self::Rejected, self::Archived],
+            self::InReview => [self::Accepted, self::Rejected, self::Archived],
+            self::Accepted, self::Rejected => [self::Archived],
+            self::Archived => [],
+        };
+
+        return $override && $this !== self::New && $this !== self::InReview ? [...$normal, self::InReview] : $normal;
+    }
+
+    public function canMoveTo(self $to, bool $override = false): bool
+    {
+        return in_array($to, $this->next($override), true);
+    }
+
     /** @return list<string> */
     public static function values(): array
     {

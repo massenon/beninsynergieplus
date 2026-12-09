@@ -189,7 +189,7 @@ class Index extends Component
         $descriptions = $models->mapWithKeys(fn (Model $m): array => [$m->getKey() => (string) Figures::inject((string) $m->getAttribute($cols['description']))]);
         $rows = [];
         foreach ($models as $m) {
-            $title = (string) Figures::inject((string) ($m->getAttribute($cols['title']) ?: $m->getAttribute('title').SeoBuilder::SUFFIX));
+            $title = (string) Figures::inject((string) ($m->getAttribute($cols['title']) ?: $m->getAttribute('title').SeoBuilder::suffix()));
             $desc = $descriptions[$m->getKey()];
             $others = $descriptions->except($m->getKey())->values()->all();
             $rows[] = [

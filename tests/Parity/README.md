@@ -53,6 +53,10 @@ Sortie : une ligne `OK` / `ECHEC` par comparaison, `tests/Parity/output/rapport.
 - **Menu de l'en-tête** (EC-11) : la navigation et le bouton du menu mobile sont masqués (`visibility:hidden`) des deux côtés ; la référence statique reçoit les entrées « Actualités » et « Contact » (même balisage) et la feuille `site.css`.
 - **Formulaires** (EC-12) : sur Devenir membre et Faire un don, le formulaire est remplacé des deux côtés par un bloc de 640 px ; son texte et ses liens sortent de la comparaison. Le reste des pages reste soumis aux seuils (0,3 %, hauteur, texte, liens).
 
+## Rubriques pilotées par les fiches (phase 8)
+
+Les sections Programmes, Équipe, Partenaires, Témoignages et cartes d'événements sont régénérées depuis les fiches (`App\Services\Site\DynamicSections`) ; avec les données importées le balisage est identique (test `tests/Feature/Phase7/DynamicSectionsTest.php`). Écarts inévitables : EC-13 (libellés des cartes de l'accueil, normalisés dans `norm_text` par `EC13_EVENT_TEXTS`) et EC-14 (photo de la fiche, texte `sr-only`).
+
 ## Écarts connus et acceptés
 
 Voir FRS §1.3 (EC-01 à EC-12) et `docs/PLAN_IMPLEMENTATION.md` (avancement de la phase 4). Un écart nouveau doit être soit corrigé, soit ajouté à cette liste avec l'accord du client : ne jamais relever le seuil.

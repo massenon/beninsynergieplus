@@ -6,6 +6,7 @@ namespace App\Actions\Forms;
 
 use App\Enums\NewsletterStatus;
 use App\Models\NewsletterSubscriber;
+use App\Models\Setting;
 use App\Notifications\Forms\NewsletterConfirmNotification;
 use App\Services\Forms\AdminNotifier;
 use App\Support\Hash;
@@ -20,6 +21,12 @@ use Illuminate\Support\Str;
 final class SubscribeToNewsletter
 {
     public const HOURS = 48;
+
+    /** Validité du lien de confirmation (réglage `newsletter.expiry_hours`, 48 h par défaut). */
+    public static function hours(): int
+    {
+        return max(1, min(168, (int) (Setting::get('newsletter.expiry_hours') ?: self::HOURS)));
+    }
 
     public function __construct(private AdminNotifier $notifier) {}
 
@@ -37,16 +44,16 @@ final class SubscribeToNewsletter
         $token = Str::random(40);
         $subscriber->fill(['status' => NewsletterStatus::Pending->value, 'source' => $source]);
         $subscriber->token_hash = hash('sha256', $token);
-        $subscriber->token_expires_at = now()->addHours(self::HOURS);
+        $subscriber->token_expires_at = now()->addHours(self::hours());
         $subscriber->unsubscribed_at = null;
         $subscriber->ip_hash = Hash::ip($ip);
         $subscriber->refreshRetention();
         $subscriber->save();
 
         $this->notifier->mail($email, new NewsletterConfirmNotification(
-            URL::temporarySignedRoute('newsletter.confirm', now()->addHours(self::HOURS), ['subscriber' => $subscriber->id, 'token' => $token]),
+            URL::temporarySignedRoute('newsletter.confirm', now()->addHours(self::hours()), ['subscriber' => $subscriber->id, 'token' => $token]),
             URL::signedRoute('newsletter.unsubscribe', ['subscriber' => $subscriber->id]),
-            self::HOURS,
+            self::hours(),
         ));
     }
 }

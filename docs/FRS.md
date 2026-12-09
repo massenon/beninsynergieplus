@@ -99,6 +99,9 @@ Tout autre écart est un défaut.
 | EC-10 | Doublon technique de balises de citation des témoignages supprimé si le rendu est identique | AN-09 |
 | EC-11 | Entrées « Actualités » et « Contact » ajoutées au menu de l'en-tête et au menu mobile ; menu resserré dès 1440 px et menu déroulant de 1024 à 1439 px (ADR-45 remplacé, ADR-19 amendé) | Demande du client (phase 6) ; l'allongement du menu ne tient plus dans l'en-tête de la maquette |
 | EC-12 | Zone des formulaires (Devenir membre, Faire un don, Contact) : assistant d'adhésion en 3 étapes, montants en XOF, consentement et notes (EC-04), leurres (EC-05) ; pied de page : champ de lettre d'information identique, consentement par double opt-in | Formulaires enregistrés (phase 6, D-05, D-06) |
+| EC-13 | Cartes d'événements de l'accueil : libellés et casse de la fiche d'administration (« Plaidoyer et droits », « 1er mars : Journée mondiale… ») au lieu de la maquette (« Plaidoyer & Droits », « 1er Mars : Journée Mondiale… ») ; image de la fiche (640 px) au lieu du fichier 480 px ; l'accueil affiche les événements publiés **mis en avant** (3 au maximum, par ordre de position) | Les fiches pilotent l'affichage public ; une seule source de texte |
+| EC-14 | « Qui sommes-nous » : les portraits de l'équipe viennent de la photo de la fiche (fichiers `adm-N`, même image que les fichiers jumeaux `equipe-N`) ; le texte lu par les lecteurs d'écran du lien « Lire la suite » des cartes d'événements est déduit du titre de la fiche | Une fiche = une photo ; texte `sr-only` non visible |
+| EC-15 | Programmes, équipe, partenaires, témoignages et événements : fiche masquée, supprimée, ajoutée ou réordonnée = reflétée sur le site ; si toutes les fiches d'une rubrique sont masquées, la section disparaît de la page ; si aucune fiche n'a jamais existé, le HTML importé est servi | Pilotage par l'administration (phase 8) |
 
 ## 2. Gabarit : en-tête, pied de page, bandeau cookies
 
