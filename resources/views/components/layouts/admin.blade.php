@@ -24,6 +24,8 @@
             ['Rôles et droits', 'admin.roles.index', 'roles.view', 'M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4'],
         ],
         'Contenu' => [
+            ['Référencement (SEO)', 'admin.seo.index', 'content.view', 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M21 21l-5-5'],
+            ['Textes alternatifs', 'admin.media.alt', 'media.view', 'M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4M9 9h.01'],
             ['Paramètres', 'admin.settings.index', 'settings.view', 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6M19 12l2-1-2-4-2 1-2-1V5h-4v2l-2 1-2-1-2 4 2 1v2l-2 1 2 4 2-1 2 1v2h4v-2l2-1 2 1 2-4-2-1z'],
         ],
         'Mon compte' => [

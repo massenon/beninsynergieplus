@@ -46,7 +46,35 @@ final class HtmlRewriter
         $html = (string) preg_replace_callback('/<a\b[^>]*>/i', fn (array $m): string => $this->anchor($m[0]), $html);
         $html = (string) preg_replace_callback('/<(?:img|source)\b[^>]*>/i', fn (array $m): string => $this->image($m[0]), $html);
 
+        $html = $this->describeGenericLinks($html);
+
         return $this->styles($html);
+    }
+
+    /**
+     * Un lien « En savoir plus » seul ne dit pas où il mène (SRS-SEO-15, WCAG 2.4.4) : il reçoit un nom accessible
+     * « En savoir plus sur <titre de la carte> » (le libellé visible reste inchangé et ouvre le nom accessible).
+     */
+    private function describeGenericLinks(string $html): string
+    {
+        if (preg_match_all('~<a\b([^>]*)>\s*(En savoir plus|Lire la suite|Voir plus)\s*(?:<svg\b.*?</svg>\s*)?</a>~isu', $html, $links, PREG_OFFSET_CAPTURE | PREG_SET_ORDER) < 1) {
+            return $html;
+        }
+        foreach (array_reverse($links) as $link) {
+            [$whole, $offset] = $link[0];
+            if (str_contains($link[1][0], 'aria-label=')) {
+                continue;
+            }
+            preg_match_all('~<h[2-4]\b[^>]*>(.*?)</h[2-4]>~s', substr($html, 0, $offset), $headings);
+            $title = trim((string) preg_replace('~\s+~u', ' ', html_entity_decode(strip_tags((string) (end($headings[1]) ?: '')), ENT_QUOTES | ENT_HTML5)));
+            if ($title === '') {
+                continue;
+            }
+            $label = htmlspecialchars(trim($link[2][0]).' sur '.$title, ENT_QUOTES);
+            $html = substr_replace($html, '<a'.$link[1][0].' aria-label="'.$label.'">'.substr($whole, strlen('<a'.$link[1][0].'>')), $offset, strlen($whole));
+        }
+
+        return $html;
     }
 
     /** Adresse propre d'un lien du statique (null = inchangée). */
@@ -96,13 +124,16 @@ final class HtmlRewriter
             return $m[1].'="'.$value.'"';
         }, $tag);
 
-        if (! str_starts_with(strtolower($tag), '<img') || preg_match('/\ssrc="[^"]*\/media\/((?:site\/)?img)\/([^"\/?]+)"/', $tag, $m) !== 1) {
+        if (! str_starts_with(strtolower($tag), '<img')) {
             return $tag;
+        }
+        if (preg_match('/\ssrc="[^"]*\/media\/((?:site\/)?img)\/([^"\/?]+)"/', $tag, $m) !== 1) {
+            return $this->decorativeIfNoAlt($tag);
         }
         $base = (string) preg_replace('/(-\d+)?\.[a-z0-9]+$/i', '', $m[2]);
         $row = $this->media['media/'.$m[1].'/'.$base] ?? null;
         if ($row === null) {
-            return $tag;
+            return $this->decorativeIfNoAlt($tag);
         }
         if (filled($row['alt']) && preg_match('/\salt="([^"]*)"/i', $tag, $a, PREG_OFFSET_CAPTURE) === 1) {
             $tag = substr_replace($tag, htmlspecialchars((string) $row['alt'], ENT_QUOTES), $a[1][1], strlen($a[1][0]));
@@ -115,7 +146,23 @@ final class HtmlRewriter
                 : rtrim(substr($tag, 0, -1)).$title.'>';
         }
 
-        return $tag;
+        return $this->decorativeIfNoAlt($tag);
+    }
+
+    /**
+     * Une image sans texte alternatif VALIDÉ n'est jamais décrite par une proposition : elle est déclarée décorative
+     * (`alt=""` + `role="presentation"`, SRS-SEO-14) jusqu'à la validation de son alt dans l'administration.
+     */
+    private function decorativeIfNoAlt(string $tag): string
+    {
+        if (preg_match('/\salt="[^"]+"/i', $tag) === 1) {
+            return $tag;
+        }
+        if (preg_match('/\salt=""/i', $tag) !== 1) {
+            $tag = rtrim(substr($tag, 0, -1)).' alt="">';
+        }
+
+        return str_contains($tag, 'role=') ? $tag : rtrim(substr($tag, 0, -1)).' role="presentation">';
     }
 
     private function styles(string $html): string

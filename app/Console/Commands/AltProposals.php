@@ -3,18 +3,19 @@
 namespace App\Console\Commands;
 
 use App\Models\Media;
+use App\Services\Seo\AltReview;
 use Illuminate\Console\Command;
 
 /**
  * Propositions de textes alternatifs (statut « proposé ») pour les médias importés sans alt.
- * Lecture seule : la commande n'écrit JAMAIS dans la base. L'éditeur valide dans la médiathèque (phase 7.2) ;
+ * Sans `--load`, lecture seule : la commande n'écrit JAMAIS dans la base ; avec `--load`, elle remplit seulement la file de revue (jamais `media.alt`). L'éditeur valide dans la médiathèque (phase 7.2) ;
  * tant qu'un alt n'est pas validé, le média reste hors des pages publiques « prêtes » (Media::isReadyForPublic).
  */
 class AltProposals extends Command
 {
-    protected $description = "Liste les propositions de textes alternatifs (statut « proposé ») des médias sans alt ; n'écrit rien en base";
+    protected $description = "Liste les propositions de textes alternatifs (statut « proposé ») des médias sans alt ; n'écrit rien dans media.alt";
 
-    protected $signature = 'besyp:alt-proposals {--csv= : écrire un fichier CSV de relecture (source_key, alt proposé, titre proposé, décision)}';
+    protected $signature = 'besyp:alt-proposals {--csv= : écrire un fichier CSV de relecture (source_key, alt proposé, titre proposé, décision)} {--load : charger les propositions dans la file de revue de l’administration (table media_alt_reviews, statut « proposed » ; media.alt reste vide)}';
 
     public function handle(): int
     {
@@ -29,6 +30,11 @@ class AltProposals extends Command
         }
         $this->table(['Média', 'Statut', 'Base', 'Alt proposé'], $rows);
         $this->components->info(count($items).' propositions, aucune appliquée (à valider par l\'éditeur).');
+
+        if ($this->option('load')) {
+            $count = app(AltReview::class)->load();
+            $this->components->info("File de revue : {$count['created']} créée(s), {$count['existing']} déjà présente(s), {$count['ignored']} ignorée(s). media.alt n'est pas modifié.");
+        }
 
         if ($path = $this->option('csv')) {
             $h = fopen($path, 'w');

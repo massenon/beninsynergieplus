@@ -14,6 +14,7 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', [PageController::class, 'home'])->name('home');
 Route::get('/robots.txt', [SeoController::class, 'robots'])->name('robots');
 Route::get('/sitemap.xml', [SeoController::class, 'sitemap'])->name('sitemap');
+Route::get('/manifest.webmanifest', [SeoController::class, 'manifest'])->name('manifest');
 
 Route::get('/contact', ContactController::class)->name('contact');
 Route::get('/actualites', [NewsController::class, 'index'])->name('news.index');

@@ -16,6 +16,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\SoftDeletes;
+use Illuminate\Support\Carbon;
 
 /**
  * Modèle Event (voir docs/BASE_DE_DONNEES.md).
@@ -23,6 +24,8 @@ use Illuminate\Database\Eloquent\SoftDeletes;
  * @property EventCategory $category
  * @property array<string, mixed>|null $agenda_items
  * @property list<array<string, mixed>>|null $cta
+ * @property Carbon|null $starts_at
+ * @property Carbon|null $ends_at
  */
 #[Fillable(['slug', 'title', 'category', 'tag_label', 'summary', 'lead', 'body', 'agenda_items', 'closing_quote', 'cta', 'starts_at', 'ends_at', 'date_precision', 'location', 'is_recurring', 'card_media_id', 'hero_media_id', 'poster_media_id', 'is_featured', 'position', 'status', 'published_at', 'seo_title', 'seo_description', 'og_title', 'og_description', 'og_image_media_id'])]
 class Event extends Model

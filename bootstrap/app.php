@@ -4,10 +4,11 @@ use App\Http\Middleware\EnsureAdministrator;
 use App\Http\Middleware\EnsureTwoFactor;
 use App\Http\Middleware\ForbidSelfTwoFactorDisable;
 use App\Http\Middleware\NoIndex;
+use App\Http\Middleware\NormalizePublicUrl;
 use App\Http\Middleware\SecurityHeaders;
 use App\Http\Middleware\SessionPolicy;
 use App\Http\Middleware\ThrottleAuthRoutes;
-use App\Services\Site\ContentReader;
+use App\Services\Seo\RedirectResolver;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -31,7 +32,7 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         // Site public : AUCUNE session ni cookie pour le visiteur (décision du 2026-12-07)
-        $middleware->group('public', [SecurityHeaders::class]);
+        $middleware->group('public', [NormalizePublicUrl::class, SecurityHeaders::class]);
         $middleware->web(append: [SecurityHeaders::class]);
 
         $middleware->alias([
@@ -49,9 +50,12 @@ return Application::configure(basePath: dirname(__DIR__))
             if (! $request->isMethod('GET') || $request->is(config('besyp.admin_prefix').'*', 'api/*', 'livewire*')) {
                 return null;
             }
-            $redirect = app(ContentReader::class)->redirectFor($request->path());
+            $target = app(RedirectResolver::class)->resolve($request);
+            if ($target === null) {
+                return null;
+            }
 
-            return $redirect === null ? null : redirect($redirect->to_path, $redirect->status_code);
+            return $target['to'] === null ? response()->view('errors.410', [], 410) : redirect($target['to'], $target['status']);
         });
         $exceptions->shouldRenderJsonWhen(
             fn (Request $request) => $request->is('api/*') || $request->expectsJson(),

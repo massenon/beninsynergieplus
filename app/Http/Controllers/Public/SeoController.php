@@ -1,61 +1,75 @@
 <?php
 
+declare(strict_types=1);
+
 namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
-use App\Models\Event;
-use App\Models\LegalDocument;
-use App\Models\Page;
+use App\Models\Setting;
+use App\Services\Seo\SeoBuilder;
+use App\Services\Seo\SitemapBuilder;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Response;
 
-/** robots.txt et sitemap.xml dynamiques (minimaux en phase 0 ; enrichis en phase 5). */
+/** robots.txt, sitemap.xml et manifeste dynamiques (SRS-SEO-10, -11, -18). */
 class SeoController extends Controller
 {
+    private const CACHE = 'public, max-age=3600';
+
     public function robots(): Response
     {
-        $base = rtrim(config('besyp.canonical_url'), '/');
-        $admin = '/'.config('besyp.admin_prefix');
-
-        $body = implode("\n", [
+        $base = SeoBuilder::base();
+        // Hors production : rien n'est exploré (SRS-SEO-11).
+        if (! app()->isProduction()) {
+            return response("User-agent: *\nDisallow: /\n", 200, ['Content-Type' => 'text/plain; charset=UTF-8', 'Cache-Control' => 'no-cache']);
+        }
+        $lines = [
             'User-agent: *',
             'Allow: /',
-            "Disallow: {$admin}",
+            'Disallow: /'.config('besyp.admin_prefix'),
+            'Disallow: /livewire',
+            'Disallow: /newsletter',
             'Disallow: /connexion',
             'Disallow: /mot-de-passe/',
             'Disallow: /compte/',
             'Disallow: /espace-membre',
-            '',
-            "Sitemap: {$base}/sitemap.xml",
-            '',
-        ]);
+        ];
+        // Directives complémentaires éditables (Administration > SEO) : lignes `Disallow:` / `Allow:` uniquement.
+        foreach (preg_split('/\R/', (string) Setting::get('seo.robots_extra', '')) ?: [] as $line) {
+            $line = trim($line);
+            if (preg_match('~^(Disallow|Allow):\s*/\S*$~i', $line) === 1) {
+                $lines[] = $line;
+            }
+        }
+        $lines[] = '';
+        $lines[] = "Sitemap: {$base}/sitemap.xml";
 
-        return response($body, 200, ['Content-Type' => 'text/plain; charset=UTF-8']);
+        return response(implode("\n", $lines)."\n", 200, ['Content-Type' => 'text/plain; charset=UTF-8', 'Cache-Control' => self::CACHE]);
     }
 
-    public function sitemap(): Response
+    public function sitemap(SitemapBuilder $sitemap): Response
     {
-        $base = rtrim(config('besyp.canonical_url'), '/');
-        $urls = [];
-        foreach (Page::query()->published()->where('robots', 'like', 'index%')->orderBy('id')->get(['slug', 'updated_at']) as $p) {
-            $urls[] = ['loc' => $base.$p->path(), 'lastmod' => $p->updated_at?->toDateString()];
-        }
-        foreach (Event::query()->published()->orderBy('position')->get(['slug', 'updated_at']) as $e) {
-            $urls[] = ['loc' => $base.'/evenements/'.$e->slug, 'lastmod' => $e->updated_at?->toDateString()];
-        }
-        foreach (LegalDocument::query()->whereNotNull('published_version_id')->get(['slug', 'updated_at']) as $d) {
-            $urls[] = ['loc' => $base.'/'.$d->slug, 'lastmod' => $d->updated_at?->toDateString()];
-        }
-        foreach (['/actualites', '/contact'] as $path) {
-            $urls[] = ['loc' => $base.$path, 'lastmod' => now()->toDateString()];
-        }
-        $urls = array_values(array_filter($urls, fn (array $u): bool => ! str_ends_with($u['loc'], '/404')));
+        return response($sitemap->xml(), 200, ['Content-Type' => 'application/xml; charset=UTF-8', 'Cache-Control' => self::CACHE]);
+    }
 
-        $xml = '<?xml version="1.0" encoding="UTF-8"?>'."\n".'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
-        foreach ($urls as $u) {
-            $xml .= '<url><loc>'.e($u['loc']).'</loc>'.($u['lastmod'] ? '<lastmod>'.$u['lastmod'].'</lastmod>' : '').'</url>';
-        }
-        $xml .= '</urlset>';
-
-        return response($xml, 200, ['Content-Type' => 'application/xml; charset=UTF-8']);
+    public function manifest(): JsonResponse
+    {
+        return response()->json([
+            'name' => config('besyp.name'),
+            'short_name' => config('besyp.short_name'),
+            'description' => 'Réseau national des associations de personnes LGBTIQ au Bénin : santé, droits et lutte contre les violences.',
+            'lang' => 'fr',
+            'dir' => 'ltr',
+            'start_url' => '/',
+            'scope' => '/',
+            'display' => 'standalone',
+            'background_color' => '#FFFFFF',
+            'theme_color' => '#0B0B14',
+            'icons' => [
+                ['src' => '/icons/icon-192.png', 'sizes' => '192x192', 'type' => 'image/png', 'purpose' => 'any'],
+                ['src' => '/icons/icon-512.png', 'sizes' => '512x512', 'type' => 'image/png', 'purpose' => 'any'],
+                ['src' => '/icons/icon-maskable-512.png', 'sizes' => '512x512', 'type' => 'image/png', 'purpose' => 'maskable'],
+            ],
+        ], 200, ['Content-Type' => 'application/manifest+json', 'Cache-Control' => self::CACHE], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     }
 }

@@ -21,6 +21,7 @@ use Illuminate\Support\Carbon;
  * Modèle Article (voir docs/BASE_DE_DONNEES.md).
  *
  * @property Carbon|null $published_at
+ * @property list<array{question?: string, answer?: string}>|null $faq
  */
 #[Fillable(['slug', 'title', 'excerpt', 'body', 'category_id', 'cover_media_id', 'image_alt', 'image_title', 'image_brief', 'author_name', 'reading_time', 'status', 'published_at', 'meta_title', 'meta_description', 'og_image_media_id', 'faq', 'sources', 'to_verify'])]
 class Article extends Model
@@ -46,6 +47,7 @@ class Article extends Model
         return str_contains((string) $this->body, '[À compléter');
     }
 
+    /** @return BelongsTo<ArticleCategory, $this> */
     public function category(): BelongsTo
     {
         return $this->belongsTo(ArticleCategory::class, 'category_id');
@@ -61,6 +63,7 @@ class Article extends Model
         return $this->belongsTo(Media::class, 'og_image_media_id');
     }
 
+    /** @return BelongsToMany<Tag, $this> */
     public function tags(): BelongsToMany
     {
         return $this->belongsToMany(Tag::class, 'article_tag', 'article_id', 'tag_id');

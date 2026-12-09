@@ -1,0 +1,3 @@
+@props(['trail'])
+{{-- Fil d'Ariane de la famille « site » : généré depuis le MÊME objet que le JSON-LD BreadcrumbList (SRS-SEO-09). --}}
+<nav aria-label="Fil d’Ariane" class="mb-6 text-muted-night"><ol class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm"><li><a class="underline decoration-white/30 hover:decoration-white" href="{{ url('/') }}" wire:navigate.hover>Accueil</a></li>@foreach ($trail as $crumb)<li aria-hidden="true">/</li>@if ($loop->last)<li aria-current="page" class="font-bold text-white">{{ $crumb['label'] }}</li>@else<li><a class="underline decoration-white/30 hover:decoration-white" href="{{ url($crumb['path']) }}" wire:navigate.hover>{{ $crumb['label'] }}</a></li>@endif@endforeach</ol></nav>

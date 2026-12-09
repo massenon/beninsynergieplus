@@ -1,5 +1,5 @@
-<x-layouts.public title="Actualités | BESYP" description="Actualités du réseau BESYP : articles et affiches des activités, formations et campagnes." family="site">
-<x-site.hero title="Actualités" lead="Les articles et les affiches des activités du réseau BESYP." />
+<x-layouts.public :seo="$seo" family="site">
+<x-site.hero title="Actualités" lead="Les articles et les affiches des activités du réseau BESYP." :trail="$seo->breadcrumbs" />
 @if (count($articles) > 0)
 <section class="band band-white" aria-labelledby="titre-articles">
   <div class="container">

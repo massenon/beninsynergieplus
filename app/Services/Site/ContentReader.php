@@ -6,12 +6,12 @@ namespace App\Services\Site;
 
 use App\Models\Article;
 use App\Models\Event;
+use App\Models\FaqItem;
 use App\Models\LegalDocument;
 use App\Models\Media;
 use App\Models\Page;
 use App\Models\PageSection;
 use App\Models\Poster;
-use App\Models\Redirect;
 use App\Models\Setting;
 use App\Models\Stat;
 use App\Support\Figures;
@@ -26,6 +26,9 @@ final class ContentReader
 {
     private const VERSION_KEY = 'content.version';
 
+    /** Forme des tableaux mis en cache : à incrémenter quand elle change (évite de relire un cache d'un déploiement précédent). */
+    private const SHAPE = 3;
+
     /** Blocs partagés par les pages détail d'événement (même balisage que sur « Qui sommes-nous »). */
     private const SHARED_SECTIONS = ['about.section.08', 'about.section.09'];
 
@@ -34,11 +37,16 @@ final class ContentReader
         Cache::forever(self::VERSION_KEY, (int) Cache::get(self::VERSION_KEY, 1) + 1);
     }
 
+    public static function version(): int
+    {
+        return (int) Cache::get(self::VERSION_KEY, 1);
+    }
+
     private function remember(string $key, callable $resolver): mixed
     {
         $version = (int) Cache::get(self::VERSION_KEY, 1);
 
-        return Cache::remember("content.v{$version}.{$key}", 3600, $resolver);
+        return Cache::remember('content.s'.self::SHAPE.".v{$version}.{$key}", 3600, $resolver);
     }
 
     public function rewriter(): HtmlRewriter
@@ -54,13 +62,14 @@ final class ContentReader
             return ['media' => $media, 'events' => $events];
         });
 
-        return new HtmlRewriter($maps['media'], $maps['events'], rtrim(asset('storage'), '/'));
+        // Adresses relatives (« /storage ») : le contenu mis en cache ne doit jamais contenir l'hôte de la requête qui l'a produit
+        return new HtmlRewriter($maps['media'], $maps['events'], '/storage');
     }
 
     /**
      * Page de contenu publiée.
      *
-     * @return array{title: string, description: string, robots: string, family: string, h1: ?string, sections: list<array{tag: string, html: string}>}|null
+     * @return array<string, mixed>|null
      */
     public function page(string $slug): ?array
     {
@@ -68,10 +77,19 @@ final class ContentReader
             $page = Page::query()->published()->where('slug', $slug)->first();
 
             return $page === null ? null : [
+                'slug' => $page->slug,
+                'name' => (string) Figures::inject($page->breadcrumb_label ?: $page->title),
                 'title' => (string) Figures::inject($page->seo_title ?: $page->title),
+                'has_seo_title' => filled($page->seo_title),
                 'description' => (string) Figures::inject((string) $page->seo_description),
+                'og_title' => (string) Figures::inject((string) $page->og_title),
+                'og_description' => (string) Figures::inject((string) $page->og_description),
+                'og_media_id' => $page->og_image_media_id ?? $page->hero_media_id,
+                'canonical_path' => $page->canonical_path,
+                'updated_at' => $page->updated_at?->toIso8601String(),
                 'robots' => $page->robots ?: 'index,follow,max-image-preview:large',
                 'family' => $page->template === 'site' ? 'site' : 'refonte',
+                'faq' => $page->slug === '' ? $this->faq('home') : [],
                 'h1' => $page->h1,
                 'sections' => $this->sections($page->sections()->where('is_visible', true)->get()->all()),
             ];
@@ -178,8 +196,15 @@ final class ContentReader
                 'cta' => collect((array) $e->cta)->map(fn (array $c): array => [
                     'label' => (string) $c['label'], 'url' => (string) $c['url'], 'style' => (string) ($c['style'] ?? 'ink'),
                 ])->all(),
-                'seo_title' => (string) Figures::inject($e->seo_title ?: $e->title),
+                'seo_title' => (string) Figures::inject($e->seo_title ?: $e->title.' | BESYP'),
                 'seo_description' => (string) Figures::inject((string) ($e->seo_description ?: $e->summary)),
+                'og_title' => (string) Figures::inject((string) $e->og_title),
+                'og_description' => (string) Figures::inject((string) $e->og_description),
+                'og_media_id' => $e->og_image_media_id ?? $e->hero_media_id ?? $e->poster_media_id,
+                'starts_at' => $e->starts_at?->toIso8601String(),
+                'ends_at' => $e->ends_at?->toIso8601String(),
+                'location' => $e->location,
+                'updated_at' => $e->updated_at?->toIso8601String(),
                 'poster' => $this->image($e->poster_media_id ?? $e->hero_media_id),
             ];
         });
@@ -218,7 +243,7 @@ final class ContentReader
         }
 
         return [
-            'base' => rtrim(asset('storage'), '/').'/'.$m->directory.'/'.$m->base_name,
+            'base' => '/storage/'.$m->directory.'/'.$m->base_name,
             'ext' => $m->extension,
             'widths' => array_map('intval', (array) $m->widths),
             'width' => $m->width, 'height' => $m->height,
@@ -234,7 +259,20 @@ final class ContentReader
         ])->all());
     }
 
-    /** @return array{title: string, h1: string, description: string, body: string, effective_at: ?string}|null */
+    /**
+     * Questions fréquentes visibles d'un groupe (affichées dans la page ET reprises par le JSON-LD FAQPage).
+     *
+     * @return list<array{question: string, answer: string}>
+     */
+    public function faq(string $group): array
+    {
+        return $this->remember("faq.{$group}", fn (): array => FaqItem::query()
+            ->whereHas('group', fn ($q) => $q->where('key', $group))
+            ->where('is_visible', true)->orderBy('position')->get()
+            ->map(fn (FaqItem $i): array => ['question' => (string) Figures::inject($i->question), 'answer' => (string) Figures::inject($i->answer)])->all());
+    }
+
+    /** @return array{title: string, h1: string, description: string, body: string, effective_at: ?string, updated_at: ?string}|null */
     public function legal(string $slug): ?array
     {
         return $this->remember("legal.{$slug}", function () use ($slug): ?array {
@@ -248,6 +286,7 @@ final class ContentReader
                 'title' => (string) Figures::inject($doc->title), 'h1' => (string) Figures::inject((string) ($doc->h1 ?: $doc->title)), 'description' => (string) Figures::inject((string) $doc->description),
                 'body' => $this->rewriter()->rewrite((string) Figures::inject((string) $version->body)),
                 'effective_at' => $version->effective_at?->toDateString(),
+                'updated_at' => ($version->published_at ?? $doc->updated_at)?->toIso8601String(),
             ];
         });
     }
@@ -258,11 +297,6 @@ final class ContentReader
         return $this->remember('articles', fn (): array => Article::query()->published()->orderByDesc('published_at')->get()->map(fn (Article $a): array => [
             'slug' => $a->slug, 'title' => $a->title, 'excerpt' => $a->excerpt, 'published_at' => $a->published_at?->toDateString(), 'cover' => $this->image($a->cover_media_id),
         ])->all());
-    }
-
-    public function redirectFor(string $path): ?Redirect
-    {
-        return Redirect::query()->where('is_active', true)->where('from_path', '/'.trim($path, '/'))->first();
     }
 
     /** Valeur d'un réglage public (cache de la requête suffisant : les réglages sont peu nombreux). */

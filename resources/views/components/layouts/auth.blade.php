@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<x-seo :title="$title.' | BESYP'" robots="noindex, nofollow, noarchive" />
+<x-seo :data="app(\App\Services\Seo\SeoBuilder::class)->noindex($title.' | BESYP')" />
 <link rel="preload" href="{{ Vite::asset('resources/fonts/Montserrat-latin-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
 @vite(['resources/css/admin.css', 'resources/js/admin.js'])
 </head>

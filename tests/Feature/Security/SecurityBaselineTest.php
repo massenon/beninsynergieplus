@@ -256,6 +256,9 @@ class SecurityBaselineTest extends TestCase
 
     public function test_robots_et_sitemap_dynamiques(): void
     {
+        // Hors production, robots.txt interdit tout (SRS-SEO-11) ; le contenu de production est testé dans Phase5
+        $this->get('/robots.txt')->assertOk()->assertSee('Disallow: /', false);
+        $this->app['env'] = 'production';
         $robots = $this->get('/robots.txt')->assertOk();
         $this->assertStringContainsString('Disallow: /administration', $robots->getContent());
         $this->assertStringContainsString('Sitemap:', $robots->getContent());

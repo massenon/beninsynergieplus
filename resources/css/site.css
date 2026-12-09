@@ -31,3 +31,9 @@ main:focus{outline:none}
 .gn-fs-110{font-size:1.1rem !important}
 .gn-ar-4-5{aspect-ratio:4/5 !important}
 .gn-ar-1-1{aspect-ratio:1/1 !important}
+
+/* Titres du pied de page : h2 (hiérarchie stricte, SRS-SEO-13, EC-02) avec l'apparence exacte des anciens h3 */
+.rf .site-footer h2{font-size:1.05rem;color:#fff;margin-bottom:6px;font-weight:800;line-height:1.12;letter-spacing:-.01em}
+/* Titres du pied de page devenus liens (maillage : Contact, Actualités) : apparence inchangée, souligné au survol */
+.rf .site-footer h2 a{color:inherit;text-decoration:none}
+.rf .site-footer h2 a:hover{text-decoration:underline}

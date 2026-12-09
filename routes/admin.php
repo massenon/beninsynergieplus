@@ -1,13 +1,16 @@
 <?php
 
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\MediaAltExportController;
 use App\Http\Controllers\Admin\NotificationController;
 use App\Http\Controllers\Admin\PingController;
 use App\Http\Controllers\Admin\TwoFactorSetupController;
 use App\Livewire\Admin\Account\Profile;
 use App\Livewire\Admin\Account\Sessions;
+use App\Livewire\Admin\Media\AltReview as MediaAltReview;
 use App\Livewire\Admin\Notifications\Index as NotificationsIndex;
 use App\Livewire\Admin\Roles\Index as RolesIndex;
+use App\Livewire\Admin\Seo\Index as SeoIndex;
 use App\Livewire\Admin\Settings\OfficialFigures as SettingsOfficialFigures;
 use App\Livewire\Admin\Users\Index as UsersIndex;
 use Illuminate\Support\Facades\Route;
@@ -37,3 +40,8 @@ Route::get('/roles', RolesIndex::class)->middleware('can:roles.view')->name('rol
 
 // Paramètres : chiffres officiels (lecture `settings.view`, modification `settings.update`)
 Route::get('/parametres', SettingsOfficialFigures::class)->middleware('can:settings.view')->name('settings.index');
+
+// SEO par entité (lecture `content.view`) ; revue des textes alternatifs proposés (lecture `media.view`, décisions `media.upload`)
+Route::get('/seo', SeoIndex::class)->middleware('can:content.view')->name('seo.index');
+Route::get('/medias/textes-alternatifs', MediaAltReview::class)->middleware('can:media.view')->name('media.alt');
+Route::get('/medias/textes-alternatifs/export', MediaAltExportController::class)->middleware('can:media.view')->name('media.alt.export');

@@ -1,5 +1,5 @@
-<x-layouts.public :title="$article->meta_title ?: $article->title" :description="(string) ($article->meta_description ?: $article->excerpt)" family="site" og-type="article">
-<x-site.hero :title="$article->title" :lead="$article->excerpt" :crumbs="['Actualités' => '/actualites']" :current="\Illuminate\Support\Str::limit($article->title, 48)" />
+<x-layouts.public :seo="$seo" family="site">
+<x-site.hero :title="$article->title" :lead="$article->excerpt" :trail="$trail" />
 <section class="band band-white" aria-labelledby="titre-page">
   <div class="container">
     <article class="prose legal mx-auto max-w-3xl">

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
+use App\Services\Seo\SeoBuilder;
 use App\Services\Site\ContentReader;
 use Illuminate\Contracts\View\View;
 
@@ -14,23 +15,25 @@ use Illuminate\Contracts\View\View;
  */
 class PageController extends Controller
 {
-    public function home(ContentReader $reader): View
+    public function home(ContentReader $reader, SeoBuilder $seo): View
     {
-        return $this->render($reader, '');
+        return $this->render($reader, $seo, '');
     }
 
-    public function show(ContentReader $reader, string $slug): View
+    public function show(ContentReader $reader, SeoBuilder $seo, string $slug): View
     {
-        return $this->render($reader, $slug);
+        return $this->render($reader, $seo, $slug);
     }
 
-    private function render(ContentReader $reader, string $slug): View
+    private function render(ContentReader $reader, SeoBuilder $seo, string $slug): View
     {
         if ($page = $reader->page($slug)) {
-            return view('public.page', ['page' => $page]);
+            return view('public.page', ['page' => $page, 'seo' => $seo->page($page)]);
         }
         if ($slug !== '' && ($doc = $reader->legal($slug))) {
-            return view('public.legal', ['doc' => $doc]);
+            [$data, $trail] = $seo->legal($doc, $slug);
+
+            return view('public.legal', ['doc' => $doc, 'seo' => $data, 'trail' => $trail]);
         }
         abort(404);
     }

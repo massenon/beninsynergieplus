@@ -5,11 +5,11 @@
     $self = $themes[$event['category']] ?? $themes['advocacy'];
     $icon = '<svg class="icon !h-5 !w-5" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
 @endphp
-<x-layouts.public :title="$event['seo_title']" :description="$event['seo_description']" family="site" :og-type="'article'">
+<x-layouts.public :seo="$seo" family="site">
 <section class="on-dark relative overflow-hidden bg-night pb-28 pt-12 text-white sm:pb-36 sm:pt-16" aria-labelledby="titre-page">
   <div class="stripes stripes-thin bottom-6 hidden sm:block" aria-hidden="true"></div>
   <div class="container relative z-10">
-    <nav aria-label="Fil d’Ariane" class="mb-6 text-muted-night"><ol class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm"><li><a class="underline decoration-white/30 hover:decoration-white" href="{{ url('/') }}" wire:navigate.hover>Accueil</a></li><li aria-hidden="true">/</li><li><a class="underline decoration-white/30 hover:decoration-white" href="{{ url('/evenements') }}" wire:navigate.hover>Événements</a></li><li aria-hidden="true">/</li><li aria-current="page" class="font-bold text-white">{{ $event['breadcrumb'] }}</li></ol></nav>
+    <x-site.crumbs :trail="$trail" />
     <div class="grid items-end gap-10 lg:grid-cols-[1.4fr_1fr]">
       <div>
         <h1 id="titre-page" class="max-w-[18ch] text-white sm:max-w-[22ch]">{!! $event['title_html'] !!}</h1>
