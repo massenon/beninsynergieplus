@@ -19,6 +19,9 @@
     $user = auth()->user();
     $groups = [
         'Pilotage' => [['Tableau de bord', 'admin.dashboard', 'dashboard.view', 'M3 12 12 3l9 9M5 10v10h14V10']],
+        'Dons' => [
+            ['Fonds de donation', 'admin.donations.index', 'donations.view', 'M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z'],
+        ],
         'Système' => [
             ['Utilisateurs', 'admin.users.index', 'users.view', 'M16 11a4 4 0 1 0-8 0M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6'],
             ['Rôles et droits', 'admin.roles.index', 'roles.view', 'M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4'],
@@ -26,6 +29,7 @@
         'Contenu' => [
             ['Référencement (SEO)', 'admin.seo.index', 'content.view', 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M21 21l-5-5'],
             ['Textes alternatifs', 'admin.media.alt', 'media.view', 'M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4M9 9h.01'],
+            ['Formulaires publics', 'admin.settings.forms', 'settings.view', 'M5 4h14v16H5zM8 8h8M8 12h8M8 16h5'],
             ['Paramètres', 'admin.settings.index', 'settings.view', 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6M19 12l2-1-2-4-2 1-2-1V5h-4v2l-2 1-2-1-2 4 2 1v2l-2 1 2 4 2-1 2 1v2h4v-2l2-1 2 1 2-4-2-1z'],
         ],
         'Mon compte' => [

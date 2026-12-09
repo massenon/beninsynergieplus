@@ -17,8 +17,27 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\MorphMany;
 use Illuminate\Database\Eloquent\SoftDeletes;
+use Illuminate\Support\Carbon;
 
-/** Modèle Donation (voir docs/BASE_DE_DONNEES.md). */
+/**
+ * Modèle Donation (voir docs/BASE_DE_DONNEES.md).
+ *
+ * @property DonationStatus $status
+ * @property DonationGateway $gateway
+ * @property PaymentMethod|null $payment_method
+ * @property int|null $amount
+ * @property array<string, mixed>|null $gateway_meta
+ * @property Carbon|null $confirmed_at
+ * @property Carbon|null $reconciled_at
+ * @property Carbon|null $created_at
+ * @property string $first_name
+ * @property string $last_name
+ * @property string $email
+ * @property string $reference
+ * @property string $currency
+ * @property string|null $external_reference
+ * @property DonationFund|null $fund
+ */
 #[Fillable(['reference', 'donation_fund_id', 'user_id', 'status', 'gateway', 'payment_method', 'amount', 'currency', 'first_name', 'last_name', 'email', 'how_heard', 'external_reference', 'gateway_meta', 'transaction_note', 'assigned_to', 'last_contact_at'])]
 class Donation extends Model
 {
@@ -87,6 +106,7 @@ class Donation extends Model
         return ['status', 'gateway', 'payment_method', 'amount', 'currency', 'assigned_to', 'confirmed_at', 'reconciled_at'];
     }
 
+    /** @return BelongsTo<DonationFund, $this> */
     public function fund(): BelongsTo
     {
         return $this->belongsTo(DonationFund::class, 'donation_fund_id');
@@ -107,11 +127,13 @@ class Donation extends Model
         return $this->belongsTo(User::class, 'assigned_to');
     }
 
+    /** @return HasMany<DonationCertificate, $this> */
     public function certificates(): HasMany
     {
         return $this->hasMany(DonationCertificate::class, 'donation_id');
     }
 
+    /** @return HasMany<DonationLedgerEntry, $this> */
     public function ledgerEntries(): HasMany
     {
         return $this->hasMany(DonationLedgerEntry::class, 'donation_id')->orderBy('occurred_at');

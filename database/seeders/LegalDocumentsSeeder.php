@@ -17,6 +17,7 @@ class LegalDocumentsSeeder extends ContentDataSeeder
     public function run(): void
     {
         $rows = $this->data('legal.json');
+        $drafts = require rtrim((string) config('besyp.content_data_path'), '/').'/legal_v2.php';
         foreach ($rows as $row) {
             [, $doc] = $this->importer()->upsert(LegalDocument::class, $row, $this->only($row, ['key', 'slug', 'title', 'h1', 'description']));
             $date = $row['effective_at'];
@@ -27,7 +28,7 @@ class LegalDocumentsSeeder extends ContentDataSeeder
                 + $this->only($v1, ['version', 'status', 'effective_at', 'body', 'change_note'])
                 + ['published_at' => $date === null ? null : Carbon::parse($date)->startOfDay()]);
 
-            $v2 = ['source_key' => $row['source_key'].'.v2', 'version' => 2, 'status' => 'draft', 'effective_at' => null, 'body' => $row['body'],
+            $v2 = ['source_key' => $row['source_key'].'.v2', 'version' => 2, 'status' => 'draft', 'effective_at' => null, 'body' => $drafts[$row['key']] ?? $row['body'],
                 'change_note' => 'Brouillon : à compléter avec les traitements réels (adhésions, dons, messages, lettre d\'information) puis à faire valider (Q-14)'];
             $this->importer()->upsert(LegalDocumentVersion::class, $v2, ['legal_document_id' => $doc->id] + $this->only($v2, ['version', 'status', 'effective_at', 'body', 'change_note']));
 

@@ -56,6 +56,16 @@ STATIC_TO_CLEAN = {
 
 OUT = Path(__file__).parent / 'output'
 
+# Insère « Actualités » (après Événements) et « Contact » (après Devenir membre) dans le menu de la référence statique.
+MENU_INJECTION = """() => {
+    const ul = document.querySelector('header nav ul'); if (!ul) return;
+    const find = (frag) => [...ul.querySelectorAll('li')].find((li) => (li.querySelector('a')?.getAttribute('href') || '').includes(frag));
+    const make = (after, href, label) => { if (!after) return; const li = after.cloneNode(true); const a = li.querySelector('a');
+        a.setAttribute('href', href); a.removeAttribute('aria-current'); a.textContent = label; after.after(li); };
+    make(find('evenements'), 'actualites', 'Actualités');
+    make(find('devenir-membre'), 'contact', 'Contact');
+}"""
+
 
 def norm_text(s: str) -> str:
     s = html.unescape(re.sub(r'<[^>]+>', ' ', s))  # balisage retiré, une espace à la place de chaque balise
@@ -93,7 +103,15 @@ def prepare(page, url: str, width: int, console: list[str], reference: bool = Fa
         # Correctifs de présentation ADR-19 (pied de page à 768 px, en-tête à 1024 px) appliqués aussi à la référence : écarts voulus.
         page.add_style_tag(path=str(SUPPLEMENT))
         page.evaluate("document.querySelector('header')?.setAttribute('data-site-chrome', '')")
+        # EC-11 : la référence reçoit aussi les entrées de menu « Actualités » et « Contact » (même balisage que Laravel)
+        page.evaluate(MENU_INJECTION)
     page.add_style_tag(content='*{animation:none!important;transition:none!important;scroll-behavior:auto!important}')
+    # EC-11 : la zone du menu (navigation de l'en-tête et bouton du menu mobile) est décidée comme écart : exclue de la comparaison de pixels.
+    page.add_style_tag(content='header nav{visibility:hidden!important}')
+    # EC-12 : la zone du formulaire (assistant en 3 étapes, XOF, consentement, leurres) est décidée comme écart : remplacée de part et d'autre
+    # par un bloc de hauteur fixe ; le texte et les liens du formulaire sortent aussi de la comparaison (le reste de la page reste soumis au seuil).
+    page.evaluate("""() => document.querySelectorAll('main form[data-mailto], main form[data-fm]').forEach((f) => {
+        const b = document.createElement('div'); b.className = 'parity-form'; b.style.cssText = 'height:640px;background:#ddd'; f.replaceWith(b); })""")
     page.evaluate("""() => { document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager');
         document.querySelectorAll('.reveal').forEach(e => e.classList.add('in')); }""")
     page.evaluate("() => Promise.all([...document.images].map(i => i.decode().catch(() => null)))")

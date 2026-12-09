@@ -14,6 +14,7 @@ export default defineConfig({
                 'resources/css/footer.css',
                 'resources/css/cookies.css',
                 'resources/css/site.css',
+                'resources/css/forms.css',
                 'resources/css/besyp-site.css',
                 'resources/js/public.js',
                 'resources/css/admin.css',

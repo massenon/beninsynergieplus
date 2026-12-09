@@ -97,6 +97,8 @@ Tout autre écart est un défaut.
 | EC-08 | Attributs `style` inline déplacés en classes CSS | CSP ; aucun effet visuel |
 | EC-09 | Année du droit d'auteur calculée au rendu (comme `build.py` à la date de génération) | Équivalent |
 | EC-10 | Doublon technique de balises de citation des témoignages supprimé si le rendu est identique | AN-09 |
+| EC-11 | Entrées « Actualités » et « Contact » ajoutées au menu de l'en-tête et au menu mobile ; menu resserré dès 1440 px et menu déroulant de 1024 à 1439 px (ADR-45 remplacé, ADR-19 amendé) | Demande du client (phase 6) ; l'allongement du menu ne tient plus dans l'en-tête de la maquette |
+| EC-12 | Zone des formulaires (Devenir membre, Faire un don, Contact) : assistant d'adhésion en 3 étapes, montants en XOF, consentement et notes (EC-04), leurres (EC-05) ; pied de page : champ de lettre d'information identique, consentement par double opt-in | Formulaires enregistrés (phase 6, D-05, D-06) |
 
 ## 2. Gabarit : en-tête, pied de page, bandeau cookies
 
@@ -104,7 +106,7 @@ Tout autre écart est un défaut.
 
 | ID | Exigence |
 |---|---|
-| FR-PUB-NAV-01 | Logo BESYP (lien vers l'accueil, nom accessible « BESYP, accueil »), menu principal : Qui sommes-nous ?, Actions et programmes, Événements, Devenir membre ; boutons d'action (don, forum GANXÔ, signalement) comme l'existant. Libellés et ordre = table `navigation_items` (menu `header`). |
+| FR-PUB-NAV-01 | Logo BESYP (lien vers l'accueil, nom accessible « BESYP, accueil »), menu principal : Qui sommes-nous ?, Actions et programmes, Événements, Actualités, Devenir membre, Contact (EC-11) ; boutons d'action (don, forum GANXÔ, signalement) comme l'existant. Libellés et ordre = table `navigation_items` (menu `header`). |
 | FR-PUB-NAV-02 | Menu mobile : bouton `menu-btn` (`aria-expanded`, `aria-controls="menu"`), fermeture par Échap avec retour du focus, par clic sur un lien, par changement de page. |
 | FR-PUB-NAV-03 | Lien actif signalé (`aria-current="page"`) ; en-tête fixe ou non comme l'existant. |
 | FR-PUB-NAV-04 | Barre de progression de navigation, discrète. |
@@ -570,7 +572,7 @@ Menu du compte : **Profil** (nom, e-mail avec re-vérification, avatar, langue d
 
 | Exigence métier | Écrans / exigences fonctionnelles |
 |---|---|
-| BR-001 | FR-PUB-001, §3 à §12, EC-01 à EC-10 |
+| BR-001 | FR-PUB-001, §3 à §12, EC-01 à EC-12 |
 | BR-002 | §3 à §12 (sources de données), BASE_DE_DONNEES §7 |
 | BR-003 | §16 à §23, §33 |
 | BR-004, BR-005 | §13, FR-FORM-ADH/DON/CONTACT/NL |

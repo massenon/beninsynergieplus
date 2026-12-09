@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Middleware\EnsureAdministrator;
+use App\Http\Middleware\EnsureFormSubmission;
 use App\Http\Middleware\EnsureTwoFactor;
 use App\Http\Middleware\ForbidSelfTwoFactorDisable;
 use App\Http\Middleware\NoIndex;
@@ -37,6 +38,7 @@ return Application::configure(basePath: dirname(__DIR__))
 
         $middleware->alias([
             'noindex' => NoIndex::class,
+            'form' => EnsureFormSubmission::class,
             'admin.only' => EnsureAdministrator::class,
             'two-factor.enforced' => EnsureTwoFactor::class,
             'session.policy' => SessionPolicy::class,

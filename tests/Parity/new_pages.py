@@ -45,7 +45,7 @@ def main() -> int:
             # Navigation Livewire : accueil -> Qui sommes-nous -> Contact
             page.goto(base + '/', wait_until='networkidle')
             page.evaluate("window.__marker = 'garde'")
-            if width < 1024:
+            if width < 1440:
                 page.click('#menu-btn')
             page.click('#menu a[href$="/qui-sommes-nous"]')
             page.wait_for_url('**/qui-sommes-nous', timeout=15000)
@@ -53,7 +53,7 @@ def main() -> int:
             if page.evaluate('window.__marker') != 'garde': problems.append(f'@{width} : la navigation a rechargé la page (wire:navigate inactif)')
             if page.evaluate("document.activeElement && document.activeElement.id") != 'contenu': problems.append(f'@{width} : focus non placé sur <main> après navigation')
             if page.evaluate("document.querySelectorAll('script[src*=\"build/assets/public\"]').length") > 1: problems.append(f'@{width} : script public dupliqué')
-            if width < 1024 and page.evaluate("document.getElementById('menu').classList.contains('open')"): problems.append(f'@{width} : menu non refermé')
+            if width < 1440 and page.evaluate("document.getElementById('menu').classList.contains('open')"): problems.append(f'@{width} : menu non refermé')
             page.go_back()
             page.wait_for_function("document.title.startsWith('BESYP')", timeout=15000)
             if console: problems.append(f'@{width} : console : ' + console[0][:140])

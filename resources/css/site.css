@@ -12,13 +12,23 @@ main:focus{outline:none}
    Pied de page : les colonnes de la grille peuvent rétrécir (le formulaire de newsletter n'est plus rogné à 768 px). */
 .rf .ft > * { min-width: 0; }
 .rf .site-footer a, .rf .site-footer .small { overflow-wrap: anywhere; }
-/* En-tête entre 1024 et 1199 px : le logo ne s'écrase plus, la navigation se resserre pour tenir dans la fenêtre. */
-@media (min-width: 64rem) and (max-width: 1199px) {
+/* En-tête public (ADR-19 amendé par EC-11 : les entrées « Actualités » et « Contact » allongent le menu de 203 px).
+   - de 1440 px et plus : menu horizontal resserré (marges et corps réduits) ;
+   - de 1024 à 1439 px : le menu horizontal ne tient plus, il passe en menu déroulant (même bouton et mêmes panneaux que sur mobile). */
+@media (min-width: 90rem) {
+  [data-site-chrome] > .container { gap: .75rem; }
   [data-site-chrome] > .container > a { flex: none; }
-  [data-site-chrome] > .container { gap: .5rem; }
-  [data-site-chrome] .nav-link { padding-inline: .4rem; font-size: .8rem; }
-  [data-site-chrome] .btn-sun { padding-inline: .9rem; margin-left: .1rem; font-size: .85rem; }
-  [data-site-chrome] picture img { width: 100px; }
+  [data-site-chrome] picture img { width: 96px !important; }
+  [data-site-chrome] .nav-link { padding-inline: .35rem; font-size: .85rem; }
+  [data-site-chrome] .btn-sun { padding-inline: 1.1rem; margin-left: .25rem; font-size: .9rem; }
+}
+@media (min-width: 64rem) and (max-width: 89.99rem) {
+  [data-site-chrome] #menu-btn { display: inline-flex !important; }
+  .js [data-site-chrome] .nav-panel { display: none !important; }
+  .js [data-site-chrome] .nav-panel.open { display: flex !important; position: absolute !important; left: 0; right: 0; top: 100%; flex-direction: column !important; align-items: stretch !important; gap: .25rem !important; border-top-width: 1px !important; background-color: #0b0b14 !important; padding: .75rem 1rem 1.5rem !important; }
+  [data-site-chrome] .nav-panel > ul { flex-direction: column !important; align-items: stretch !important; }
+  [data-site-chrome] .nav-panel .btn-sun { margin: .75rem 0 0 !important; }
+  [data-site-chrome] > .container { flex-wrap: wrap !important; }
 }
 
 /* (!important : un attribut style l'emportait sur toute règle de la feuille) Remplacent les attributs style="" du statique (CSP sans 'unsafe-inline', EC-08) : voir App\Services\Site\HtmlRewriter::STYLE_CLASSES */

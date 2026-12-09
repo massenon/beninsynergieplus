@@ -48,9 +48,14 @@ python tests/Parity/parity.py --laravel http://127.0.0.1:8147 --static http://12
 
 Sortie : une ligne `OK` / `ECHEC` par comparaison, `tests/Parity/output/rapport.json` (écart en %, tailles, boîte englobante de l'écart) et, pour chaque échec, les deux captures `<page>-<largeur>-static.png` / `-laravel.png` (dossier `output/` ignoré par git). Code de sortie 1 si une comparaison échoue.
 
+## Zones décidées comme écarts (exclues de la comparaison de pixels)
+
+- **Menu de l'en-tête** (EC-11) : la navigation et le bouton du menu mobile sont masqués (`visibility:hidden`) des deux côtés ; la référence statique reçoit les entrées « Actualités » et « Contact » (même balisage) et la feuille `site.css`.
+- **Formulaires** (EC-12) : sur Devenir membre et Faire un don, le formulaire est remplacé des deux côtés par un bloc de 640 px ; son texte et ses liens sortent de la comparaison. Le reste des pages reste soumis aux seuils (0,3 %, hauteur, texte, liens).
+
 ## Écarts connus et acceptés
 
-Voir FRS §1.3 (EC-01 à EC-10) et `docs/PLAN_IMPLEMENTATION.md` (avancement de la phase 4). Un écart nouveau doit être soit corrigé, soit ajouté à cette liste avec l'accord du client : ne jamais relever le seuil.
+Voir FRS §1.3 (EC-01 à EC-12) et `docs/PLAN_IMPLEMENTATION.md` (avancement de la phase 4). Un écart nouveau doit être soit corrigé, soit ajouté à cette liste avec l'accord du client : ne jamais relever le seuil.
 
 ## Pourquoi Python et pas Node ?
 

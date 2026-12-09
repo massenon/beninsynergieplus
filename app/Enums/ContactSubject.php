@@ -11,6 +11,8 @@ enum ContactSubject: string
     case Testimony = 'testimony';
     case Partnership = 'partnership';
     case Press = 'press';
+    case Donation = 'donation';
+    case Membership = 'membership';
     case Other = 'other';
 
     public function label(): string
@@ -20,6 +22,8 @@ enum ContactSubject: string
             self::Testimony => 'Témoignage',
             self::Partnership => 'Partenariat',
             self::Press => 'Presse',
+            self::Donation => 'Don',
+            self::Membership => 'Adhésion',
             self::Other => 'Autre',
         };
     }

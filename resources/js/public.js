@@ -98,39 +98,73 @@ d.addEventListener('keydown', (e) => {
     }
 });
 
-/* ---------- Formulaires provisoires (jusqu'à la phase 6) : l'envoi prépare un e-mail (mailto), comme refonte.js / site.js ---------- */
-const DEFAULT_MAIL = 'contact@beninsynergieplus.org';
+/* ---------- Formulaires enregistrés (phase 6) : améliorations progressives, le formulaire fonctionne sans JavaScript ---------- */
 d.addEventListener('change', (e) => {
-    const f = e.target.closest('form[data-mailto]');
-    const other = f?.querySelector('[data-other]');
-    const field = f?.querySelector('[data-other-field]');
-    if (other && field) field.hidden = !other.checked;
+    const f = e.target.closest('form[data-fm]');
+    if (!f) return;
+    const other = f.querySelector('[data-other]');
+    const field = f.querySelector('[data-other-field]');
+    if (other && field && e.target.name === 'amount_choice') field.hidden = !other.checked;
 });
 d.addEventListener('submit', (e) => {
-    const f = e.target.closest('form[data-mailto]');
+    const f = e.target.closest('form[data-fm]');
     if (!f) return;
-    e.preventDefault();
-    const status = f.querySelector('[data-status]');
-    if (!f.checkValidity()) {
-        f.reportValidity();
-        if (status) status.textContent = 'Merci de compléter les champs obligatoires.';
-        return;
-    }
-    const to = f.getAttribute('data-mailto') || DEFAULT_MAIL;
-    const groups = {};
-    const order = [];
-    [...f.elements].forEach((el) => {
-        if (!el.name || el.type === 'submit' || el.type === 'button') return;
-        if ((el.type === 'checkbox' || el.type === 'radio') && !el.checked) return;
-        if (!String(el.value).trim()) return;
-        if (!groups[el.name]) { groups[el.name] = []; order.push(el.name); }
-        groups[el.name].push(el.value.trim());
-    });
-    const body = order.map((k) => `${k} : ${groups[k].join(', ')}`).join('\n');
-    const subject = encodeURIComponent(f.getAttribute('data-subject') || 'Message depuis le site');
-    if (status) status.textContent = `Votre application de messagerie s’ouvre avec le message prêt à envoyer. Si rien ne s’ouvre, écrivez-nous à ${to}.`;
-    location.href = `mailto:${to}?subject=${subject}&body=${encodeURIComponent(body)}`;
+    if (f.dataset.sent === '1') { e.preventDefault(); return; }
+    // Assistant : tant qu'on n'est pas à la dernière étape, Entrée avance au lieu d'envoyer
+    if (f.hasAttribute('data-wizard') && f.dataset.wstep && f.dataset.wstep !== '3') { e.preventDefault(); wizardGo(f, +f.dataset.wstep + 1); return; }
+    f.dataset.sent = '1';
+    f.querySelectorAll('[data-fm-submit]').forEach((b) => { b.setAttribute('aria-disabled', 'true'); b.classList.add('is-sending'); });
 });
+function stepFields(f, n) { return [...f.querySelectorAll(`fieldset[data-step="${n}"] input, fieldset[data-step="${n}"] textarea, fieldset[data-step="${n}"] select`)]; }
+function wizardGo(f, n, force) {
+    const cur = +f.dataset.wstep || 1;
+    if (n > cur && !force) {
+        const bad = stepFields(f, cur).find((el) => !el.checkValidity());
+        if (bad) { bad.reportValidity(); return; }
+    }
+    n = Math.max(1, Math.min(3, n));
+    f.dataset.wstep = String(n);
+    f.querySelectorAll('fieldset[data-step]').forEach((fs) => { fs.hidden = +fs.dataset.step !== n; });
+    f.querySelectorAll('[data-step-label]').forEach((li) => { li.toggleAttribute('aria-current', +li.dataset.stepLabel === n); if (+li.dataset.stepLabel === n) li.setAttribute('aria-current', 'step'); li.classList.toggle('is-done', +li.dataset.stepLabel < n); });
+    f.querySelector('[data-prev]').hidden = n === 1;
+    f.querySelector('[data-next]').hidden = n === 3;
+    f.querySelector('[data-final]').hidden = n !== 3;
+    const info = f.querySelector('[data-stepinfo]');
+    const title = f.querySelector(`fieldset[data-step="${n}"] legend`);
+    if (info) info.textContent = title ? title.textContent : '';
+    if (n === 3) recap(f);
+    if (title && !force) { title.focus({ preventScroll: true }); f.scrollIntoView({ behavior: reduce() ? 'auto' : 'smooth', block: 'start' }); }
+}
+function recap(f) {
+    const box = f.querySelector('[data-recap]');
+    if (!box) return;
+    const v = (n) => (f.elements[n]?.value || '').trim();
+    const rows = [['Nom', `${v('first_name')} ${v('last_name')}`.trim()], ['E-mail', v('email')], ['Téléphone', v('phone')], ['Ville', v('city')]].filter((r) => r[1]);
+    box.replaceChildren();
+    const h = d.createElement('p'); h.className = 'font-bold'; h.textContent = 'Récapitulatif'; box.append(h);
+    const dl = d.createElement('dl'); dl.className = 'fm-recap__list';
+    rows.forEach(([k, val]) => { const dt = d.createElement('dt'); dt.textContent = k; const dd = d.createElement('dd'); dd.textContent = val; dl.append(dt, dd); });
+    box.append(dl); box.hidden = false;
+}
+function initForms() {
+    d.querySelectorAll('form[data-wizard]').forEach((f) => {
+        f.querySelector('[data-steps]').hidden = false;
+        f.querySelector('[data-stepinfo]').hidden = false;
+        f.querySelector('[data-final]').hidden = true;
+        wizardGo(f, +f.dataset.openStep || 1, true);
+        if (!f.dataset.bound) {
+            f.dataset.bound = '1';
+            f.addEventListener('click', (e) => {
+                if (e.target.closest('[data-next]')) wizardGo(f, +f.dataset.wstep + 1);
+                if (e.target.closest('[data-prev]')) wizardGo(f, +f.dataset.wstep - 1);
+            });
+        }
+    });
+    d.querySelectorAll('form[data-fm]').forEach((f) => { f.dataset.sent = ''; f.querySelectorAll('[data-fm-submit]').forEach((b) => { b.removeAttribute('aria-disabled'); b.classList.remove('is-sending'); }); });
+    // Erreurs : le résumé reçoit le focus (3.3.1) ; en cas d'erreur d'assistant, l'étape concernée est déjà ouverte
+    const errs = d.querySelector('[data-fm-errors]');
+    if (errs) errs.focus({ preventScroll: false });
+}
 
 /* ---------- Composants de page (slider, administration, apparition, compteurs) : initialisés à chaque page, nettoyés avant la suivante ---------- */
 const reduce = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -244,6 +278,7 @@ function onPage() {
         d.getElementById('contenu')?.focus({ preventScroll: true });
     }
     first = false;
+    initForms();
 }
 
 d.addEventListener('livewire:navigated', onPage);

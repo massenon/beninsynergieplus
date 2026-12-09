@@ -1,16 +1,20 @@
 <?php
 
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\DonationCertificateController;
+use App\Http\Controllers\Admin\DonationExportController;
 use App\Http\Controllers\Admin\MediaAltExportController;
 use App\Http\Controllers\Admin\NotificationController;
 use App\Http\Controllers\Admin\PingController;
 use App\Http\Controllers\Admin\TwoFactorSetupController;
 use App\Livewire\Admin\Account\Profile;
 use App\Livewire\Admin\Account\Sessions;
+use App\Livewire\Admin\Donations\Index as DonationsIndex;
 use App\Livewire\Admin\Media\AltReview as MediaAltReview;
 use App\Livewire\Admin\Notifications\Index as NotificationsIndex;
 use App\Livewire\Admin\Roles\Index as RolesIndex;
 use App\Livewire\Admin\Seo\Index as SeoIndex;
+use App\Livewire\Admin\Settings\Forms as SettingsForms;
 use App\Livewire\Admin\Settings\OfficialFigures as SettingsOfficialFigures;
 use App\Livewire\Admin\Users\Index as UsersIndex;
 use Illuminate\Support\Facades\Route;
@@ -45,3 +49,11 @@ Route::get('/parametres', SettingsOfficialFigures::class)->middleware('can:setti
 Route::get('/seo', SeoIndex::class)->middleware('can:content.view')->name('seo.index');
 Route::get('/medias/textes-alternatifs', MediaAltReview::class)->middleware('can:media.view')->name('media.alt');
 Route::get('/medias/textes-alternatifs/export', MediaAltExportController::class)->middleware('can:media.view')->name('media.alt.export');
+
+// Formulaires publics : réglages (interrupteur, montants suggérés en XOF)
+Route::get('/parametres/formulaires', SettingsForms::class)->middleware('can:settings.view')->name('settings.forms');
+
+// Fonds de donation : dons, statuts, rapprochement, fonds, journal, passerelles ; export CSV et attestation PDF
+Route::get('/dons', DonationsIndex::class)->middleware('can:donations.view')->name('donations.index');
+Route::get('/dons/export', DonationExportController::class)->middleware(['can:donations.export', 'throttle:6,1'])->name('donations.export');
+Route::get('/dons/attestations/{certificate}', DonationCertificateController::class)->middleware('can:donations.confirm')->name('donations.certificate');

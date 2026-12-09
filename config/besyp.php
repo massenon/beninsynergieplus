@@ -18,7 +18,7 @@ return [
     'admin_prefix' => 'administration',
 
     // Adresses `/{slug}` jamais attribuées à une page publique (zones privées, outils)
-    'reserved_slugs' => ['administration', 'connexion', 'deconnexion', 'mot-de-passe', 'verification-2fa', 'confirmation-mot-de-passe', 'compte', 'invitation', 'verrouille', 'espace-membre', 'livewire', 'storage', 'build', 'up', '404'],
+    'reserved_slugs' => ['administration', 'connexion', 'deconnexion', 'mot-de-passe', 'verification-2fa', 'confirmation-mot-de-passe', 'compte', 'invitation', 'verrouille', 'espace-membre', 'livewire', 'storage', 'build', 'up', '404', 'newsletter', 'formulaire', 'dons'],
 
     // Clé HMAC distincte de APP_KEY (empreintes d'e-mail et d'IP)
     'hash_key' => env('BESYP_HASH_KEY'),
@@ -75,13 +75,59 @@ return [
 
     /*
     | Dons (D-06, D-14) : devise XOF, entiers. Passerelle par défaut = enregistrement en base (`record_only`), toujours active.
-    | KKiaPay, FedaPay et PayPal sont prévues (App\Services\Donations\PaymentGateway) mais NON actives : aucun adaptateur
-    | n'est livré avant la phase 8 ; ajouter une clé à `enabled_gateways` n'a d'effet qu'avec son adaptateur.
+    | KKiaPay, FedaPay et PayPal ont un squelette d'adaptateur (App\Services\Donations\Gateways) mais sont NON actives :
+    | une passerelle externe n'est utilisable que si sa clé figure dans `enabled_gateways` ET si ses secrets sont renseignés (.env).
+    | Aucun secret dans le dépôt : tout vient de .env (BESYP_KKIAPAY_*, BESYP_FEDAPAY_*, BESYP_PAYPAL_*).
     */
     'donations' => [
         'currency' => 'XOF',
         'default_gateway' => env('BESYP_DONATION_GATEWAY', 'record_only'),
-        'enabled_gateways' => ['record_only'],
+        'enabled_gateways' => array_values(array_filter(array_map('trim', explode(',', (string) env('BESYP_DONATION_ENABLED_GATEWAYS', 'record_only'))))),
+        // Bornes de saisie (XOF entiers). Modifiables en administration (réglages `forms.donation_min` / `forms.donation_max`).
+        'min_amount' => 500,
+        'max_amount' => 50000000,
+        'gateways' => [
+            'kkiapay' => [
+                'public_key' => env('BESYP_KKIAPAY_PUBLIC_KEY'),
+                'private_key' => env('BESYP_KKIAPAY_PRIVATE_KEY'),
+                'secret' => env('BESYP_KKIAPAY_SECRET'),
+                'sandbox' => (bool) env('BESYP_KKIAPAY_SANDBOX', true),
+                'base_url' => env('BESYP_KKIAPAY_BASE_URL', 'https://api.kkiapay.me'),
+                'sandbox_base_url' => 'https://api-sandbox.kkiapay.me',
+            ],
+            'fedapay' => [
+                'secret_key' => env('BESYP_FEDAPAY_SECRET_KEY'),
+                'webhook_secret' => env('BESYP_FEDAPAY_WEBHOOK_SECRET'),
+                'sandbox' => (bool) env('BESYP_FEDAPAY_SANDBOX', true),
+                'base_url' => env('BESYP_FEDAPAY_BASE_URL', 'https://api.fedapay.com'),
+                'sandbox_base_url' => 'https://sandbox-api.fedapay.com',
+            ],
+            'paypal' => [
+                'client_id' => env('BESYP_PAYPAL_CLIENT_ID'),
+                'client_secret' => env('BESYP_PAYPAL_CLIENT_SECRET'),
+                'webhook_id' => env('BESYP_PAYPAL_WEBHOOK_ID'),
+                'sandbox' => (bool) env('BESYP_PAYPAL_SANDBOX', true),
+                'base_url' => env('BESYP_PAYPAL_BASE_URL', 'https://api-m.paypal.com'),
+                'sandbox_base_url' => 'https://api-m.sandbox.paypal.com',
+            ],
+        ],
+    ],
+
+    /*
+    | Formulaires publics (phase 6). Pas de session ni de cookie pour le visiteur (ADR-04, ADR-46) :
+    | jeton signé à usage unique + honeypot + délai minimal + limitation de débit (sans service tiers, D-02).
+    | `enabled` : interrupteur général (réglage `forms.enabled` en administration, prioritaire) ; à passer à false tant que la
+    | version 2 des textes légaux n'est pas validée (Q-14, risque RK-03).
+    */
+    'forms' => [
+        'enabled' => (bool) env('BESYP_FORMS_ENABLED', true),
+        'token_ttl_minutes' => 360,
+        'reply_days' => 7,
+        // Plafonds de débit (par heure et par IP ; par jour et par e-mail)
+        'limits' => [
+            'ip_per_hour' => 5,
+            'email_per_day' => 3,
+        ],
     ],
 
     // Mesure d'audience (abstraction, ADR-09) : aucun outil actif par défaut ; chargée seulement après « Tout accepter ».

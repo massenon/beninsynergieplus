@@ -1,0 +1,27 @@
+/* Formulaires publics enregistrés (phase 6, EC-04, EC-05, EC-12). Classes `fm-*` : aucune règle ne touche les feuilles de la maquette. */
+.fm-errors{border:2px solid #b3261e;background:#fff3f2;color:#17132b;border-radius:1rem;padding:1rem 1.25rem}
+.fm-errors:focus{outline:3px solid #2b33c9;outline-offset:2px}
+.fm-errors__title{font-weight:800;margin:0 0 .5rem}
+.fm-errors ul{margin:0;padding-left:1.25rem;list-style:disc}
+.fm-errors a{color:#8a1a14;font-weight:700;text-decoration:underline}
+.fm-err{margin-top:.375rem;color:#a3201a;font-weight:700;font-size:.9rem}
+.fm-hint{margin-top:.375rem;color:#55506b;font-size:.85rem}
+.fm-note{color:#55506b;font-size:.9rem;border-left:4px solid #2b33c9;padding-left:.75rem}
+.fm-consent{align-items:flex-start;height:auto}
+.fm-consent input{margin-top:.2rem}
+.input[aria-invalid=true]{border-color:#b3261e}
+select.input{appearance:auto}
+.fm-steps{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.fm-steps li{border:2px solid #8a84a3;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;font-weight:700;color:#55506b;background:#fff}
+.fm-steps li[aria-current=step]{background:#2b33c9;border-color:#2b33c9;color:#fff}
+.fm-steps li.is-done{border-color:#2b33c9;color:#2b33c9}
+.fm-step{border:0;margin:0;padding:0;min-width:0}
+.fm-step__title{font-size:1.15rem;font-weight:800;margin-bottom:1rem;padding:0}
+.fm-step__title:focus{outline:3px solid #2b33c9;outline-offset:2px}
+.fm-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.fm-recap{border:2px dashed #8a84a3;border-radius:1rem;padding:1rem}
+.fm-recap__list{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem;margin:.5rem 0 0}
+.fm-recap__list dt{font-weight:700}
+.fm-recap__list dd{margin:0;overflow-wrap:anywhere}
+[data-fm-submit].is-sending{opacity:.6;cursor:progress}
+.fm-stepinfo{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

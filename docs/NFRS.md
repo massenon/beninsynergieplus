@@ -216,7 +216,7 @@ Référentiel : OWASP ASVS niveau 2 pour l'administration, niveau 1 pour le site
 |---|---|---|
 | NFR-PAR-01 | Pour chaque page de `besyp-refonte` et chaque largeur 1440, 1024, 768, 390 px, l'écart de pixels entre capture de référence et capture Laravel ≤ 0,3 % de la surface (animations gelées, slider sur la 1re diapositive, `prefers-reduced-motion`, données du jour masquées) | TP-PAR |
 | NFR-PAR-02 | Comparaison des styles calculés des éléments clés (couleur, taille, marge, police) : 0 différence hors liste d'écarts acceptés | TP-PAR |
-| NFR-PAR-03 | Comparaison du texte visible mot à mot : 0 différence hors écarts acceptés (EC-01 à EC-10) | TP-PAR |
+| NFR-PAR-03 | Comparaison du texte visible mot à mot : 0 différence hors écarts acceptés (EC-01 à EC-12) | TP-PAR |
 | NFR-PAR-04 | États interactifs identiques : survol, focus, menu mobile ouvert, FAQ ouverte, bandeau cookies, formulaire en erreur | TP-PAR |
 | NFR-PAR-05 | Les écarts sont consignés dans FRS §1.3 ; toute nouvelle dérogation exige l'accord écrit du client | revue |
 

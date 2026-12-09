@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#0B0B14">
 <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="any">
 <link rel="preload" href="{{ Vite::asset('resources/fonts/Montserrat-latin-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
-@vite(['resources/css/refonte.css', 'resources/css/chrome.css', 'resources/css/footer.css', 'resources/css/site.css', 'resources/js/public.js'])
+@vite(['resources/css/refonte.css', 'resources/css/chrome.css', 'resources/css/footer.css', 'resources/css/site.css', 'resources/css/forms.css', 'resources/js/public.js'])
 <script nonce="{{ Vite::cspNonce() }}">document.documentElement.classList.add("js")</script>
 </head>
 <body class="min-h-screen" data-zone="public">

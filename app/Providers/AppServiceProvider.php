@@ -20,6 +20,7 @@ use App\Models\Redirect;
 use App\Models\Setting;
 use App\Models\SocialLink;
 use App\Models\Stat;
+use App\Services\Forms\FormState;
 use App\Services\Import\ContentImporter;
 use App\Services\Seo\SeoBuilder;
 use App\Services\Seo\SocialImage;
@@ -38,6 +39,7 @@ class AppServiceProvider extends ServiceProvider
     public function register(): void
     {
         $this->app->singleton(ContentImporter::class);
+        $this->app->scoped(FormState::class);
         $this->app->bind(SocialImage::class, fn (): SocialImage => new SocialImage(SeoBuilder::base()));
     }
 

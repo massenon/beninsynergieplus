@@ -13,8 +13,17 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\MorphMany;
+use Illuminate\Support\Carbon;
 
-/** Modèle NewsletterSubscriber (voir docs/BASE_DE_DONNEES.md). */
+/**
+ * Modèle NewsletterSubscriber (voir docs/BASE_DE_DONNEES.md).
+ *
+ * @property NewsletterStatus $status
+ * @property Carbon|null $token_expires_at
+ * @property Carbon|null $confirmed_at
+ * @property Carbon|null $unsubscribed_at
+ * @property string|null $token_hash
+ */
 #[Fillable(['email', 'status', 'source'])]
 class NewsletterSubscriber extends Model
 {

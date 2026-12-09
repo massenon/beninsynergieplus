@@ -1,8 +1,7 @@
 @if($enabled)
-    @if($withCsp)
-        <style @cspNonce>#{{ $nameFieldName }}_wrap { display: none; }</style>
-    @endif
-    <div id="{{ $nameFieldName }}_wrap" @unless($withCsp) style="display: none" @endunless aria-hidden="true">
+    {{-- Leurre masqué par l'attribut `hidden` (règle `[hidden]{display:none}` de site.css) : aucun style en ligne, donc compatible avec la CSP
+         même après une navigation wire:navigate (le nonce d'un <style> inséré changerait d'une page à l'autre). --}}
+    <div id="{{ $nameFieldName }}_wrap" class="fm-hp" hidden aria-hidden="true">
         <input id="{{ $nameFieldName }}"
                name="{{ $nameFieldName }}"
                type="text"

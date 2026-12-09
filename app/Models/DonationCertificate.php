@@ -10,8 +10,15 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Support\Carbon;
 
-/** Modèle DonationCertificate (voir docs/BASE_DE_DONNEES.md). */
+/**
+ * Modèle DonationCertificate (voir docs/BASE_DE_DONNEES.md).
+ *
+ * @property Carbon $issued_at
+ * @property Carbon|null $voided_at
+ * @property string|null $void_reason
+ */
 #[Fillable(['donation_id', 'number', 'verification_code', 'issued_at', 'issued_by', 'voided_at', 'void_reason'])]
 class DonationCertificate extends Model
 {
@@ -26,6 +33,7 @@ class DonationCertificate extends Model
         ];
     }
 
+    /** @return BelongsTo<Donation, $this> */
     public function donation(): BelongsTo
     {
         return $this->belongsTo(Donation::class, 'donation_id');
