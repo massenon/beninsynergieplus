@@ -9,6 +9,7 @@ use App\Models\Event;
 use App\Models\FaqItem;
 use App\Models\LegalDocument;
 use App\Models\Media;
+use App\Models\NavigationItem;
 use App\Models\Page;
 use App\Models\PageSection;
 use App\Models\Poster;
@@ -76,24 +77,38 @@ final class ContentReader
         return $this->remember("page.{$slug}", function () use ($slug): ?array {
             $page = Page::query()->published()->where('slug', $slug)->first();
 
-            return $page === null ? null : [
-                'slug' => $page->slug,
-                'name' => (string) Figures::inject($page->breadcrumb_label ?: $page->title),
-                'title' => (string) Figures::inject($page->seo_title ?: $page->title),
-                'has_seo_title' => filled($page->seo_title),
-                'description' => (string) Figures::inject((string) $page->seo_description),
-                'og_title' => (string) Figures::inject((string) $page->og_title),
-                'og_description' => (string) Figures::inject((string) $page->og_description),
-                'og_media_id' => $page->og_image_media_id ?? $page->hero_media_id,
-                'canonical_path' => $page->canonical_path,
-                'updated_at' => $page->updated_at?->toIso8601String(),
-                'robots' => $page->robots ?: 'index,follow,max-image-preview:large',
-                'family' => $page->template === 'site' ? 'site' : 'refonte',
-                'faq' => $page->slug === '' ? $this->faq('home') : [],
-                'h1' => $page->h1,
-                'sections' => $this->sections($page->sections()->where('is_visible', true)->get()->all()),
-            ];
+            return $page === null ? null : $this->buildPage($page);
         });
+    }
+
+    /** Aperçu d'une page quel que soit son statut (lien signé de l'administration) : jamais mis en cache. @return array<string, mixed>|null */
+    public function previewPage(int $id): ?array
+    {
+        $page = Page::query()->find($id);
+
+        return $page === null ? null : $this->buildPage($page);
+    }
+
+    /** @return array<string, mixed> */
+    private function buildPage(Page $page): array
+    {
+        return [
+            'slug' => $page->slug,
+            'name' => (string) Figures::inject($page->breadcrumb_label ?: $page->title),
+            'title' => (string) Figures::inject($page->seo_title ?: $page->title),
+            'has_seo_title' => filled($page->seo_title),
+            'description' => (string) Figures::inject((string) $page->seo_description),
+            'og_title' => (string) Figures::inject((string) $page->og_title),
+            'og_description' => (string) Figures::inject((string) $page->og_description),
+            'og_media_id' => $page->og_image_media_id ?? $page->hero_media_id,
+            'canonical_path' => $page->canonical_path,
+            'updated_at' => $page->updated_at?->toIso8601String(),
+            'robots' => $page->robots ?: 'index,follow,max-image-preview:large',
+            'family' => $page->template === 'site' ? 'site' : 'refonte',
+            'faq' => $page->slug === '' ? $this->faq('home') : [],
+            'h1' => $page->h1,
+            'sections' => $this->sections($page->sections()->where('is_visible', true)->get()->all()),
+        ];
     }
 
     /**
@@ -300,6 +315,22 @@ final class ContentReader
     }
 
     /** Valeur d'un réglage public (cache de la requête suffisant : les réglages sont peu nombreux). */
+    /**
+     * Liens d'un menu (en-tête, bouton d'action, pied de page) lus dans `navigation_items`, en ordre, masqués exclus.
+     *
+     * @return list<array{label: string, href: string, path: string, external: bool}>
+     */
+    public function navigation(string $menu): array
+    {
+        return $this->remember("nav.{$menu}", fn (): array => NavigationItem::query()->where('menu', $menu)->where('is_visible', true)->orderBy('position')->orderBy('id')->get()
+            ->map(function (NavigationItem $n): array {
+                $url = (string) $n->url;
+                $external = (bool) preg_match('~^https?://~i', $url);
+
+                return ['label' => $n->label, 'href' => $url.($n->anchor ? '#'.$n->anchor : ''), 'path' => $external ? '' : $url, 'external' => $external];
+            })->all());
+    }
+
     public function setting(string $key, mixed $default = null): mixed
     {
         return Setting::get($key, $default);

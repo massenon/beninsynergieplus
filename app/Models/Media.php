@@ -57,6 +57,15 @@ class Media extends Model
         return trim($this->directory.'/'.$this->base_name.$suffix.'.'.$this->extension, '/');
     }
 
+    /** Adresse publique (relative) d'une variante ; sans largeur : la plus petite disponible. */
+    public function publicUrl(?int $width = null): string
+    {
+        $widths = array_map('intval', (array) $this->widths);
+        $w = $width ?? ($widths === [] ? null : min($widths));
+
+        return '/storage/'.$this->path($w);
+    }
+
     public function uploader(): BelongsTo
     {
         return $this->belongsTo(User::class, 'uploaded_by');

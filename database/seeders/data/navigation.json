@@ -40,7 +40,7 @@
         "anchor": null,
         "style": "leaf",
         "opens_new_tab": false,
-        "position": 4,
+        "position": 5,
         "is_visible": true
     },
     {
@@ -51,7 +51,29 @@
         "anchor": null,
         "style": "leaf",
         "opens_new_tab": true,
-        "position": 5,
+        "position": 7,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.header.6",
+        "menu": "header",
+        "label": "Actualités",
+        "url": "/actualites",
+        "anchor": null,
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 4,
+        "is_visible": true
+    },
+    {
+        "source_key": "nav.header.7",
+        "menu": "header",
+        "label": "Contact",
+        "url": "/contact",
+        "anchor": null,
+        "style": "leaf",
+        "opens_new_tab": false,
+        "position": 6,
         "is_visible": true
     },
     {

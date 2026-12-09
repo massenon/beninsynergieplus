@@ -110,6 +110,7 @@ Tout autre écart est un défaut.
 | FR-PUB-NAV-02 | Menu mobile : bouton `menu-btn` (`aria-expanded`, `aria-controls="menu"`), fermeture par Échap avec retour du focus, par clic sur un lien, par changement de page. |
 | FR-PUB-NAV-03 | Lien actif signalé (`aria-current="page"`) ; en-tête fixe ou non comme l'existant. |
 | FR-PUB-NAV-04 | Barre de progression de navigation, discrète. |
+| FR-PUB-NAV-05 | (Phase 7, ADR-56) Les entrées du menu, le bouton d'action, la liste « Nos actions » et les liens légaux du pied de page sont lus dans `navigation_items` et modifiables dans l'administration (Navigation et pied de page) ; la phrase de présentation, l'adresse, l'e-mail et la mention de droits du pied de page sont lus dans les réglages. Le balisage reste identique (parité visuelle). |
 
 ### 2.2 Pied de page
 

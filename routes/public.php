@@ -10,6 +10,7 @@ use App\Http\Controllers\Public\MembershipController;
 use App\Http\Controllers\Public\NewsController;
 use App\Http\Controllers\Public\NewsletterController;
 use App\Http\Controllers\Public\PageController;
+use App\Http\Controllers\Public\PagePreviewController;
 use App\Http\Controllers\Public\SeoController;
 use Illuminate\Support\Facades\Route;
 use Spatie\Honeypot\ProtectAgainstSpam;
@@ -46,6 +47,9 @@ Route::post('/newsletter/desinscription/{subscriber}', [NewsletterController::cl
 // Dons : webhooks des passerelles (squelettes, 404 tant qu'une passerelle n'est pas activée) et vérification publique d'une attestation
 Route::post('/dons/webhooks/{gateway}', DonationWebhookController::class)->middleware('throttle:consent')->name('donations.webhook');
 Route::get('/dons/attestation/{code}', AttestationController::class)->middleware('throttle:consent')->where('code', '[a-z0-9]{12}')->name('donations.attestation');
+// Aperçu signé d'une page de l'administration (30 min, sans session)
+Route::get('/apercu/page/{page}', PagePreviewController::class)->middleware('signed')->whereNumber('page')->name('pages.preview');
+
 Route::get('/actualites', [NewsController::class, 'index'])->name('news.index');
 Route::get('/actualites/{slug}', [NewsController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('news.show');
 Route::get('/evenements/{slug}', [EventController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('events.show');

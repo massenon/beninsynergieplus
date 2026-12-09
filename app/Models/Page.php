@@ -17,7 +17,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\SoftDeletes;
 
 /** Modèle Page (voir docs/BASE_DE_DONNEES.md). */
-#[Fillable(['key', 'slug', 'template', 'title', 'h1', 'lead', 'breadcrumb_label', 'parent_id', 'status', 'published_at', 'hero_media_id', 'seo_title', 'seo_description', 'og_title', 'og_description', 'og_image_media_id', 'robots', 'sitemap_priority', 'sitemap_changefreq', 'canonical_path', 'is_system'])]
+#[Fillable(['key', 'updated_by', 'slug', 'template', 'title', 'h1', 'lead', 'breadcrumb_label', 'parent_id', 'status', 'published_at', 'hero_media_id', 'seo_title', 'seo_description', 'og_title', 'og_description', 'og_image_media_id', 'robots', 'sitemap_priority', 'sitemap_changefreq', 'canonical_path', 'is_system'])]
 class Page extends Model
 {
     /** @use HasFactory<PageFactory> */

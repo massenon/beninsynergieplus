@@ -9,6 +9,7 @@ use App\Models\Article;
 use App\Services\Seo\SeoBuilder;
 use App\Services\Site\ContentReader;
 use App\Support\Figures;
+use App\Support\Html\HtmlSanitizer;
 use Illuminate\Contracts\View\View;
 use Illuminate\Support\Str;
 
@@ -32,8 +33,21 @@ class NewsController extends Controller
             'seo' => $data,
             'trail' => $trail,
             'cover' => $reader->image($article->cover_media_id),
-            'body' => $reader->rewriter()->rewrite(Str::markdown((string) Figures::inject((string) $article->body), ['html_input' => 'strip', 'allow_unsafe_links' => false])),
+            'body' => $reader->rewriter()->rewrite(self::bodyHtml((string) Figures::inject((string) $article->body))),
             'shared' => $reader->sharedSections(),
         ]);
+    }
+
+    /**
+     * Corps d'article : les articles importés sont en Markdown ; ceux enregistrés par l'éditeur de texte riche sont en HTML
+     * (assaini à l'enregistrement ET ici, à la lecture). Le format est reconnu à la présence d'une balise de bloc.
+     */
+    public static function bodyHtml(string $body): string
+    {
+        if (preg_match('~<(p|h[2-4]|ul|ol|blockquote)\b~i', $body) === 1) {
+            return HtmlSanitizer::rich($body);
+        }
+
+        return Str::markdown($body, ['html_input' => 'strip', 'allow_unsafe_links' => false]);
     }
 }

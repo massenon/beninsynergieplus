@@ -18,7 +18,7 @@ return [
     'admin_prefix' => 'administration',
 
     // Adresses `/{slug}` jamais attribuées à une page publique (zones privées, outils)
-    'reserved_slugs' => ['administration', 'connexion', 'deconnexion', 'mot-de-passe', 'verification-2fa', 'confirmation-mot-de-passe', 'compte', 'invitation', 'verrouille', 'espace-membre', 'livewire', 'storage', 'build', 'up', '404', 'newsletter', 'formulaire', 'dons'],
+    'reserved_slugs' => ['administration', 'connexion', 'deconnexion', 'mot-de-passe', 'verification-2fa', 'confirmation-mot-de-passe', 'compte', 'invitation', 'verrouille', 'espace-membre', 'livewire', 'storage', 'build', 'up', '404', 'newsletter', 'formulaire', 'dons', 'apercu'],
 
     // Clé HMAC distincte de APP_KEY (empreintes d'e-mail et d'IP)
     'hash_key' => env('BESYP_HASH_KEY'),

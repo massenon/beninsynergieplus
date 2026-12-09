@@ -22,15 +22,41 @@
         'Dons' => [
             ['Fonds de donation', 'admin.donations.index', 'donations.view', 'M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z'],
         ],
+        'Relations' => [
+            ['Demandes d’adhésion', 'admin.applications.index', 'applications.view', 'M16 11a4 4 0 1 0-8 0M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6'],
+            ['Messages de contact', 'admin.messages.index', 'messages.view', 'M4 5h16v14H4zM4 7l8 6 8-6'],
+            ['Abonnés lettre d’information', 'admin.subscribers.index', 'newsletter.view', 'M4 5h16v14H4zM4 7l8 6 8-6'],
+        ],
+        'Contenu' => [
+            ['Pages et sections', 'admin.pages.index', 'pages.view', 'M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h6'],
+            ['Navigation et pied de page', 'admin.navigation.index', 'content.view', 'M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1'],
+            ['Événements', 'admin.events.index', 'events.view', 'M5 5h14v15H5zM5 10h14M9 3v4M15 3v4'],
+            ['Actualités : articles', 'admin.articles.index', 'articles.view', 'M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h6'],
+            ['Actualités : catégories', 'admin.articles.categories', 'articles.view', 'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01'],
+            ['Actualités : affiches', 'admin.posters.index', 'content.view', 'M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4M9 9h.01'],
+            ['Programmes et actions', 'admin.programs.index', 'content.view', 'M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z'],
+            ['Questions fréquentes', 'admin.faq.index', 'content.view', 'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01'],
+            ['Équipe', 'admin.team.index', 'content.view', 'M16 11a4 4 0 1 0-8 0M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6'],
+            ['Partenaires', 'admin.partners.index', 'content.view', 'M16 11a4 4 0 1 0-8 0M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6'],
+            ['Témoignages', 'admin.testimonials.index', 'content.view', 'M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z'],
+            ['Chiffres affichés', 'admin.stats.index', 'content.view', 'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01'],
+        ],
+        'Médias et référencement' => [
+            ['Médiathèque', 'admin.media.index', 'media.view', 'M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4M9 9h.01'],
+            ['Textes alternatifs', 'admin.media.alt', 'media.view', 'M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4M9 9h.01'],
+            ['Référencement (SEO)', 'admin.seo.index', 'content.view', 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M21 21l-5-5'],
+            ['Redirections', 'admin.redirects.index', 'settings.view', 'M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1'],
+        ],
+        'Réglages' => [
+            ['Organisation et pied de page', 'admin.settings.site', 'settings.view', 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6M19 12l2-1-2-4-2 1-2-1V5h-4v2l-2 1-2-1-2 4 2 1v2l-2 1 2 4 2-1 2 1v2h4v-2l2-1 2 1 2-4-2-1z'],
+            ['Chiffres officiels', 'admin.settings.index', 'settings.view', 'M5 4h14v16H5zM8 8h8M8 12h8M8 16h5'],
+            ['Formulaires publics', 'admin.settings.forms', 'settings.view', 'M5 4h14v16H5zM8 8h8M8 12h8M8 16h5'],
+            ['Réseaux sociaux', 'admin.social.index', 'content.view', 'M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4M9 9h.01'],
+        ],
         'Système' => [
             ['Utilisateurs', 'admin.users.index', 'users.view', 'M16 11a4 4 0 1 0-8 0M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6'],
             ['Rôles et droits', 'admin.roles.index', 'roles.view', 'M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4'],
-        ],
-        'Contenu' => [
-            ['Référencement (SEO)', 'admin.seo.index', 'content.view', 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M21 21l-5-5'],
-            ['Textes alternatifs', 'admin.media.alt', 'media.view', 'M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4M9 9h.01'],
-            ['Formulaires publics', 'admin.settings.forms', 'settings.view', 'M5 4h14v16H5zM8 8h8M8 12h8M8 16h5'],
-            ['Paramètres', 'admin.settings.index', 'settings.view', 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6M19 12l2-1-2-4-2 1-2-1V5h-4v2l-2 1-2-1-2 4 2 1v2l-2 1 2 4 2-1 2 1v2h4v-2l2-1 2 1 2-4-2-1z'],
+            ['Journal d’activité', 'admin.activity.index', 'activity.view', 'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01'],
         ],
         'Mon compte' => [
             ['Profil et mot de passe', 'admin.account.profile', null, 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M5 20c0-3 3.1-5 7-5s7 2 7 5'],

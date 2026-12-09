@@ -40,7 +40,8 @@ class ExtractionTest extends TestCase
         $this->assertCount(3, $f['testimonials.json']);
         $this->assertCount(6, $f['faq.json']['items']);
         $this->assertCount(14, $f['posters.json']);
-        $this->assertCount(4, array_filter($f['navigation.json'], fn ($n) => $n['menu'] === 'header' && ! str_starts_with($n['url'], 'http')));
+        // 4 liens du statique + « Actualités » et « Contact » (EC-11, ajoutés à l'extraction en phase 7)
+        $this->assertCount(6, array_filter($f['navigation.json'], fn ($n) => $n['menu'] === 'header' && ! str_starts_with($n['url'], 'http')));
         $this->assertCount(3, $f['legal.json']);
         $this->assertCount(4, array_filter($f['programs.json'], fn ($p) => $p['kind'] === 'axis'));
         $this->assertCount(3, array_filter($f['programs.json'], fn ($p) => $p['kind'] === 'domain'));

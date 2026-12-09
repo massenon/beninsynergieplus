@@ -13,6 +13,7 @@ use App\Models\FaqItem;
 use App\Models\LegalDocument;
 use App\Models\LegalDocumentVersion;
 use App\Models\Media;
+use App\Models\NavigationItem;
 use App\Models\Page;
 use App\Models\PageSection;
 use App\Models\Poster;
@@ -53,7 +54,7 @@ class AppServiceProvider extends ServiceProvider
         Gate::before(fn ($user) => $user->hasRole('super-admin') ? true : null);
 
         // Cache du contenu public (ContentReader) : invalidé à chaque enregistrement ou suppression d'un modèle de contenu.
-        foreach ([Page::class, PageSection::class, Event::class, Media::class, Stat::class, Setting::class, Poster::class, Article::class, FaqItem::class, FaqGroup::class, SocialLink::class, LegalDocument::class, LegalDocumentVersion::class, Redirect::class] as $model) {
+        foreach ([Page::class, PageSection::class, Event::class, Media::class, Stat::class, Setting::class, Poster::class, Article::class, FaqItem::class, FaqGroup::class, SocialLink::class, LegalDocument::class, LegalDocumentVersion::class, Redirect::class, NavigationItem::class] as $model) {
             $model::saved(fn () => ContentReader::flush());
             $model::deleted(fn () => ContentReader::flush());
         }

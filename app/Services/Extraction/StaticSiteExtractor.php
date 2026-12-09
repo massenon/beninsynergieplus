@@ -932,6 +932,18 @@ final class StaticSiteExtractor
             $add('footer_legal', $i + 1, $a, 'leaf');
         }
 
+        // EC-11 (phases 6 et 7) : le menu de l'en-tête public est lu en base ; « Actualités » et « Contact » (absents du statique)
+        // y sont ajoutés, dans l'ordre du gabarit : Qui sommes-nous, Actions, Événements, Actualités, Devenir membre, Contact, Forum.
+        $order = ['nav.header.1' => 1, 'nav.header.2' => 2, 'nav.header.3' => 3, 'nav.header.4' => 5, 'nav.header.5' => 7];
+        foreach ($out as &$row) {
+            if (isset($order[$row['source_key']])) {
+                $row['position'] = $order[$row['source_key']];
+            }
+        }
+        unset($row);
+        $extra = fn (string $key, string $label, string $url, int $position): array => ['source_key' => $key, 'menu' => 'header', 'label' => $label, 'url' => $url, 'anchor' => null, 'style' => 'leaf', 'opens_new_tab' => false, 'position' => $position, 'is_visible' => true];
+        array_splice($out, 5, 0, [$extra('nav.header.6', 'Actualités', '/actualites', 4), $extra('nav.header.7', 'Contact', '/contact', 6)]);
+
         return $out;
     }
 

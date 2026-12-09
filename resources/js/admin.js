@@ -3,6 +3,7 @@ import './toast';
 import './modals';
 import './confirm';
 import './idle';
+import './editor';
 
 const d = document;
 
