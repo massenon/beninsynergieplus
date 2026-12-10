@@ -16,11 +16,12 @@ step() { # nom, commande...
 step "Pint (style, sans correction)"        vendor/bin/pint --test
 step "Larastan"                             vendor/bin/phpstan analyse --memory-limit=1G --no-progress
 step "Extraction du statique (--check)"     php artisan besyp:extract-static --check
+# Le build précède PHPUnit : les tests de budget (phase 9) lisent public/build/manifest.json
+[ "$FAST" = "0" ] && step "Build Vite"      npm run build
 step "PHPUnit"                              php artisan test --compact
 if [ "$FAST" = "0" ]; then
   step "composer audit"                     composer audit --no-interaction
   step "npm audit (production)"             npm audit --omit=dev
-  step "Build Vite"                         npm run build
 fi
 
 echo

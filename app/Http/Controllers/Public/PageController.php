@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
-use App\Models\LegalDocument;
 use App\Services\Legal\LegalBody;
 use App\Services\Seo\SeoBuilder;
 use App\Services\Site\ContentReader;
@@ -34,7 +33,7 @@ class PageController extends Controller
         }
         if ($slug !== '' && ($doc = $reader->legal($slug))) {
             [$data, $trail] = $seo->legal($doc, $slug);
-            $doc['body'] = LegalBody::render($doc['body'], LegalDocument::query()->where('slug', $slug)->value('key') ?? '');
+            $doc['body'] = LegalBody::render($doc['body'], $doc['key']);
 
             return view('public.legal', ['doc' => $doc, 'seo' => $data, 'trail' => $trail]);
         }

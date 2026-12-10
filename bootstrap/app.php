@@ -1,5 +1,6 @@
 <?php
 
+use App\Database\RetryMySqlConnector;
 use App\Http\Middleware\EnsureAdministrator;
 use App\Http\Middleware\EnsureFormSubmission;
 use App\Http\Middleware\EnsureTwoFactor;
@@ -58,6 +59,18 @@ return Application::configure(basePath: dirname(__DIR__))
             }
 
             return $target['to'] === null ? response()->view('errors.410', [], 410) : redirect($target['to'], $target['status']);
+        });
+        // Connexions MySQL de l'hébergeur épuisées (R-05) : après les reprises du connecteur, page 503 autonome et `Retry-After`.
+        $exceptions->render(function (Throwable $e, Request $request) {
+            if (! RetryMySqlConnector::isTransient($e) || ! ($e instanceof PDOException || $e->getPrevious() instanceof PDOException)) {
+                return null;
+            }
+            report($e);
+            $headers = ['Retry-After' => '15', 'Cache-Control' => 'no-store'];
+
+            return $request->expectsJson()
+                ? response()->json(['message' => 'Service momentanément saturé, réessayez dans quelques secondes.'], 503, $headers)
+                : response()->view('errors.busy', [], 503, $headers);
         });
         $exceptions->shouldRenderJsonWhen(
             fn (Request $request) => $request->is('api/*') || $request->expectsJson(),

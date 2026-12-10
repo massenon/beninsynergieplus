@@ -8,6 +8,7 @@ use App\Models\Article;
 use App\Models\Redirect;
 use App\Services\Site\ContentReader;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\ValidationException;
 use Symfony\Component\HttpKernel\Exception\HttpExceptionInterface;
 
@@ -109,33 +110,43 @@ final class RedirectResolver
         }
     }
 
-    /** Compte le passage (sans déclencher les observateurs, donc sans vider le cache de contenu). */
-    public function hit(Redirect $rule): void
+    /** Compte le passage (sans déclencher les observateurs, donc sans vider le cache de contenu). Incrément en base : le cache ne porte pas le compteur. */
+    public function hit(int $id): void
     {
-        Redirect::query()->whereKey($rule->id)->update(['hits' => $rule->hits + 1, 'last_hit_at' => now()]);
+        Redirect::query()->whereKey($id)->update(['hits' => DB::raw('hits + 1'), 'last_hit_at' => now()]);
     }
 
-    private function find(string $normal): ?Redirect
+    /** Règles actives lues dans le cache de contenu : une requête SQL seulement après une modification (phase 9). */
+    private function rules(): array
     {
-        return Redirect::query()->where('is_active', true)->where('from_path', $normal)->first();
+        return app(ContentReader::class)->redirectRules();
     }
 
-    /** @return array{status: int, to: string} */
-    private function follow(Redirect $first): array
+    /** @return array{id: int, status: int, to: string}|null */
+    private function find(string $normal): ?array
     {
-        $this->hit($first);
-        $status = $first->status_code;
-        $to = $first->to_path;
+        return $this->rules()[$normal] ?? null;
+    }
+
+    /**
+     * @param  array{id: int, status: int, to: string}  $first
+     * @return array{status: int, to: string}
+     */
+    private function follow(array $first): array
+    {
+        $this->hit($first['id']);
+        $status = $first['status'];
+        $to = $first['to'];
         for ($i = 0; $i < self::MAX_HOPS; $i++) {
             if ($status === 410 || preg_match('~^https?://~i', $to)) {
                 break;
             }
-            $next = Redirect::query()->where('is_active', true)->where('from_path', self::normalize($to))->first();
-            if ($next === null || $next->to_path === $to) {
+            $next = $this->find(self::normalize($to));
+            if ($next === null || $next['to'] === $to) {
                 break;
             }
-            $status = $next->status_code === 410 ? 410 : $status;
-            $to = $next->to_path;
+            $status = $next['status'] === 410 ? 410 : $status;
+            $to = $next['to'];
         }
 
         return ['status' => $status, 'to' => $to];

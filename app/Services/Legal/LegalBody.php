@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Legal;
 
 use App\Models\CookieDefinition;
+use App\Services\Site\ContentReader;
 
 /**
  * Rend le corps public d'un document légal. Pour la politique de cookies, le tableau `ck-table` est REGÉNÉRÉ depuis l'inventaire
@@ -19,7 +20,7 @@ final class LegalBody
             return $html;
         }
         $rows = '';
-        foreach (CookieDefinition::query()->where('is_active', true)->orderBy('position')->orderBy('id')->get() as $c) {
+        foreach (app(ContentReader::class)->cookieDefinitions() as $c) {
             $rows .= '<tr><td><code>'.e($c->name).'</code></td><td>'.e($c->purpose).'</td><td>'.e(self::type($c)).'</td><td>'.e($c->duration).'</td></tr> ';
         }
         $table = '<table class="ck-table"> <thead><tr><th>Nom</th><th>Finalité</th><th>Type</th><th>Durée</th></tr></thead> <tbody> '.$rows.'</tbody> </table>';

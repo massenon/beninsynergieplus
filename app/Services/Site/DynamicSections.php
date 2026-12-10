@@ -319,21 +319,26 @@ final class DynamicSections
      */
     private function rows(string $model, callable $scope, bool $published = false, ?string $kind = null): array|false
     {
-        // Corbeille comprise : « jamais de fiche » ne doit pas se confondre avec « toutes supprimées »
-        $ever = $model::query()->withoutGlobalScopes();
-        if ($kind !== null) {
-            $ever->where('kind', $kind);
-        }
-        if (! $ever->exists()) {
-            return false;
-        }
         $query = $model::query();
+        if ($kind !== null) {
+            $query->where('kind', $kind);
+        }
         if (! $published && method_exists($model, 'scopeVisible')) {
             $query->where('is_visible', true);
         }
         $scope($query);
+        $rows = array_values($query->get()->all());
+        if ($rows !== []) {
+            return $rows;
+        }
+        // Aucune fiche visible : « jamais de fiche » (HTML stocké servi tel quel) ne doit pas se confondre avec « toutes masquées ou
+        // supprimées » (section retirée). La question n'est posée que dans ce cas rare : une requête de moins par section (phase 9).
+        $ever = $model::query()->withoutGlobalScopes();
+        if ($kind !== null) {
+            $ever->where('kind', $kind);
+        }
 
-        return array_values($query->get()->all());
+        return $ever->exists() ? [] : false;
     }
 
     /** @param  callable(array<int, string>): string  $with */

@@ -1,0 +1,6 @@
+/* Feuille unique du site public, famille « site » (Tailwind compilé du statique) : même ordre que les feuilles séparées. */
+@import './besyp-site.css';
+@import './footer.css';
+@import './cookies.css';
+@import './site.css';
+@import './forms.css';

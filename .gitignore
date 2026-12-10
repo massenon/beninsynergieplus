@@ -29,3 +29,5 @@ Thumbs.db
 !.env.example
 /storage/*.sql
 /tests/Parity/output/
+/tests/Perf/output/
+__pycache__/

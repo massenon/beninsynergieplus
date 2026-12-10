@@ -123,6 +123,7 @@ class LegalTest extends Phase8TestCase
         ContentReader::flush();
         $this->get('/politique-de-cookies')->assertSee('test-traceur', false)->assertSee('Cookie (optionnel, avec votre accord)', false);
         CookieDefinition::query()->where('name', 'test-traceur')->update(['is_active' => false]);
+        ContentReader::flush(); // une mise à jour en masse ne déclenche pas les événements de modèle ; l'écran d'administration enregistre par le modèle
         $this->get('/politique-de-cookies')->assertDontSee('test-traceur', false);
     }
 

@@ -45,6 +45,13 @@ def main() -> int:
             # Navigation Livewire : accueil -> Qui sommes-nous -> Contact
             page.goto(base + '/', wait_until='networkidle')
             page.evaluate("window.__marker = 'garde'")
+            # Livewire est chargé à la demande (phase 9, ADR-75) : un signe d'activité du visiteur le déclenche ; avant, les liens
+            # sont de simples liens. Le test joue donc un déplacement de souris et attend Livewire avant de cliquer.
+            page.mouse.move(200, 200); page.mouse.move(220, 230)
+            for _ in range(150):  # wait_for_function évalue du texte : refusé par la CSP ; on interroge par evaluate
+                if page.evaluate('window.Livewire !== undefined'):
+                    break
+                page.wait_for_timeout(100)
             if width < 1440:
                 page.click('#menu-btn')
             page.click('#menu a[href$="/qui-sommes-nous"]')

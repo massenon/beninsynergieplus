@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace App\Services\Site;
 
 use App\Models\Article;
+use App\Models\CookieDefinition;
+use App\Models\DonationFund;
 use App\Models\Event;
 use App\Models\FaqItem;
 use App\Models\LegalDocument;
@@ -13,9 +15,12 @@ use App\Models\NavigationItem;
 use App\Models\Page;
 use App\Models\PageSection;
 use App\Models\Poster;
+use App\Models\Redirect;
 use App\Models\Setting;
+use App\Models\SocialLink;
 use App\Models\Stat;
 use App\Support\Figures;
+use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Facades\Cache;
 
 /**
@@ -28,7 +33,7 @@ final class ContentReader
     private const VERSION_KEY = 'content.version';
 
     /** Forme des tableaux mis en cache : à incrémenter quand elle change (évite de relire un cache d'un déploiement précédent). */
-    private const SHAPE = 4;
+    private const SHAPE = 5;
 
     /** Blocs partagés par les pages détail d'événement (même balisage que sur « Qui sommes-nous »). */
     private const SHARED_SECTIONS = ['about.section.08', 'about.section.09'];
@@ -43,11 +48,74 @@ final class ContentReader
         return (int) Cache::get(self::VERSION_KEY, 1);
     }
 
-    private function remember(string $key, callable $resolver): mixed
+    /**
+     * Valeur mise en cache sous la version courante du contenu. Le résultat est enveloppé : `Cache::remember` ne retient pas
+     * `null`, or « page introuvable » est un résultat fréquent (chaque lecture refaisait alors sa requête SQL, phase 9).
+     */
+    public function cached(string $key, callable $resolver): mixed
     {
         $version = (int) Cache::get(self::VERSION_KEY, 1);
+        $full = 'content.s'.self::SHAPE.".v{$version}.{$key}";
+        $hit = Cache::get($full);
+        if (is_array($hit) && array_key_exists('v', $hit) && count($hit) === 1) {
+            return $hit['v'];
+        }
+        $value = $resolver();
+        Cache::put($full, ['v' => $value], 3600);
 
-        return Cache::remember('content.s'.self::SHAPE.".v{$version}.{$key}", 3600, $resolver);
+        return $value;
+    }
+
+    private function remember(string $key, callable $resolver): mixed
+    {
+        return $this->cached($key, $resolver);
+    }
+
+    /** Adresses des réseaux sociaux visibles (JSON-LD `sameAs`). @return list<string> */
+    public function socialUrls(): array
+    {
+        return $this->cached('social.urls', fn (): array => SocialLink::query()->where('is_visible', true)->orderBy('position')->pluck('url')->map(fn ($u): string => (string) $u)->all());
+    }
+
+    /** @var array<int, array<string, mixed>>|null index des médias (attributs bruts) pour la durée de la requête */
+    private ?array $mediaIndex = null;
+
+    /**
+     * Tous les médias non supprimés, indexés par identifiant (une seule requête, mise en cache) : évite une requête par image
+     * affichée (N+1, phase 9). Attributs bruts seulement : `cache.serializable_classes` interdit de relire un modèle sérialisé.
+     *
+     * @return array<int, array<string, mixed>>
+     */
+    private function mediaIndex(): array
+    {
+        return $this->mediaIndex ??= $this->cached('media.index', fn (): array => Media::query()->get()->mapWithKeys(fn (Media $m): array => [(int) $m->id => $m->getAttributes()])->all());
+    }
+
+    /** Média par identifiant (image sociale, SEO). */
+    public function media(?int $id): ?Media
+    {
+        $attributes = $id === null ? null : ($this->mediaIndex()[$id] ?? null);
+
+        return $attributes === null ? null : (new Media)->newFromBuilder($attributes);
+    }
+
+    /** Fonds de don actifs, dans l'ordre d'affichage du formulaire. @return Collection<int, DonationFund> */
+    public function donationFunds(): Collection
+    {
+        return DonationFund::hydrate($this->cached('donation.funds', fn (): array => DonationFund::query()->where('is_active', true)->orderBy('position')->get()->map(fn (DonationFund $f): array => $f->getAttributes())->all()));
+    }
+
+    /** Inventaire des cookies actifs (tableau de la politique de cookies). @return list<CookieDefinition> */
+    public function cookieDefinitions(): array
+    {
+        return CookieDefinition::hydrate($this->cached('cookie.definitions', fn (): array => CookieDefinition::query()->where('is_active', true)->orderBy('position')->orderBy('id')->get()->map(fn (CookieDefinition $c): array => $c->getAttributes())->all()))->all();
+    }
+
+    /** Redirections actives, indexées par chemin de départ : [id, statut, destination]. @return array<string, array{id: int, status: int, to: string}> */
+    public function redirectRules(): array
+    {
+        return $this->cached('redirects', fn (): array => Redirect::query()->where('is_active', true)->get(['id', 'from_path', 'to_path', 'status_code'])
+            ->mapWithKeys(fn (Redirect $r): array => [(string) $r->from_path => ['id' => (int) $r->id, 'status' => (int) $r->status_code, 'to' => (string) $r->to_path]])->all());
     }
 
     public function rewriter(): HtmlRewriter
@@ -55,8 +123,8 @@ final class ContentReader
         /** @var array{media: array<string, array{alt: ?string, title: ?string}>, events: array<string, string>} $maps */
         $maps = $this->remember('maps', function (): array {
             $media = [];
-            foreach (Media::query()->get(['directory', 'base_name', 'alt', 'title']) as $m) {
-                $media[$m->directory.'/'.$m->base_name] = ['alt' => $m->alt, 'title' => $m->title];
+            foreach ($this->mediaIndex() as $m) {
+                $media[$m['directory'].'/'.$m['base_name']] = ['alt' => $m['alt'], 'title' => $m['title']];
             }
             $events = Event::query()->published()->pluck('slug', 'slug')->all();
 
@@ -258,7 +326,7 @@ final class ContentReader
     /** @return array{base: string, ext: string, widths: list<int>, width: ?int, height: ?int, alt: string, title: string}|null */
     public function image(?int $mediaId): ?array
     {
-        $m = $mediaId === null ? null : Media::query()->find($mediaId);
+        $m = $this->media($mediaId);
         if ($m === null) {
             return null;
         }
@@ -293,7 +361,7 @@ final class ContentReader
             ->map(fn (FaqItem $i): array => ['question' => (string) Figures::inject($i->question), 'answer' => (string) Figures::inject($i->answer)])->all());
     }
 
-    /** @return array{title: string, h1: string, description: string, body: string, effective_at: ?string, updated_at: ?string}|null */
+    /** @return array{key: string, title: string, h1: string, description: string, body: string, effective_at: ?string, updated_at: ?string}|null */
     public function legal(string $slug): ?array
     {
         return $this->remember("legal.{$slug}", function () use ($slug): ?array {
@@ -304,6 +372,7 @@ final class ContentReader
             }
 
             return [
+                'key' => (string) $doc->key,
                 'title' => (string) Figures::inject($doc->title), 'h1' => (string) Figures::inject((string) ($doc->h1 ?: $doc->title)), 'description' => (string) Figures::inject((string) $doc->description),
                 'body' => $this->rewriter()->rewrite((string) Figures::inject((string) $version->body)),
                 'effective_at' => $version->effective_at?->toDateString(),
@@ -328,13 +397,19 @@ final class ContentReader
      */
     public function navigation(string $menu): array
     {
-        return $this->remember("nav.{$menu}", fn (): array => NavigationItem::query()->where('menu', $menu)->where('is_visible', true)->orderBy('position')->orderBy('id')->get()
-            ->map(function (NavigationItem $n): array {
+        $all = $this->cached('nav.all', function (): array {
+            $menus = [];
+            foreach (NavigationItem::query()->where('is_visible', true)->orderBy('position')->orderBy('id')->get() as $n) {
                 $url = (string) $n->url;
                 $external = (bool) preg_match('~^https?://~i', $url);
+                $menu = $n->getAttribute('menu');
+                $menus[$menu instanceof \BackedEnum ? (string) $menu->value : (string) $menu][] = ['label' => $n->label, 'href' => $url.($n->anchor ? '#'.$n->anchor : ''), 'path' => $external ? '' : $url, 'external' => $external];
+            }
 
-                return ['label' => $n->label, 'href' => $url.($n->anchor ? '#'.$n->anchor : ''), 'path' => $external ? '' : $url, 'external' => $external];
-            })->all());
+            return $menus;
+        });
+
+        return $all[$menu] ?? [];
     }
 
     public function setting(string $key, mixed $default = null): mixed

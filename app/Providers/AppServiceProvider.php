@@ -2,11 +2,14 @@
 
 namespace App\Providers;
 
+use App\Database\RetryMySqlConnector;
 use App\Http\Middleware\EnsureAdministrator;
 use App\Http\Middleware\EnsureTwoFactor;
 use App\Http\Middleware\NoIndex;
 use App\Http\Middleware\SessionPolicy;
 use App\Models\Article;
+use App\Models\CookieDefinition;
+use App\Models\DonationFund;
 use App\Models\Event;
 use App\Models\FaqGroup;
 use App\Models\FaqItem;
@@ -44,8 +47,12 @@ class AppServiceProvider extends ServiceProvider
 {
     public function register(): void
     {
+        // Connexion MySQL avec reprise (phase 9, R-05) : la fabrique de connexions de Laravel prend ce connecteur
+        $this->app->bind('db.connector.mysql', RetryMySqlConnector::class);
         $this->app->singleton(ContentImporter::class);
         $this->app->scoped(FormState::class);
+        // Une seule instance par requête : l'index des médias et les résultats déjà lus ne sont pas relus à chaque résolution (phase 9)
+        $this->app->scoped(ContentReader::class);
         $this->app->bind(SocialImage::class, fn (): SocialImage => new SocialImage(SeoBuilder::base()));
     }
 
@@ -59,7 +66,7 @@ class AppServiceProvider extends ServiceProvider
         Gate::before(fn ($user) => $user->hasRole('super-admin') ? true : null);
 
         // Cache du contenu public (ContentReader) : invalidé à chaque enregistrement ou suppression d'un modèle de contenu.
-        foreach ([Page::class, PageSection::class, Event::class, Media::class, Stat::class, Setting::class, Poster::class, Article::class, FaqItem::class, FaqGroup::class, SocialLink::class, LegalDocument::class, LegalDocumentVersion::class, Redirect::class, NavigationItem::class, Program::class, ProgramPillar::class, TeamMember::class, Partner::class, Testimonial::class] as $model) {
+        foreach ([CookieDefinition::class, DonationFund::class, Page::class, PageSection::class, Event::class, Media::class, Stat::class, Setting::class, Poster::class, Article::class, FaqItem::class, FaqGroup::class, SocialLink::class, LegalDocument::class, LegalDocumentVersion::class, Redirect::class, NavigationItem::class, Program::class, ProgramPillar::class, TeamMember::class, Partner::class, Testimonial::class] as $model) {
             $model::saved(fn () => ContentReader::flush());
             $model::deleted(fn () => ContentReader::flush());
         }

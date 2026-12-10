@@ -33,7 +33,8 @@ class NewsController extends Controller
             'seo' => $data,
             'trail' => $trail,
             'cover' => $reader->image($article->cover_media_id),
-            'body' => $reader->rewriter()->rewrite(self::bodyHtml((string) Figures::inject((string) $article->body))),
+            // Rendu du corps (Markdown, assainissement, réécriture) mis en cache : la clé porte la date de modification de l'article
+            'body' => $reader->cached('article.body.'.$article->id.'.'.$article->updated_at?->getTimestamp(), fn (): string => $reader->rewriter()->rewrite(self::bodyHtml((string) Figures::inject((string) $article->body)))),
             'shared' => $reader->sharedSections(),
         ]);
     }

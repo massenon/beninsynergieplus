@@ -23,3 +23,49 @@
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule ^ index.php [L]
 </IfModule>
+
+# ---------------------------------------------------------------------------------------------------------------
+# Performance (phase 9, NFR-PERF-13) : compression et cache HTTP. Chaque bloc est protégé par IfModule : sur un
+# hébergement qui n'offre pas le module, la règle est simplement ignorée (le site fonctionne, en plus lent).
+# ---------------------------------------------------------------------------------------------------------------
+<IfModule mod_brotli.c>
+  <IfModule mod_filter.c>
+    AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/css text/xml application/javascript text/javascript application/json application/ld+json application/manifest+json application/xml application/rss+xml image/svg+xml
+  </IfModule>
+</IfModule>
+<IfModule mod_deflate.c>
+  <IfModule mod_filter.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/javascript text/javascript application/json application/ld+json application/manifest+json application/xml application/rss+xml image/svg+xml
+  </IfModule>
+    # Les images WebP/JPEG/PNG et les polices WOFF2 sont déjà compressées : jamais recompressées
+    SetEnvIfNoCase Request_URI \.(?:webp|jpe?g|png|gif|woff2?|zip|pdf)$ no-gzip dont-vary
+    <IfModule mod_headers.c>
+        Header append Vary Accept-Encoding env=!dont-vary
+    </IfModule>
+</IfModule>
+
+<IfModule mod_headers.c>
+    # Fichiers de public/build : nom = empreinte du contenu, donc cache d'un an sans revalidation
+    <If "%{REQUEST_URI} =~ m#^/build/assets/#">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </If>
+    # Images, icônes et médias : noms stables (pas d'empreinte), un mois puis revalidation
+    <If "%{REQUEST_URI} =~ m#^/(assets|icons|storage)/.+\.(webp|jpe?g|png|svg|ico|woff2)$#i">
+        Header set Cache-Control "public, max-age=2592000, stale-while-revalidate=86400"
+    </If>
+    <If "%{REQUEST_URI} =~ m#^/favicon\.ico$#">
+        Header set Cache-Control "public, max-age=86400"
+    </If>
+</IfModule>
+<IfModule mod_expires.c>
+    # Filet de sécurité si mod_headers est absent (les en-têtes ci-dessus restent prioritaires)
+    ExpiresActive On
+    ExpiresByType image/webp "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+</IfModule>

@@ -1,6 +1,6 @@
 // JS du site public : menu, bandeau de cookies, annonce de page. Aucune dépendance.
 // Tout est délégué sur `document` (qui survit à wire:navigate) et initialisé à `livewire:navigated`.
-import './toast';
+// Phase 9 : ni SweetAlert2 ni Livewire dans le chemin critique (voir « Livewire à la demande » plus bas).
 
 const KEY = 'besyp-cookies'; // clé reprise de besyp-refonte
 const YEAR = 365 * 24 * 3600 * 1000;
@@ -260,10 +260,15 @@ d.addEventListener('livewire:navigating', () => {
 });
 
 /* ---------- Toasts issus de la session (survivent à wire:navigate) ---------- */
+// Le site public n'a pas de session : ce cas est exceptionnel. SweetAlert2 n'est donc jamais chargé d'avance.
 function flushFlashToasts() {
-    d.querySelectorAll('[data-toast]').forEach((el) => {
-        try { window.toast(JSON.parse(el.dataset.toast)); } catch (e) { /* ignoré */ }
-        el.remove();
+    const flashes = [...d.querySelectorAll('[data-toast]')];
+    if (!flashes.length) return;
+    import('./toast').then(() => {
+        flashes.forEach((el) => {
+            try { window.toast(JSON.parse(el.dataset.toast)); } catch (e) { /* ignoré */ }
+            el.remove();
+        });
     });
 }
 
@@ -272,9 +277,14 @@ let first = true;
 function onPage() {
     setMenu(false);
     initSlider();
-    initTeam();
-    initReveal();
-    if (!read()) openBanner(); else loadAnalytics();
+    // Premier affichage : ce qui lit la mise en page (défilement de l'équipe, apparition, bandeau) attend la première
+    // peinture, au lieu de forcer une mise en page complète pendant le chargement (phase 9, TBT).
+    const rest = () => {
+        initTeam();
+        initReveal();
+        if (!read()) openBanner(); else loadAnalytics();
+    };
+    if (first) requestAnimationFrame(() => setTimeout(rest, 0)); else rest();
     flushFlashToasts();
     if (!first) {
         // Annonce de la nouvelle page aux lecteurs d'écran et focus sur <main> (LY-33)
@@ -286,12 +296,53 @@ function onPage() {
     initForms();
 }
 
-d.addEventListener('livewire:navigated', onPage);
+/* ---------- Livewire à la demande (phase 9, NFR-PERF-07) ----------
+   Livewire (Alpine compris, ≈ 100 Ko compressés) ne sert ici qu'à `wire:navigate` : le visiteur n'en a pas besoin pour lire
+   la page. Le gabarit l'écrit en balise inerte (`type="text/plain" data-lw-lazy`) ; ce code la rend active au premier signe
+   d'activité (déplacement, toucher, touche, molette) ou, à défaut, 10 s après `load`, pendant un moment d'inactivité.
+   Tant que Livewire n'est pas là, les liens fonctionnent comme de simples liens (chargement normal de la page). */
+let lwState = 'idle';
+let lwBooting = false;
+const lwEvents = ['pointermove', 'pointerdown', 'touchstart', 'keydown', 'wheel'];
+function startLivewire() {
+    if (lwState !== 'idle') return;
+    const tpl = d.querySelector('script[data-lw-lazy]');
+    lwState = tpl ? 'loading' : 'none';
+    lwEvents.forEach((n) => d.removeEventListener(n, wakeLivewire));
+    if (!tpl) return;
+    const s = d.createElement('script');
+    [...tpl.attributes].forEach((a) => { if (a.name !== 'type' && a.name !== 'data-lw-lazy' && a.name !== 'nonce') s.setAttribute(a.name, a.value); });
+    s.nonce = tpl.nonce || '';
+    s.addEventListener('load', () => {
+        lwState = 'ready';
+        // Le script de Livewire ne démarre seul qu'à DOMContentLoaded, déjà passé : démarrage manuel.
+        // L'événement initial `livewire:navigated` n'est pas une navigation (onPage a déjà initialisé la page).
+        lwBooting = true;
+        window.Livewire.start();
+        setTimeout(() => { lwBooting = false; }, 0);
+    });
+    s.addEventListener('error', () => { lwState = 'failed'; });
+    d.head.appendChild(s);
+}
+function wakeLivewire() {
+    if (lwState !== 'idle') return;
+    if ('requestIdleCallback' in window) window.requestIdleCallback(startLivewire, { timeout: 1500 });
+    else setTimeout(startLivewire, 200);
+}
+function armLivewire() {
+    if (!d.querySelector('script[data-lw-lazy]')) return;
+    lwEvents.forEach((n) => d.addEventListener(n, wakeLivewire, { once: true, passive: true }));
+    const idle = () => setTimeout(wakeLivewire, 10000);
+    if (d.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once: true });
+}
+
+d.addEventListener('livewire:navigated', () => { if (!lwBooting) onPage(); });
 if (d.readyState === 'loading') {
     d.addEventListener('DOMContentLoaded', () => {
-        // livewire:navigated est aussi émis au premier chargement ; ce garde évite un double appel
         if (first) onPage();
+        armLivewire();
     });
 } else if (first) {
     onPage();
+    armLivewire();
 }

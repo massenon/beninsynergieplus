@@ -45,13 +45,13 @@ Hébergement de référence pour les mesures : environnement de recette équival
 | NFR-PERF-04 | INP / TBT | INP ≤ 200 ms ; TBT ≤ 150 ms | TP-LH |
 | NFR-PERF-05 | TTFB serveur, page cachée / non cachée | ≤ 200 ms / ≤ 600 ms | TP-PERF |
 | NFR-PERF-06 | Poids initial de l'accueil (HTML + CSS + JS + polices + image LCP), compressé | ≤ 300 Ko ; page complète après défilement ≤ 900 Ko | TP-PERF |
-| NFR-PERF-07 | JavaScript public (Livewire + Alpine + code maison), compressé | ≤ 90 Ko (à confirmer sur la version installée) ; aucune autre bibliothèque ; SweetAlert2 non chargé sur le site public | TP-PERF |
+| NFR-PERF-07 | JavaScript public (Livewire + Alpine + code maison), compressé | ≤ 90 Ko (à confirmer sur la version installée) ; aucune autre bibliothèque ; SweetAlert2 non chargé sur le site public. **Confirmé en phase 9** : Livewire 4 CSP seul pèse ≈ 100 Ko gzip / 96 Ko Brotli, le budget n'est donc tenu que pour le JS **au chargement** (3,2 Ko) : Livewire est chargé à la demande (ADR-75) | TP-PERF |
 | NFR-PERF-08 | CSS public par page, compressé | ≤ 25 Ko ; feuilles par famille de gabarit | TP-PERF |
 | NFR-PERF-09 | Nombre de requêtes au chargement de l'accueil | ≤ 15 | TP-PERF |
 | NFR-PERF-10 | Requêtes SQL par page publique non cachée / cachée | ≤ 15 / 0 ; pas de requête N+1 (test automatique) | TP-PERF |
 | NFR-PERF-11 | Images : WebP, `srcset`/`sizes` justes, `loading="lazy"` hors LCP, ≤ 150 Ko par visuel de contenu ≤ 640 px, ≤ 250 Ko pour le héros 1440 px | | TP-PERF |
 | NFR-PERF-12 | Polices : 1 fichier latin préchargé (≈ 37 Ko), `latin-ext` à la demande | | TP-PERF |
-| NFR-PERF-13 | Cache HTTP : assets versionnés `immutable` 1 an ; HTML court avec validation ; compression Brotli ou gzip | | TP-PERF |
+| NFR-PERF-13 | Cache HTTP : assets versionnés `immutable` 1 an ; HTML court avec validation ; compression Brotli ou gzip. **Phase 9** : validation de l'HTML non faite (nonce CSP et jeton de formulaire par requête, ADR-72) | | TP-PERF |
 | NFR-PERF-14 | Navigation interne sans rechargement : changement de page perçu ≤ 500 ms (préchargement au survol/toucher), sans nouvelle requête de feuille de style ni de script | | TP-NAV |
 | NFR-PERF-15 | Tableau de bord : liste de 10 000 lignes paginée, affichage ≤ 1,5 s ; recherche ≤ 800 ms ; export de 10 000 lignes en file ≤ 60 s | | TP-PERF |
 | NFR-PERF-16 | Charge : 50 utilisateurs simultanés sur pages publiques et 10 sur l'administration sans erreur, p95 ≤ 1,5 s (hébergement de recette) | | TP-CHARGE |

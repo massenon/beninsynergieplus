@@ -8,9 +8,9 @@
 <link rel="preload" href="{{ Vite::asset('resources/fonts/Montserrat-latin-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
 {{-- Deux familles de balisage dans le statique : « refonte » (accueil, légal, 404) et « site » (Tailwind compilé). Une feuille de base par famille. --}}
 @if ($family === 'site')
-@vite(['resources/css/besyp-site.css', 'resources/css/footer.css', 'resources/css/cookies.css', 'resources/css/site.css', 'resources/css/forms.css', 'resources/js/public.js'])
+@vite(['resources/css/public-site.css', 'resources/js/public.js'])
 @else
-@vite(['resources/css/refonte.css', 'resources/css/chrome.css', 'resources/css/footer.css', 'resources/css/cookies.css', 'resources/css/site.css', 'resources/css/forms.css', 'resources/js/public.js'])
+@vite(['resources/css/public-refonte.css', 'resources/js/public.js'])
 @endif
 <script nonce="{{ Vite::cspNonce() }}">document.documentElement.classList.add("js")</script>
 @livewireStyles
@@ -28,7 +28,7 @@
 @endpersist
 <div id="route-announcer" class="route-announcer" role="status" aria-live="polite" aria-atomic="true"></div>
 <x-toast-bridge />
-@livewireScripts
+{!! \App\Support\LazyLivewire::scripts() !!}
 @stack('scripts')
 </body>
 </html>

@@ -7,7 +7,6 @@ namespace App\Services\Seo;
 use App\Models\Article;
 use App\Models\Media;
 use App\Models\Setting;
-use App\Models\SocialLink;
 use App\Services\Site\ContentReader;
 use Illuminate\Support\Str;
 
@@ -219,7 +218,7 @@ final class SeoBuilder
     public function organization(): array
     {
         $sameAs = [];
-        foreach (SocialLink::query()->where('is_visible', true)->orderBy('position')->pluck('url') as $url) {
+        foreach ($this->reader->socialUrls() as $url) {
             // Une adresse de réseau sans chemin (« https://www.facebook.com/ ») n'identifie aucun profil : non émise.
             if (SocialImage::isAbsolute((string) $url) && trim((string) parse_url((string) $url, PHP_URL_PATH), '/') !== '') {
                 $sameAs[] = (string) $url;
@@ -242,6 +241,6 @@ final class SeoBuilder
 
     private function media(mixed $id): ?Media
     {
-        return is_int($id) ? Media::query()->find($id) : null;
+        return is_int($id) ? $this->reader->media($id) : null;
     }
 }

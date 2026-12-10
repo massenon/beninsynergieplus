@@ -1,0 +1,8 @@
+/* Feuille unique du site public, famille « refonte » (phase 9, NFR-PERF-09) : les mêmes feuilles que sur le statique,
+   dans le MÊME ordre, mais servies en une seule requête. Aucune règle n'est modifiée. */
+@import './refonte.css';
+@import './chrome.css';
+@import './footer.css';
+@import './cookies.css';
+@import './site.css';
+@import './forms.css';

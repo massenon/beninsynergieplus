@@ -3,7 +3,7 @@
     $amounts = \App\Services\Forms\FormGate::suggestedAmounts();
     $methods = collect((array) \App\Models\Setting::get('forms.donation_methods'))->pluck('label', 'key');
     if ($methods->isEmpty()) { $methods = collect(\App\Enums\PaymentMethod::cases())->mapWithKeys(fn ($m) => [$m->value => $m->label()]); }
-    $funds = \App\Models\DonationFund::query()->where('is_active', true)->orderBy('position')->get();
+    $funds = app(\App\Services\Site\ContentReader::class)->donationFunds();
     $choice = $fs->old('amount_choice', '');
     $err = fn ($k) => $fs->failed('donation') ? $fs->error($k) : null;
 @endphp

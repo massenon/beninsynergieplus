@@ -9,13 +9,8 @@ export default defineConfig({
     plugins: [
         laravel({
             input: [
-                'resources/css/refonte.css',
-                'resources/css/chrome.css',
-                'resources/css/footer.css',
-                'resources/css/cookies.css',
-                'resources/css/site.css',
-                'resources/css/forms.css',
-                'resources/css/besyp-site.css',
+                'resources/css/public-refonte.css',
+                'resources/css/public-site.css',
                 'resources/js/public.js',
                 'resources/css/admin.css',
                 'resources/js/admin.js',
