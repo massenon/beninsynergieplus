@@ -119,6 +119,7 @@ class LegalTest extends Phase8TestCase
     {
         $page = $this->get('/politique-de-cookies')->assertOk();
         $page->assertSee('besyp-cookies', false)->assertSee('Stockage local du navigateur (strictement nécessaire)', false);
+        $page->assertSee('<th scope="col">Nom</th>', false); // en-tetes de colonne du tableau regenere (WCAG 1.3.1)
         CookieDefinition::query()->create(['name' => 'test-traceur', 'purpose' => 'Mesure de test', 'storage_type' => 'cookie', 'category' => 'optional', 'duration' => '1 mois', 'is_active' => true, 'position' => 5]);
         ContentReader::flush();
         $this->get('/politique-de-cookies')->assertSee('test-traceur', false)->assertSee('Cookie (optionnel, avec votre accord)', false);

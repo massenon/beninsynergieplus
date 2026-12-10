@@ -205,6 +205,18 @@ function initSlider() {
 }
 
 function initTeam() {
+    // WCAG 2.1.1 : une zone défilante doit être atteignable au clavier (flèches), même sans bouton dédié
+    // (la zone n'entre dans l'ordre de tabulation que lorsqu'elle défile réellement : pas d'arrêt inutile sur grand écran)
+    const zones = [...d.querySelectorAll('main .scroller, main table')];
+    const focusable = () => zones.forEach((z) => {
+        const scrolls = z.scrollWidth > z.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(z).overflowX);
+        if (scrolls && !z.hasAttribute('tabindex')) z.setAttribute('tabindex', '0');
+        else if (!scrolls && z.dataset.gnTab === '1') { z.removeAttribute('tabindex'); }
+        if (scrolls) z.dataset.gnTab = '1';
+    });
+    focusable();
+    window.addEventListener('resize', focusable);
+    cleanups.push(() => window.removeEventListener('resize', focusable));
     d.querySelectorAll('[data-team]').forEach((w) => {
         const sc = w.querySelector('.scroller');
         const p = w.querySelector('[data-tprev]');

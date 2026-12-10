@@ -53,6 +53,10 @@ Sortie : une ligne `OK` / `ECHEC` par comparaison, `tests/Parity/output/rapport.
 - **Menu de l'en-tête** (EC-11) : la navigation et le bouton du menu mobile sont masqués (`visibility:hidden`) des deux côtés ; la référence statique reçoit les entrées « Actualités » et « Contact » (même balisage) et la feuille `site.css`.
 - **Formulaires** (EC-12) : sur Devenir membre et Faire un don, le formulaire est remplacé des deux côtés par un bloc de 640 px ; son texte et ses liens sortent de la comparaison. Le reste des pages reste soumis aux seuils (0,3 %, hauteur, texte, liens).
 
+## EC-13 : libellés des cartes d'événements (passage qualité, décembre 2026)
+
+Les libellés des cartes d'événements de l'accueil viennent des fiches (casse et « et » au lieu de « & »). Le test normalisait déjà le **texte** ; il applique maintenant la même correspondance au **DOM de la référence statique** avant la capture (`EC13_DOM_PAIRS`), pour que la comparaison de pixels ne mesure que de vraies régressions. Effet mesuré : accueil à 390 px de 0,313 % à 0,269 %, 48 comparaisons sur 48 sous 0,3 % en une seule passe. L'écart d'image (fiche en 640 px, statique en 480 px) subsiste : il explique le reste.
+
 ## Rubriques pilotées par les fiches (phase 8)
 
 Les sections Programmes, Équipe, Partenaires, Témoignages et cartes d'événements sont régénérées depuis les fiches (`App\Services\Site\DynamicSections`) ; avec les données importées le balisage est identique (test `tests/Feature/Phase7/DynamicSectionsTest.php`). Écarts inévitables : EC-13 (libellés des cartes de l'accueil, normalisés dans `norm_text` par `EC13_EVENT_TEXTS`) et EC-14 (photo de la fiche, texte `sr-only`).

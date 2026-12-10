@@ -16,7 +16,7 @@
     <section aria-labelledby="matrix-h">
         <h2 id="matrix-h" class="mb-3 text-lg font-extrabold">Matrice des droits</h2>
         <p class="mb-3 text-sm text-muted">Une coche signifie que le rôle possède le droit. L'absence de coche signifie que l'action est refusée.</p>
-        <div class="card !p-0 overflow-x-auto" tabindex="0" role="region" aria-labelledby="matrix-h">
+        <div class="card !p-0 overflow-x-auto" tabindex="0" role="region" aria-label="Tableau de la matrice des droits (défilable)">
             <table class="tbl tbl--matrix">
                 <caption class="sr-only">Droits accordés à chaque rôle</caption>
                 <thead>

@@ -91,6 +91,18 @@ EC13_EVENT_TEXTS = [
 ]
 
 
+EC13_DOM_PAIRS = [
+    ('Plaidoyer & Droits', 'Plaidoyer et droits'), ('Plaidoyer et Droits', 'Plaidoyer et droits'),
+    ('Événement Culturel', 'Événement culturel'),
+    ('Santé & Prévention', 'Santé et prévention'), ('Santé et Prévention', 'Santé et prévention'),
+    ('1er Mars : Journée Mondiale Zéro Discrimination', '1er mars : Journée mondiale Zéro Discrimination'),
+    ('1er Décembre : Journée Internationale de Lutte contre le VIH/SIDA', '1er décembre : Journée internationale de lutte contre le VIH/SIDA'),
+]
+EC13_DOM = """(pairs) => { const w = document.createTreeWalker(document.querySelector('main') || document.body, NodeFilter.SHOW_TEXT);
+    const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+    nodes.forEach((n) => { let t = n.nodeValue; pairs.forEach(([a, b]) => { t = t.split(a).join(b); }); if (t !== n.nodeValue) n.nodeValue = t; }); }"""
+
+
 def clean_href(href: str) -> str:
     href = re.sub(r'^https?://[^/]+', lambda m: '' if 'ganho' not in m.group(0) and 'besyp' not in m.group(0) else m.group(0), href)
     if href == 'index.html#contact':  # la page Contact remplace l'ancre absente de l'accueil (EC-06)
@@ -118,6 +130,9 @@ def prepare(page, url: str, width: int, console: list[str], reference: bool = Fa
         page.evaluate("document.querySelector('header')?.setAttribute('data-site-chrome', '')")
         # EC-11 : la référence reçoit aussi les entrées de menu « Actualités » et « Contact » (même balisage que Laravel)
         page.evaluate(MENU_INJECTION)
+        # EC-13 : les libellés des cartes d'événements de l'accueil viennent des fiches ; la référence reçoit les mêmes (écart décidé),
+        # pour que la comparaison de pixels ne mesure que de vraies régressions.
+        page.evaluate(EC13_DOM, [[a, b] for a, b in EC13_DOM_PAIRS])
     page.add_style_tag(content='*{animation:none!important;transition:none!important;scroll-behavior:auto!important}')
     # EC-11 : la zone du menu (navigation de l'en-tête et bouton du menu mobile) est décidée comme écart : exclue de la comparaison de pixels.
     page.add_style_tag(content='header nav{visibility:hidden!important}')

@@ -96,3 +96,24 @@ function onPage() {
 d.addEventListener('livewire:navigated', onPage);
 if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', () => { if (first) onPage(); });
 else if (first) onPage();
+
+/* WCAG 2.1.1 : une zone qui défile horizontalement (tableaux larges) doit se parcourir au clavier. Le tabindex n'est posé que
+   lorsque la zone défile réellement ; un observateur suit les rendus de Livewire et les changements de largeur. */
+let scrollZonesQueued = false;
+function focusScrollZones() {
+    scrollZonesQueued = false;
+    d.querySelectorAll('main .overflow-x-auto').forEach((z) => {
+        const scrolls = z.scrollWidth > z.clientWidth + 1;
+        if (scrolls && !z.hasAttribute('tabindex')) { z.setAttribute('tabindex', '0'); z.dataset.gnTab = '1'; }
+        else if (!scrolls && z.dataset.gnTab === '1') { z.removeAttribute('tabindex'); delete z.dataset.gnTab; }
+    });
+}
+function queueScrollZones() {
+    if (scrollZonesQueued) return;
+    scrollZonesQueued = true;
+    requestAnimationFrame(focusScrollZones);
+}
+queueScrollZones();
+addEventListener('resize', queueScrollZones);
+d.addEventListener('livewire:navigated', queueScrollZones);
+new MutationObserver(queueScrollZones).observe(d.documentElement, { childList: true, subtree: true });

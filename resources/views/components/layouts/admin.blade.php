@@ -128,7 +128,7 @@
                     <a class="block border-t border-ink/10 px-3 py-3 text-center text-sm font-bold text-indigo underline" href="{{ route('admin.notifications.index') }}" wire:navigate>Voir tout</a>
                 </div>
             </div>
-            <button type="button" data-user-menu-toggle aria-expanded="false" aria-controls="user-menu" class="inline-flex min-h-12 items-center gap-2 rounded-full border-2 border-ink/20 px-4 text-sm font-bold">
+            <button type="button" data-user-menu-toggle aria-label="Menu du compte de {{ $user->name }}" aria-expanded="false" aria-controls="user-menu" class="inline-flex min-h-12 items-center gap-2 rounded-full border-2 border-ink/20 px-4 text-sm font-bold">
                 <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-violet text-white" aria-hidden="true">{{ mb_strtoupper(mb_substr($user->name, 0, 1)) }}</span>
                 <span class="hidden sm:inline">{{ $user->name }}</span>
             </button>

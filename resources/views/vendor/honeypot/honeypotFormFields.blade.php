@@ -7,7 +7,7 @@
                type="text"
                value=""
                @if ($livewireModel ?? false) wire:model.defer="{{ $livewireModel }}.{{ $unrandomizedNameFieldName }}" @endif
-               autocomplete="nope"
+               autocomplete="off"
                tabindex="-1">
         <input name="{{ $validFromFieldName }}"
                type="text"

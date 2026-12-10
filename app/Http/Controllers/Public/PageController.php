@@ -8,6 +8,7 @@ use App\Http\Controllers\Controller;
 use App\Services\Legal\LegalBody;
 use App\Services\Seo\SeoBuilder;
 use App\Services\Site\ContentReader;
+use App\Services\Site\HtmlRewriter;
 use Illuminate\Contracts\View\View;
 
 /**
@@ -33,7 +34,8 @@ class PageController extends Controller
         }
         if ($slug !== '' && ($doc = $reader->legal($slug))) {
             [$data, $trail] = $seo->legal($doc, $slug);
-            $doc['body'] = LegalBody::render($doc['body'], $doc['key']);
+            // Le tableau de cookies est régénéré après l'adaptation du HTML : mêmes corrections de validité (en-têtes de colonne)
+            $doc['body'] = HtmlRewriter::validMarkup(LegalBody::render($doc['body'], $doc['key']));
 
             return view('public.legal', ['doc' => $doc, 'seo' => $data, 'trail' => $trail]);
         }

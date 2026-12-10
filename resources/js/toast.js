@@ -31,8 +31,7 @@ export async function toast({ type = 'info', title = '', message = '', position 
         showConfirmButton: false,
         showCloseButton: true,
         closeButtonHtml: '<span aria-hidden="true">×</span>',
-        focusConfirm: false,
-        returnFocus: false,
+        // focusConfirm / returnFocus : inutiles (et signalés par SweetAlert2) pour un toast, qui ne prend jamais le focus
         didOpen: (el) => {
             el.setAttribute('role', type === 'error' || type === 'warning' ? 'alert' : 'status');
             el.setAttribute('aria-live', type === 'error' || type === 'warning' ? 'assertive' : 'polite');

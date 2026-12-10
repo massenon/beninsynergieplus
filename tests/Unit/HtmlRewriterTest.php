@@ -57,6 +57,16 @@ class HtmlRewriterTest extends TestCase
         $r->rewrite('<p style="color:red">x</p>');
     }
 
+    public function test_html5_valide_source_vide_et_entetes_de_colonne(): void
+    {
+        $r = $this->rewriter();
+        $this->assertSame('<picture><source srcset="a.webp"></picture>', $r->rewrite('<picture><source srcset="a.webp"></source></picture>'));
+        $this->assertSame(
+            '<table><thead><tr><th scope="col">A</th><th scope="row">B</th></tr></thead><tbody><tr><th>C</th></tr></tbody></table>',
+            $r->rewrite('<table><thead><tr><th>A</th><th scope="row">B</th></tr></thead><tbody><tr><th>C</th></tr></tbody></table>'),
+        );
+    }
+
     public function test_typographie_francaise(): void
     {
         $this->assertSame('1er mars&nbsp;: Journée &laquo;&nbsp;x&nbsp;&raquo;'.'', str_replace(['«', '»'], ['&laquo;', '&raquo;'], Typography::fr('1er mars : Journée « x »')));

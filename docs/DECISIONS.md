@@ -218,3 +218,22 @@ Choix techniques **à valider** ; aucune décision nouvelle du client. Les écar
 - **ADR-78** Cache de contenu : `ContentReader::cached()` enveloppe la valeur (`null` est désormais retenu : une page absente ne relance plus ses requêtes) ; `ContentReader` est **scoped** (une instance par requête). Lus dans le cache : redirections actives (une requête par page auparavant, compteur de passages incrémenté en SQL), réseaux sociaux, fonds de don, inventaire des cookies, clé du document légal, **index des médias** (remplace une requête par image : N+1 supprimé), menus (une requête au lieu de quatre). Les modèles ne sont pas mis en cache (`cache.serializable_classes` interdit de relire un objet sérialisé) : tableaux d'attributs bruts, réhydratés. `DynamicSections` ne pose plus la question « jamais de fiche ? » (`exists`) quand des fiches visibles existent. Corps d'article rendu mis en cache (clé = date de modification). Résultat : accueil à froid 15 requêtes (budget 15), pages à chaud 0 (article : 2, la fiche et ses mots-clés).
 - **ADR-79** Connexion MySQL avec reprise (`App\Database\RetryMySqlConnector`, branché sur `db.connector.mysql`) : 3 essais en 1,5 s au plus sur les erreurs 1040, 1203, 1226, 2002, 2006, 2013 (limite de connexions de l'hébergeur, R-05) ; sinon l'exception d'origine. Au-delà : page autonome `errors.busy` (sans lecture de base), HTTP 503, `Retry-After: 15`, `Cache-Control: no-store`, JSON pour les appels JSON ; l'erreur est journalisée. Les autres erreurs SQL restent des 500.
 - **ADR-80** Mesures : Lighthouse 12.8.2 (`npx`, version fixée, rien ajouté au dépôt), Playwright, scripts dans `tests/Perf/` (`lighthouse.py`, `nav.py`, `load.py`). WebPageTest n'est **pas** utilisé (service externe : aucune donnée du site n'est envoyée à un tiers) ; remplacé par un profil de réseau limité émulé dans Chrome. Les chiffres du plan sont des mesures **locales** (serveur et client sur la même machine, bruitée) : à refaire sur la recette.
+
+## 14. Validations de l'utilisateur (10 décembre 2026, passage qualité avant publication)
+
+L'utilisateur a **validé** les trois points que la phase 9 laissait « à valider » :
+
+| Réf. | Validation |
+|---|---|
+| ADR-75 | **Budget JS validé** : les 90 Ko de NFR-PERF-07 s'appliquent au **JS de chargement initial** ; Livewire (≈ 100 Ko gzip) est chargé **à la demande** sur le site public. |
+| ADR-72 | **Écart à NFR-PERF-13 accepté** : le HTML public reste en `no-cache` sans ETag (nonce CSP et jeton de formulaire propres à chaque requête). |
+| ADR-76 | **La parité prime sur `content-visibility`** : la propriété reste retirée (seuil de parité 0,3 % non négociable). |
+
+## 15. Passage qualité avant publication (10 décembre 2026)
+
+Aucune décision nouvelle du client. Choix techniques et constats.
+
+- **ADR-81** Accessibilité de l'administration et du site, corrigée après audit axe-core (WCAG 2.2 AA + bonnes pratiques) en Chrome réel sur 16 pages publiques (4 largeurs) et 46 écrans d'administration (1440 et 390 px) : bouton du menu du compte sans nom accessible sous 640 px (`aria-label`), identifiant `f-password` en double sur « Mon compte » (le modal de confirmation reçoit son propre `fid`), régions défilables sans accès clavier (tableaux larges, rubrique Équipe, tableau des cookies : `tabindex="0"` posé seulement quand la zone défile réellement, retiré sinon), région « matrice des droits » sans nom propre, avertissements SweetAlert2 (`focusConfirm`, `returnFocus` sont sans objet pour un toast), cibles de 44 px minimum pour les petits boutons d'action.
+- **ADR-82** HTML5 valide : `HtmlRewriter::validMarkup()` retire les `</source>` de la maquette importée (élément vide) et ajoute `scope="col"` aux `<th>` des `<thead>` ; le leurre anti-spam passe de `autocomplete="nope"` (jeton invalide) à `off`. Contrôle par html-validate 9 (lancé par `npx`, rien ajouté au dépôt) sur 13 pages.
+- **ADR-83** Parité : l'écart EC-13 est inscrit dans le test (la référence reçoit les mêmes libellés avant la capture) au lieu de rester un résidu de pixels ; seuil inchangé (0,3 %). Voir `tests/Parity/README.md`.
+- **Constats laissés ouverts** (voir le rapport de la phase) : cible de 24 px des liens téléphone et WhatsApp empilés dans les blocs de contact (WCAG 2.5.8 : l'interligne de 17,5 px ne permet pas deux cibles de 24 px sans changer la mise en page importée, donc la parité) ; TBT de l'accueil mobile (ADR-76) ; dette Larastan (exceptions de `phpstan.neon`) ; `label for` redondant sur la case de consentement (valide, simple avertissement de lint).

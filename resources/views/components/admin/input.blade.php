@@ -1,7 +1,7 @@
-@props(['name', 'label', 'type' => 'text', 'help' => null, 'required' => true, 'errorKey' => null])
+@props(['name', 'label', 'type' => 'text', 'help' => null, 'required' => true, 'errorKey' => null, 'fid' => null])
 @php
     $key = $errorKey ?? $name;
-    $id = 'f-'.str_replace(['.', '_'], '-', $name);
+    $id = $fid ?? 'f-'.str_replace(['.', '_'], '-', $name);
     $described = trim(($help ? "$id-help " : '').($errors->has($key) ? "$id-error" : ''));
 @endphp
 <div class="mb-4">

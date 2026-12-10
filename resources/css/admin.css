@@ -99,7 +99,7 @@ main:focus { outline: none; }
 @media (max-width: 767px) { .swal2-container.swal2-top { top: 72px !important; } }
 
 /* ---------- Composants d'administration (phase 1) ---------- */
-.btn-sm { min-height: 44px; padding: .4rem 1rem; font-size: .85rem; }
+.btn-sm { min-height: 44px; min-width: 44px; padding: .4rem 1rem; font-size: .85rem; }
 .btn[disabled] { opacity: .5; cursor: not-allowed; transform: none; }
 
 /* Badges de statut : pastille + texte, jamais la couleur seule (DS-04) */

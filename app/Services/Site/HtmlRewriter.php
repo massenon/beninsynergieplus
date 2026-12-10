@@ -48,7 +48,18 @@ final class HtmlRewriter
 
         $html = $this->describeGenericLinks($html);
 
-        return $this->styles($html);
+        return self::validMarkup($this->styles($html));
+    }
+
+    /**
+     * HTML5 valide : `<source>` est un élément vide (la maquette importée écrit encore `</source>`), et les cellules d'en-tête
+     * d'un `<thead>` portent `scope="col"` (WCAG 1.3.1).
+     */
+    public static function validMarkup(string $html): string
+    {
+        $html = (string) preg_replace('~</source\s*>~i', '', $html);
+
+        return (string) preg_replace_callback('~<thead\b.*?</thead>~is', fn (array $m): string => (string) preg_replace('~<th(?![^>]*\bscope=)(?=[\s>])~i', '<th scope="col"', $m[0]), $html);
     }
 
     /**
